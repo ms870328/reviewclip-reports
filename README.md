@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 06. 23:13 KST** (제품 37건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 06. 23:14 KST** (제품 37건 · 1:1 비교 15건)
 
 ---
 
