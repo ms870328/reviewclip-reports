@@ -1,0 +1,38 @@
+name: Sync ReviewClip Reports Archive
+
+on:
+  schedule:
+    # 04:30 KST & 16:30 KST (30분 전 ReviewClip 자동 시딩 완료 후 동기화)
+    - cron: '30 19 * * *'
+    - cron: '30 7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout archive repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Sync latest reports from ReviewClip RSS
+        run: node scripts/sync.mjs
+
+      - name: Commit and push if updated
+        run: |
+          if git diff --quiet README.md; then
+            echo "No changes to README.md"
+            exit 0
+          fi
+          git config user.name "reviewclip-bot"
+          git config user.email "bot@reviewclip.kr"
+          git add README.md
+          git commit -m "chore: sync latest ReviewClip verified reports"
+          git push
