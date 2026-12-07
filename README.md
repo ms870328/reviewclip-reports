@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 07. 10:21 KST** (제품 43건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 08. 05:57 KST** (제품 46건 · 1:1 비교 15건)
 
 ---
 
@@ -15,8 +15,11 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 68점] 닌자 크리미 아이스크림 메이커 (NC300KR) 장단점·실사용자 교차 검증** | 닌자 크리미 아이스크림 메이커 (NC300KR) (생활가전) — 리얼 스코어 68점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-creami) |
+| 생활가전 | **[리얼스코어 68점] 샤크 클린센스 IQ 무선청소기 장단점·실사용자 교차 검증** | 샤크 클린센스 IQ 무선청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 실가격 18,900원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/shark-cleansense-iq) |
+| 생활가전 | **[리얼스코어 58점] 미닉스 더 플렌더 음식물처리기 장단점·실사용자 교차 검증** | 미닉스 더 플렌더 음식물처리기 (생활가전) — 리얼 스코어 58점, 쿠팡 실가격 209,900원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/minix-the-flender) |
 | 로봇청소기 | **[리얼스코어 78점] 로보락 S10 MaxV Ultra (Saros 10R) 장단점·실사용자 교차 검증** | 로보락 S10 MaxV Ultra (Saros 10R) (로봇청소기) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-saros-10r) |
-| 로봇청소기 | **[리얼스코어 82점] 나르왈 프레오 Z 울트라 장단점·실사용자 교차 검증** | 나르왈 프레오 Z 울트라 (로봇청소기) — 리얼 스코어 82점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/narwal-freo-z-ultra) |
+| 로봇청소기 | **[리얼스코어 82점] 나르왈 프레오 Z 울트라 장단점·실사용자 교차 검증** | 나르왈 프레오 Z 울트라 (로봇청소기) — 리얼 스코어 82점, 쿠팡 실가격 1,640,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/narwal-freo-z-ultra) |
 | 로봇청소기 | **[리얼스코어 83점] 모바 P50 Pro Ultra 장단점·실사용자 교차 검증** | 모바 P50 Pro Ultra (로봇청소기) — 리얼 스코어 83점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/mova-p50-pro-ultra) |
 | 로봇청소기 | **[리얼스코어 78점] 에코백스 디봇 X8 프로 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 X8 프로 옴니 (로봇청소기) — 리얼 스코어 78점, 쿠팡 실가격 775,030원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-x8-pro-omni) |
 | 로봇청소기 | **[리얼스코어 78점] 드리미 X50 Ultra 장단점·실사용자 교차 검증** | 드리미 X50 Ultra (로봇청소기) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dreame-x50-ultra) |
@@ -65,21 +68,21 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 나르왈 프레오 Z 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/narwal-freo-z-ultra-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 모바 P50 Pro Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/mova-p50-pro-ultra-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 에코백스 디봇 X8 프로 옴니 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ecovacs-deebot-x8-pro-omni-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 드리미 X50 Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-x50-ultra-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 로보락 Qrevo Curv — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-qrevo-curv-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 드리미 L20 Ultra 로봇청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l20-ultra-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 나르왈 프레오 X 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/narwal-freo-x-ultra-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 에코백스 디봇 X2 옴니 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ecovacs-deebot-x2-omni-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 드리미 X40 Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-x40-ultra-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 S10 MaxV Ultra (Saros 10R) vs 로보락 S8 MaxV Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-s8-maxv-ultra-vs-roborock-saros-10r) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 나르왈 프레오 Z 울트라 vs 모바 P50 Pro Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/mova-p50-pro-ultra-vs-narwal-freo-z-ultra) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 나르왈 프레오 Z 울트라 vs 에코백스 디봇 X8 프로 옴니 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ecovacs-deebot-x8-pro-omni-vs-narwal-freo-z-ultra) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 나르왈 프레오 Z 울트라 vs 드리미 X50 Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-x50-ultra-vs-narwal-freo-z-ultra) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 나르왈 프레오 Z 울트라 vs 로보락 Qrevo Curv — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/narwal-freo-z-ultra-vs-roborock-qrevo-curv) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 나르왈 프레오 Z 울트라 vs 드리미 L20 Ultra 로봇청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l20-ultra-vs-narwal-freo-z-ultra) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 샤크 클린센스 IQ 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-ninja-creami) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 샤오미 미지아 무선 물걸레 청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-xiaomi-mijia-wet-vacuum) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 삼성 갤럭시 워치 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-samsung-galaxy-watch-ultra) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs LG 스탠바이미 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-stanbyme-2-vs-ninja-creami) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs LG 퓨리케어 오브제컬렉션 에어로퍼니처 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-aerofurniture-vs-ninja-creami) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 다이슨 에어랩 i.d. 멀티 스타일러 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airwrap-id-vs-ninja-creami) |
+| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 다이슨 V15 디텍트 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-v15-detect-vs-ninja-creami) |
+| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 샤오미 미지아 무선 물걸레 청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/shark-cleansense-iq-vs-xiaomi-mijia-wet-vacuum) |
+| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 삼성 갤럭시 워치 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-watch-ultra-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs LG 스탠바이미 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-stanbyme-2-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs LG 퓨리케어 오브제컬렉션 에어로퍼니처 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-aerofurniture-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 다이슨 에어랩 i.d. 멀티 스타일러 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airwrap-id-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 다이슨 V15 디텍트 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-v15-detect-vs-shark-cleansense-iq) |
 
 ---
 
