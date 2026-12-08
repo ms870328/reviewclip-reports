@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 08. 05:57 KST** (제품 46건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 08. 15:29 KST** (제품 49건 · 1:1 비교 15건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 76점] 위닉스 뽀송 인버터 제습기 22L 장단점·실사용자 교차 검증** | 위닉스 뽀송 인버터 제습기 22L (생활가전) — 리얼 스코어 76점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/winix-bbo-song-22l) |
+| 생활가전 | **[리얼스코어 82점] 삼성 더 무빙스타일 (삼탠바이미) 장단점·실사용자 교차 검증** | 삼성 더 무빙스타일 (삼탠바이미) (생활가전) — 리얼 스코어 82점, 쿠팡 실가격 839,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-moving-style-32) |
+| 생활가전 | **[리얼스코어 72점] 닌자 콤비 올인원 멀티쿠커 장단점·실사용자 교차 검증** | 닌자 콤비 올인원 멀티쿠커 (생활가전) — 리얼 스코어 72점, 쿠팡 실가격 109,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-combi-multicooker) |
 | 생활가전 | **[리얼스코어 68점] 닌자 크리미 아이스크림 메이커 (NC300KR) 장단점·실사용자 교차 검증** | 닌자 크리미 아이스크림 메이커 (NC300KR) (생활가전) — 리얼 스코어 68점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-creami) |
 | 생활가전 | **[리얼스코어 68점] 샤크 클린센스 IQ 무선청소기 장단점·실사용자 교차 검증** | 샤크 클린센스 IQ 무선청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 실가격 18,900원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/shark-cleansense-iq) |
 | 생활가전 | **[리얼스코어 58점] 미닉스 더 플렌더 음식물처리기 장단점·실사용자 교차 검증** | 미닉스 더 플렌더 음식물처리기 (생활가전) — 리얼 스코어 58점, 쿠팡 실가격 209,900원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/minix-the-flender) |
@@ -68,21 +71,21 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 샤크 클린센스 IQ 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-shark-cleansense-iq) |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-ninja-creami) |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 샤오미 미지아 무선 물걸레 청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-xiaomi-mijia-wet-vacuum) |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 삼성 갤럭시 워치 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-samsung-galaxy-watch-ultra) |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs LG 스탠바이미 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-stanbyme-2-vs-ninja-creami) |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs LG 퓨리케어 오브제컬렉션 에어로퍼니처 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-aerofurniture-vs-ninja-creami) |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 다이슨 에어랩 i.d. 멀티 스타일러 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airwrap-id-vs-ninja-creami) |
-| 생활가전 1:1 비교 | **[1:1 비교] 닌자 크리미 아이스크림 메이커 (NC300KR) vs 다이슨 V15 디텍트 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-v15-detect-vs-ninja-creami) |
-| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-shark-cleansense-iq) |
-| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 샤오미 미지아 무선 물걸레 청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/shark-cleansense-iq-vs-xiaomi-mijia-wet-vacuum) |
-| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 삼성 갤럭시 워치 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-watch-ultra-vs-shark-cleansense-iq) |
-| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs LG 스탠바이미 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-stanbyme-2-vs-shark-cleansense-iq) |
-| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs LG 퓨리케어 오브제컬렉션 에어로퍼니처 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-aerofurniture-vs-shark-cleansense-iq) |
-| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 다이슨 에어랩 i.d. 멀티 스타일러 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airwrap-id-vs-shark-cleansense-iq) |
-| 생활가전 1:1 비교 | **[1:1 비교] 샤크 클린센스 IQ 무선청소기 vs 다이슨 V15 디텍트 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-v15-detect-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 삼성 더 무빙스타일 (삼탠바이미) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-moving-style-32-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 닌자 콤비 올인원 멀티쿠커 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-combi-multicooker-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 닌자 크리미 아이스크림 메이커 (NC300KR) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 샤크 클린센스 IQ 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/shark-cleansense-iq-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 샤오미 미지아 무선 물걸레 청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/winix-bbo-song-22l-vs-xiaomi-mijia-wet-vacuum) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 삼성 갤럭시 워치 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-watch-ultra-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs LG 스탠바이미 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-stanbyme-2-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs LG 퓨리케어 오브제컬렉션 에어로퍼니처 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-aerofurniture-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 다이슨 에어랩 i.d. 멀티 스타일러 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airwrap-id-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 다이슨 V15 디텍트 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-v15-detect-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 닌자 콤비 올인원 멀티쿠커 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-combi-multicooker-vs-samsung-moving-style-32) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 닌자 크리미 아이스크림 메이커 (NC300KR) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-samsung-moving-style-32) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 샤크 클린센스 IQ 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-moving-style-32-vs-shark-cleansense-iq) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-samsung-moving-style-32) |
 
 ---
 
