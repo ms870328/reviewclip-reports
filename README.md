@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 08. 15:29 KST** (제품 49건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 09. 04:41 KST** (제품 50건 · 1:1 비교 15건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 노트북 | **[리얼스코어 74점] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) 장단점·실사용자 교차 검증** | 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) (노트북) — 리얼 스코어 74점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-yoga-slim-7x) |
+| 노트북 | **[리얼스코어 88점] 삼성 갤럭시북5 프로 16인치 장단점·실사용자 교차 검증** | 삼성 갤럭시북5 프로 16인치 (노트북) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book5-pro-16) |
+| 노트북 | **[리얼스코어 88점] Apple 맥북 에어 M4 13인치 장단점·실사용자 교차 검증** | Apple 맥북 에어 M4 13인치 (노트북) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13) |
 | 생활가전 | **[리얼스코어 76점] 위닉스 뽀송 인버터 제습기 22L 장단점·실사용자 교차 검증** | 위닉스 뽀송 인버터 제습기 22L (생활가전) — 리얼 스코어 76점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/winix-bbo-song-22l) |
 | 생활가전 | **[리얼스코어 82점] 삼성 더 무빙스타일 (삼탠바이미) 장단점·실사용자 교차 검증** | 삼성 더 무빙스타일 (삼탠바이미) (생활가전) — 리얼 스코어 82점, 쿠팡 실가격 839,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-moving-style-32) |
 | 생활가전 | **[리얼스코어 72점] 닌자 콤비 올인원 멀티쿠커 장단점·실사용자 교차 검증** | 닌자 콤비 올인원 멀티쿠커 (생활가전) — 리얼 스코어 72점, 쿠팡 실가격 109,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-combi-multicooker) |
@@ -62,8 +65,6 @@
 | 태블릿 | **[리얼스코어 83점] 애플 아이패드 프로 11 M4 장단점·실사용자 교차 검증** | 애플 아이패드 프로 11 M4 (태블릿) — 리얼 스코어 83점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-pro-m4-11) |
 | 노트북 | **[리얼스코어 72점] LG 그램 프로 16 (2026) 장단점·실사용자 교차 검증** | LG 그램 프로 16 (2026) (노트북) — 리얼 스코어 72점, 쿠팡 실가격 1,990,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-gram-pro-16) |
 | 오디오 | **[리얼스코어 78점] 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 장단점·실사용자 교차 검증** | 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 (오디오) — 리얼 스코어 78점, 쿠팡 실가격 379,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-1000xm5) |
-| 노트북 | **[리얼스코어 75점] Apple 맥북 에어 M3 13인치 장단점·실사용자 교차 검증** | Apple 맥북 에어 M3 13인치 (노트북) — 리얼 스코어 75점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m3-13) |
-| 로봇청소기 | **[리얼스코어 83점] 로보락 S8 MaxV Ultra 장단점·실사용자 교차 검증** | 로보락 S8 MaxV Ultra (로봇청소기) — 리얼 스코어 83점, 쿠팡 실가격 1,364,850원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-s8-maxv-ultra) |
 
 ---
 
@@ -71,21 +72,21 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 삼성 더 무빙스타일 (삼탠바이미) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-moving-style-32-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 닌자 콤비 올인원 멀티쿠커 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-combi-multicooker-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 닌자 크리미 아이스크림 메이커 (NC300KR) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 샤크 클린센스 IQ 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/shark-cleansense-iq-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 샤오미 미지아 무선 물걸레 청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/winix-bbo-song-22l-vs-xiaomi-mijia-wet-vacuum) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 삼성 갤럭시 워치 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-watch-ultra-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs LG 스탠바이미 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-stanbyme-2-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs LG 퓨리케어 오브제컬렉션 에어로퍼니처 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-aerofurniture-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 다이슨 에어랩 i.d. 멀티 스타일러 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airwrap-id-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 위닉스 뽀송 인버터 제습기 22L vs 다이슨 V15 디텍트 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-v15-detect-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 닌자 콤비 올인원 멀티쿠커 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-combi-multicooker-vs-samsung-moving-style-32) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 닌자 크리미 아이스크림 메이커 (NC300KR) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-creami-vs-samsung-moving-style-32) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 샤크 클린센스 IQ 무선청소기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-moving-style-32-vs-shark-cleansense-iq) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 더 무빙스타일 (삼탠바이미) vs 미닉스 더 플렌더 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/minix-the-flender-vs-samsung-moving-style-32) |
+| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs 삼성 갤럭시북5 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-yoga-slim-7x-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs Apple 맥북 에어 M4 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-lenovo-yoga-slim-7x) |
+| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs ASUS ROG 제피러스 G14 OLED (2024) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-zephyrus-g14-oled-vs-lenovo-yoga-slim-7x) |
+| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs 삼성 갤럭시북4 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-yoga-slim-7x-vs-samsung-galaxy-book4-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs 레노버 씽크패드 X1 카본 Gen 12 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-thinkpad-x1-carbon-g12-vs-lenovo-yoga-slim-7x) |
+| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs LG 그램 프로 16 (2026) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-yoga-slim-7x-vs-lg-gram-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs Apple 맥북 에어 M3 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m3-13-vs-lenovo-yoga-slim-7x) |
+| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs Apple 맥북 에어 M4 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs ASUS ROG 제피러스 G14 OLED (2024) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-zephyrus-g14-oled-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs 삼성 갤럭시북4 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-book4-pro-16-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs 레노버 씽크패드 X1 카본 Gen 12 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-thinkpad-x1-carbon-g12-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs LG 그램 프로 16 (2026) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-gram-pro-16-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs Apple 맥북 에어 M3 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m3-13-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] Apple 맥북 에어 M4 13인치 vs ASUS ROG 제피러스 G14 OLED (2024) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-asus-rog-zephyrus-g14-oled) |
+| 노트북 1:1 비교 | **[1:1 비교] Apple 맥북 에어 M4 13인치 vs 삼성 갤럭시북4 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-samsung-galaxy-book4-pro-16) |
 
 ---
 
