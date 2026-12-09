@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 09. 04:41 KST** (제품 50건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 09. 13:11 KST** (제품 50건 · 1:1 비교 15건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 태블릿 | **[리얼스코어 74점] 삼성 갤럭시 탭 S10 FE 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S10 FE (태블릿) — 리얼 스코어 74점, 쿠팡 실가격 724,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s10-fe) |
+| 태블릿 | **[리얼스코어 68점] 샤오미 패드 7 프로 장단점·실사용자 교차 검증** | 샤오미 패드 7 프로 (태블릿) — 리얼 스코어 68점, 쿠팡 실가격 499,600원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-pad-7-pro) |
+| 태블릿 | **[리얼스코어 78점] 애플 아이패드 미니 7세대 (A17 Pro) 장단점·실사용자 교차 검증** | 애플 아이패드 미니 7세대 (A17 Pro) (태블릿) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-mini-7) |
 | 노트북 | **[리얼스코어 74점] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) 장단점·실사용자 교차 검증** | 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) (노트북) — 리얼 스코어 74점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-yoga-slim-7x) |
 | 노트북 | **[리얼스코어 88점] 삼성 갤럭시북5 프로 16인치 장단점·실사용자 교차 검증** | 삼성 갤럭시북5 프로 16인치 (노트북) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book5-pro-16) |
 | 노트북 | **[리얼스코어 88점] Apple 맥북 에어 M4 13인치 장단점·실사용자 교차 검증** | Apple 맥북 에어 M4 13인치 (노트북) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13) |
@@ -62,9 +65,6 @@
 | 로봇청소기 | **[리얼스코어 82점] 드리미 X40 Ultra 장단점·실사용자 교차 검증** | 드리미 X40 Ultra (로봇청소기) — 리얼 스코어 82점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-x40-ultra) |
 | 모니터 | **[리얼스코어 84점] 삼성 오디세이 OLED G8 모니터 장단점·실사용자 교차 검증** | 삼성 오디세이 OLED G8 모니터 (모니터) — 리얼 스코어 84점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-oled-g8) |
 | 오디오 | **[리얼스코어 86점] 애플 에어팟 프로 2세대 USB-C 장단점·실사용자 교차 검증** | 애플 에어팟 프로 2세대 USB-C (오디오) — 리얼 스코어 86점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-airpods-pro-2-usb-c) |
-| 태블릿 | **[리얼스코어 83점] 애플 아이패드 프로 11 M4 장단점·실사용자 교차 검증** | 애플 아이패드 프로 11 M4 (태블릿) — 리얼 스코어 83점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-pro-m4-11) |
-| 노트북 | **[리얼스코어 72점] LG 그램 프로 16 (2026) 장단점·실사용자 교차 검증** | LG 그램 프로 16 (2026) (노트북) — 리얼 스코어 72점, 쿠팡 실가격 1,990,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-gram-pro-16) |
-| 오디오 | **[리얼스코어 78점] 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 장단점·실사용자 교차 검증** | 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 (오디오) — 리얼 스코어 78점, 쿠팡 실가격 379,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-1000xm5) |
 
 ---
 
@@ -72,21 +72,21 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs 삼성 갤럭시북5 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-yoga-slim-7x-vs-samsung-galaxy-book5-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs Apple 맥북 에어 M4 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-lenovo-yoga-slim-7x) |
-| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs ASUS ROG 제피러스 G14 OLED (2024) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-zephyrus-g14-oled-vs-lenovo-yoga-slim-7x) |
-| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs 삼성 갤럭시북4 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-yoga-slim-7x-vs-samsung-galaxy-book4-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs 레노버 씽크패드 X1 카본 Gen 12 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-thinkpad-x1-carbon-g12-vs-lenovo-yoga-slim-7x) |
-| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs LG 그램 프로 16 (2026) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-yoga-slim-7x-vs-lg-gram-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) vs Apple 맥북 에어 M3 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m3-13-vs-lenovo-yoga-slim-7x) |
-| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs Apple 맥북 에어 M4 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-samsung-galaxy-book5-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs ASUS ROG 제피러스 G14 OLED (2024) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-zephyrus-g14-oled-vs-samsung-galaxy-book5-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs 삼성 갤럭시북4 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-book4-pro-16-vs-samsung-galaxy-book5-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs 레노버 씽크패드 X1 카본 Gen 12 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-thinkpad-x1-carbon-g12-vs-samsung-galaxy-book5-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs LG 그램 프로 16 (2026) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-gram-pro-16-vs-samsung-galaxy-book5-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] 삼성 갤럭시북5 프로 16인치 vs Apple 맥북 에어 M3 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m3-13-vs-samsung-galaxy-book5-pro-16) |
-| 노트북 1:1 비교 | **[1:1 비교] Apple 맥북 에어 M4 13인치 vs ASUS ROG 제피러스 G14 OLED (2024) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-asus-rog-zephyrus-g14-oled) |
-| 노트북 1:1 비교 | **[1:1 비교] Apple 맥북 에어 M4 13인치 vs 삼성 갤럭시북4 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-13-vs-samsung-galaxy-book4-pro-16) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 샤오미 패드 7 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-7-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 애플 아이패드 미니 7세대 (A17 Pro) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-samsung-galaxy-tab-s10-fe) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-tab-y700-gen3-vs-samsung-galaxy-tab-s10-fe) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs Apple 아이패드 에어 M2 11인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-air-m2-11-vs-samsung-galaxy-tab-s10-fe) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 삼성 갤럭시 탭 S10 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-s10-ultra) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 애플 아이패드 프로 11 M4 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-pro-m4-11-vs-samsung-galaxy-tab-s10-fe) |
+| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 애플 아이패드 미니 7세대 (A17 Pro) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-xiaomi-pad-7-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-tab-y700-gen3-vs-xiaomi-pad-7-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs Apple 아이패드 에어 M2 11인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-air-m2-11-vs-xiaomi-pad-7-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 삼성 갤럭시 탭 S10 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s10-ultra-vs-xiaomi-pad-7-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 애플 아이패드 프로 11 M4 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-pro-m4-11-vs-xiaomi-pad-7-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-lenovo-legion-tab-y700-gen3) |
+| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs Apple 아이패드 에어 M2 11인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-air-m2-11-vs-apple-ipad-mini-7) |
+| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs 삼성 갤럭시 탭 S10 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-samsung-galaxy-tab-s10-ultra) |
+| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs 애플 아이패드 프로 11 M4 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-apple-ipad-pro-m4-11) |
 
 ---
 
