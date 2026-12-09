@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 09. 13:11 KST** (제품 50건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 10. 07:42 KST** (제품 50건 · 1:1 비교 15건)
 
 ---
 
@@ -15,10 +15,13 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 오디오 | **[리얼스코어 82점] 에디파이어 MR4 장단점·실사용자 교차 검증** | 에디파이어 MR4 (오디오) — 리얼 스코어 82점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/edifier-mr4-speaker) |
+| 오디오 | **[리얼스코어 74점] 앤커 사운드코어 스페이스 원 프로 장단점·실사용자 교차 검증** | 앤커 사운드코어 스페이스 원 프로 (오디오) — 리얼 스코어 74점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-soundcore-space-one-pro) |
+| 오디오 | **[리얼스코어 78점] 소니 ULT WEAR 무선 헤드폰 장단점·실사용자 교차 검증** | 소니 ULT WEAR 무선 헤드폰 (오디오) — 리얼 스코어 78점, 쿠팡 실가격 209,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-ult-wear) |
 | 태블릿 | **[리얼스코어 74점] 삼성 갤럭시 탭 S10 FE 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S10 FE (태블릿) — 리얼 스코어 74점, 쿠팡 실가격 724,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s10-fe) |
 | 태블릿 | **[리얼스코어 68점] 샤오미 패드 7 프로 장단점·실사용자 교차 검증** | 샤오미 패드 7 프로 (태블릿) — 리얼 스코어 68점, 쿠팡 실가격 499,600원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-pad-7-pro) |
 | 태블릿 | **[리얼스코어 78점] 애플 아이패드 미니 7세대 (A17 Pro) 장단점·실사용자 교차 검증** | 애플 아이패드 미니 7세대 (A17 Pro) (태블릿) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-mini-7) |
-| 노트북 | **[리얼스코어 74점] 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) 장단점·실사용자 교차 검증** | 레노버 요가 슬림 7x / 요가 슬림 7 라인업 (Lenovo Yoga Slim 7) (노트북) — 리얼 스코어 74점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-yoga-slim-7x) |
+| 노트북 | **[리얼스코어 74점] 레노버 요가 슬림 7x 장단점·실사용자 교차 검증** | 레노버 요가 슬림 7x (노트북) — 리얼 스코어 74점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-yoga-slim-7x) |
 | 노트북 | **[리얼스코어 88점] 삼성 갤럭시북5 프로 16인치 장단점·실사용자 교차 검증** | 삼성 갤럭시북5 프로 16인치 (노트북) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book5-pro-16) |
 | 노트북 | **[리얼스코어 88점] Apple 맥북 에어 M4 13인치 장단점·실사용자 교차 검증** | Apple 맥북 에어 M4 13인치 (노트북) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13) |
 | 생활가전 | **[리얼스코어 76점] 위닉스 뽀송 인버터 제습기 22L 장단점·실사용자 교차 검증** | 위닉스 뽀송 인버터 제습기 22L (생활가전) — 리얼 스코어 76점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/winix-bbo-song-22l) |
@@ -62,9 +65,6 @@
 | 모니터 | **[리얼스코어 88점] LG 울트라기어 32GS95UE 장단점·실사용자 교차 검증** | LG 울트라기어 32GS95UE (모니터) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-32gs95ue) |
 | 데스크테리어 | **[리얼스코어 78점] 로지텍 MX Master 3S 장단점·실사용자 교차 검증** | 로지텍 MX Master 3S (데스크테리어) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-master-3s) |
 | 미니PC | **[리얼스코어 88점] Apple 맥 미니 M4 장단점·실사용자 교차 검증** | Apple 맥 미니 M4 (미니PC) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-mini-m4) |
-| 로봇청소기 | **[리얼스코어 82점] 드리미 X40 Ultra 장단점·실사용자 교차 검증** | 드리미 X40 Ultra (로봇청소기) — 리얼 스코어 82점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-x40-ultra) |
-| 모니터 | **[리얼스코어 84점] 삼성 오디세이 OLED G8 모니터 장단점·실사용자 교차 검증** | 삼성 오디세이 OLED G8 모니터 (모니터) — 리얼 스코어 84점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-oled-g8) |
-| 오디오 | **[리얼스코어 86점] 애플 에어팟 프로 2세대 USB-C 장단점·실사용자 교차 검증** | 애플 에어팟 프로 2세대 USB-C (오디오) — 리얼 스코어 86점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-airpods-pro-2-usb-c) |
 
 ---
 
@@ -72,21 +72,21 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 샤오미 패드 7 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s10-fe-vs-xiaomi-pad-7-pro) |
-| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 애플 아이패드 미니 7세대 (A17 Pro) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-samsung-galaxy-tab-s10-fe) |
-| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-tab-y700-gen3-vs-samsung-galaxy-tab-s10-fe) |
-| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs Apple 아이패드 에어 M2 11인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-air-m2-11-vs-samsung-galaxy-tab-s10-fe) |
-| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 삼성 갤럭시 탭 S10 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-s10-ultra) |
-| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S10 FE vs 애플 아이패드 프로 11 M4 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-pro-m4-11-vs-samsung-galaxy-tab-s10-fe) |
-| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 애플 아이패드 미니 7세대 (A17 Pro) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-xiaomi-pad-7-pro) |
-| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-tab-y700-gen3-vs-xiaomi-pad-7-pro) |
-| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs Apple 아이패드 에어 M2 11인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-air-m2-11-vs-xiaomi-pad-7-pro) |
-| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 삼성 갤럭시 탭 S10 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s10-ultra-vs-xiaomi-pad-7-pro) |
-| 태블릿 1:1 비교 | **[1:1 비교] 샤오미 패드 7 프로 vs 애플 아이패드 프로 11 M4 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-pro-m4-11-vs-xiaomi-pad-7-pro) |
-| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-lenovo-legion-tab-y700-gen3) |
-| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs Apple 아이패드 에어 M2 11인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-air-m2-11-vs-apple-ipad-mini-7) |
-| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs 삼성 갤럭시 탭 S10 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-samsung-galaxy-tab-s10-ultra) |
-| 태블릿 1:1 비교 | **[1:1 비교] 애플 아이패드 미니 7세대 (A17 Pro) vs 애플 아이패드 프로 11 M4 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-apple-ipad-pro-m4-11) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 앤커 사운드코어 스페이스 원 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-edifier-mr4-speaker) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 소니 ULT WEAR 무선 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-sony-ult-wear) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs QCY HT08 멜로버즈 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-qcy-ht08-melobuds-pro) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 보스 QC 울트라 이어버드 / 오픈 이어버드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/bose-qc-ultra-earbuds-vs-edifier-mr4-speaker) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 소니 WF-1000XM5 무선 이어폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-sony-wf-1000xm5) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 보스 QC Ultra 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/bose-qc-ultra-headphones-vs-edifier-mr4-speaker) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 애플 에어팟 프로 2세대 USB-C — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-airpods-pro-2-usb-c-vs-edifier-mr4-speaker) |
+| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-sony-wh-1000xm5) |
+| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 소니 ULT WEAR 무선 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-sony-ult-wear) |
+| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs QCY HT08 멜로버즈 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-qcy-ht08-melobuds-pro) |
+| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 보스 QC 울트라 이어버드 / 오픈 이어버드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-bose-qc-ultra-earbuds) |
+| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 소니 WF-1000XM5 무선 이어폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-sony-wf-1000xm5) |
+| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 보스 QC Ultra 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-bose-qc-ultra-headphones) |
+| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 애플 에어팟 프로 2세대 USB-C — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-apple-airpods-pro-2-usb-c) |
+| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-sony-wh-1000xm5) |
 
 ---
 
