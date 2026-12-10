@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 10. 07:42 KST** (제품 50건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 10. 17:26 KST** (제품 50건 · 1:1 비교 15건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 88점] 레이저 바이퍼 V3 프로 장단점·실사용자 교차 검증** | 레이저 바이퍼 V3 프로 (데스크테리어) — 리얼 스코어 88점, 쿠팡 실가격 143,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/razer-viper-v3-pro) |
+| 모니터 | **[리얼스코어 72점] 삼성 오디세이 OLED G6 장단점·실사용자 교차 검증** | 삼성 오디세이 OLED G6 (모니터) — 리얼 스코어 72점, 쿠팡 실가격 1,019,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-oled-g6) |
+| 오디오 | **[리얼스코어 78점] 젠하이저 모멘텀 4 와이어리스 장단점·실사용자 교차 검증** | 젠하이저 모멘텀 4 와이어리스 (오디오) — 리얼 스코어 78점, 쿠팡 실가격 297,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/sennheiser-momentum-4) |
 | 오디오 | **[리얼스코어 82점] 에디파이어 MR4 장단점·실사용자 교차 검증** | 에디파이어 MR4 (오디오) — 리얼 스코어 82점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/edifier-mr4-speaker) |
 | 오디오 | **[리얼스코어 74점] 앤커 사운드코어 스페이스 원 프로 장단점·실사용자 교차 검증** | 앤커 사운드코어 스페이스 원 프로 (오디오) — 리얼 스코어 74점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-soundcore-space-one-pro) |
 | 오디오 | **[리얼스코어 78점] 소니 ULT WEAR 무선 헤드폰 장단점·실사용자 교차 검증** | 소니 ULT WEAR 무선 헤드폰 (오디오) — 리얼 스코어 78점, 쿠팡 실가격 209,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-ult-wear) |
@@ -62,9 +65,6 @@
 | 데스크테리어 | **[리얼스코어 78점] 키크론 Q1 Pro 무선 기계식 키보드 장단점·실사용자 교차 검증** | 키크론 Q1 Pro 무선 기계식 키보드 (데스크테리어) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/keychron-q1-pro) |
 | 태블릿 | **[리얼스코어 72점] 삼성 갤럭시 탭 S10 울트라 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S10 울트라 (태블릿) — 리얼 스코어 72점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s10-ultra) |
 | 생활가전 | **[리얼스코어 78점] 다이슨 V15 디텍트 무선청소기 장단점·실사용자 교차 검증** | 다이슨 V15 디텍트 무선청소기 (생활가전) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dyson-v15-detect) |
-| 모니터 | **[리얼스코어 88점] LG 울트라기어 32GS95UE 장단점·실사용자 교차 검증** | LG 울트라기어 32GS95UE (모니터) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-32gs95ue) |
-| 데스크테리어 | **[리얼스코어 78점] 로지텍 MX Master 3S 장단점·실사용자 교차 검증** | 로지텍 MX Master 3S (데스크테리어) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-master-3s) |
-| 미니PC | **[리얼스코어 88점] Apple 맥 미니 M4 장단점·실사용자 교차 검증** | Apple 맥 미니 M4 (미니PC) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-mini-m4) |
 
 ---
 
@@ -72,21 +72,21 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 앤커 사운드코어 스페이스 원 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-edifier-mr4-speaker) |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 소니 ULT WEAR 무선 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-sony-ult-wear) |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs QCY HT08 멜로버즈 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-qcy-ht08-melobuds-pro) |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 보스 QC 울트라 이어버드 / 오픈 이어버드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/bose-qc-ultra-earbuds-vs-edifier-mr4-speaker) |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 소니 WF-1000XM5 무선 이어폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-sony-wf-1000xm5) |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 보스 QC Ultra 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/bose-qc-ultra-headphones-vs-edifier-mr4-speaker) |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 애플 에어팟 프로 2세대 USB-C — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-airpods-pro-2-usb-c-vs-edifier-mr4-speaker) |
-| 오디오 1:1 비교 | **[1:1 비교] 에디파이어 MR4 vs 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-sony-wh-1000xm5) |
-| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 소니 ULT WEAR 무선 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-sony-ult-wear) |
-| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs QCY HT08 멜로버즈 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-qcy-ht08-melobuds-pro) |
-| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 보스 QC 울트라 이어버드 / 오픈 이어버드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-bose-qc-ultra-earbuds) |
-| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 소니 WF-1000XM5 무선 이어폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-sony-wf-1000xm5) |
-| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 보스 QC Ultra 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-bose-qc-ultra-headphones) |
-| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 애플 에어팟 프로 2세대 USB-C — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-apple-airpods-pro-2-usb-c) |
-| 오디오 1:1 비교 | **[1:1 비교] 앤커 사운드코어 스페이스 원 프로 vs 소니 WH-1000XM5 무선 노이즈 캔슬링 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-sony-wh-1000xm5) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 바이퍼 V3 프로 vs 아우라 F99 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f99-keyboard-vs-razer-viper-v3-pro) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 바이퍼 V3 프로 vs 누피 Air75 V2 로우프로파일 키보드 (NuPhy Air75 Series) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/nuphy-air75-v2-vs-razer-viper-v3-pro) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 바이퍼 V3 프로 vs 키크론 Q1 Pro 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/keychron-q1-pro-vs-razer-viper-v3-pro) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 바이퍼 V3 프로 vs 로지텍 MX Master 3S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-master-3s-vs-razer-viper-v3-pro) |
+| 모니터 1:1 비교 | **[1:1 비교] 삼성 오디세이 OLED G6 vs 델 울트라샤프 U2723QE 4K 모니터 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-ultrasharp-u2723qe-vs-samsung-odyssey-oled-g6) |
+| 모니터 1:1 비교 | **[1:1 비교] 삼성 오디세이 OLED G6 vs LG 울트라기어 32GS95UE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultragear-32gs95ue-vs-samsung-odyssey-oled-g6) |
+| 모니터 1:1 비교 | **[1:1 비교] 삼성 오디세이 OLED G6 vs 삼성 오디세이 OLED G8 모니터 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-odyssey-oled-g6-vs-samsung-odyssey-oled-g8) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs 에디파이어 MR4 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/edifier-mr4-speaker-vs-sennheiser-momentum-4) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs 앤커 사운드코어 스페이스 원 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-space-one-pro-vs-sennheiser-momentum-4) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs 소니 ULT WEAR 무선 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/sennheiser-momentum-4-vs-sony-ult-wear) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs QCY HT08 멜로버즈 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/qcy-ht08-melobuds-pro-vs-sennheiser-momentum-4) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs 보스 QC 울트라 이어버드 / 오픈 이어버드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/bose-qc-ultra-earbuds-vs-sennheiser-momentum-4) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs 소니 WF-1000XM5 무선 이어폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/sennheiser-momentum-4-vs-sony-wf-1000xm5) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs 보스 QC Ultra 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/bose-qc-ultra-headphones-vs-sennheiser-momentum-4) |
+| 오디오 1:1 비교 | **[1:1 비교] 젠하이저 모멘텀 4 와이어리스 vs 애플 에어팟 프로 2세대 USB-C — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-airpods-pro-2-usb-c-vs-sennheiser-momentum-4) |
 
 ---
 
