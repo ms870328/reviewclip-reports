@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 11. 09:32 KST** (제품 50건 · 1:1 비교 15건)
+- 최근 자동 동기화: **2026. 12. 11. 18:48 KST** (제품 50건 · 1:1 비교 15건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 68점] 오디오엔진 A2+ Wireless 장단점·실사용자 교차 검증** | 오디오엔진 A2+ Wireless (데스크테리어) — 리얼 스코어 68점, 쿠팡 실가격 369,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/audioengine-a2-plus-wireless) |
+| 노트북 | **[리얼스코어 81점] 에이서 스위프트 14 AI 장단점·실사용자 교차 검증** | 에이서 스위프트 14 AI (노트북) — 리얼 스코어 81점, 쿠팡 실가격 1,129,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/acer-swift-go-14-ai) |
+| 미니PC | **[리얼스코어 89점] ASUS ROG Ally X 장단점·실사용자 교차 검증** | ASUS ROG Ally X (미니PC) — 리얼 스코어 89점, 쿠팡 실가격 899,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/asus-rog-ally-x) |
 | 데스크테리어 | **[리얼스코어 78점] 로지텍 MX 크리에이티브 콘솔 장단점·실사용자 교차 검증** | 로지텍 MX 크리에이티브 콘솔 (데스크테리어) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-creative-console) |
 | 데스크테리어 | **[리얼스코어 88점] AULA F87 Pro 장단점·실사용자 교차 검증** | AULA F87 Pro (데스크테리어) — 리얼 스코어 88점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/aula-f87-pro-keyboard) |
 | 데스크테리어 | **[리얼스코어 74점] 사테치 200W 6포트 GaN 충전기 장단점·실사용자 교차 검증** | 사테치 200W 6포트 GaN 충전기 (데스크테리어) — 리얼 스코어 74점, 쿠팡 실가격 82,000원. 리뷰 영상 1편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-prime-200w-charger) |
@@ -62,9 +65,6 @@
 | 로봇청소기 | **[리얼스코어 68점] 에코백스 디봇 X2 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 X2 옴니 (로봇청소기) — 리얼 스코어 68점, 쿠팡 실가격 985,900원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-x2-omni) |
 | 오디오 | **[리얼스코어 83점] 보스 QC Ultra 헤드폰 장단점·실사용자 교차 검증** | 보스 QC Ultra 헤드폰 (오디오) — 리얼 스코어 83점, 쿠팡 실가격 359,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/bose-qc-ultra-headphones) |
 | 미니PC | **[리얼스코어 82점] 비링크 SER8 미니PC 장단점·실사용자 교차 검증** | 비링크 SER8 미니PC (미니PC) — 리얼 스코어 82점, 최저가 확인 가능. 리뷰 영상 2편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/beelink-ser8-mini-pc) |
-| 태블릿 | **[리얼스코어 74점] 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) 장단점·실사용자 교차 검증** | 레노버 리전 탭 Y700 시리즈 (3세대/4세대/5세대) (태블릿) — 리얼 스코어 74점, 쿠팡 실가격 999,000원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-legion-tab-y700-gen3) |
-| 태블릿 | **[리얼스코어 78점] Apple 아이패드 에어 M2 11인치 장단점·실사용자 교차 검증** | Apple 아이패드 에어 M2 11인치 (태블릿) — 리얼 스코어 78점, 최저가 확인 가능. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-air-m2-11) |
-| 노트북 | **[리얼스코어 72점] 레노버 씽크패드 X1 카본 Gen 12 장단점·실사용자 교차 검증** | 레노버 씽크패드 X1 카본 Gen 12 (노트북) — 리얼 스코어 72점, 쿠팡 실가격 26,130원. 리뷰 영상 5편 교차 검증 (실사용자 반전·주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lenovo-thinkpad-x1-carbon-g12) |
 
 ---
 
@@ -72,21 +72,21 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 크리에이티브 콘솔 vs AULA F87 Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f87-pro-keyboard-vs-logitech-mx-creative-console) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 크리에이티브 콘솔 vs 사테치 200W 6포트 GaN 충전기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-prime-200w-charger-vs-logitech-mx-creative-console) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 크리에이티브 콘솔 vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-creative-console-vs-razer-viper-v3-pro) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 크리에이티브 콘솔 vs 아우라 F99 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f99-keyboard-vs-logitech-mx-creative-console) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 크리에이티브 콘솔 vs 누피 Air75 V2 로우프로파일 키보드 (NuPhy Air75 Series) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-creative-console-vs-nuphy-air75-v2) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 크리에이티브 콘솔 vs 키크론 Q1 Pro 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/keychron-q1-pro-vs-logitech-mx-creative-console) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 크리에이티브 콘솔 vs 로지텍 MX Master 3S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-creative-console-vs-logitech-mx-master-3s) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] AULA F87 Pro vs 사테치 200W 6포트 GaN 충전기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-prime-200w-charger-vs-aula-f87-pro-keyboard) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] AULA F87 Pro vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f87-pro-keyboard-vs-razer-viper-v3-pro) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] AULA F87 Pro vs 아우라 F99 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f87-pro-keyboard-vs-aula-f99-keyboard) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] AULA F87 Pro vs 누피 Air75 V2 로우프로파일 키보드 (NuPhy Air75 Series) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f87-pro-keyboard-vs-nuphy-air75-v2) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] AULA F87 Pro vs 키크론 Q1 Pro 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f87-pro-keyboard-vs-keychron-q1-pro) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] AULA F87 Pro vs 로지텍 MX Master 3S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f87-pro-keyboard-vs-logitech-mx-master-3s) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 사테치 200W 6포트 GaN 충전기 vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-prime-200w-charger-vs-razer-viper-v3-pro) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 사테치 200W 6포트 GaN 충전기 vs 아우라 F99 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-prime-200w-charger-vs-aula-f99-keyboard) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs 로지텍 MX 크리에이티브 콘솔 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-logitech-mx-creative-console) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs AULA F87 Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-aula-f87-pro-keyboard) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs 사테치 200W 6포트 GaN 충전기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-prime-200w-charger-vs-audioengine-a2-plus-wireless) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-razer-viper-v3-pro) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs 아우라 F99 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-aula-f99-keyboard) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs 누피 Air75 V2 로우프로파일 키보드 (NuPhy Air75 Series) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-nuphy-air75-v2) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs 키크론 Q1 Pro 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-keychron-q1-pro) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 오디오엔진 A2+ Wireless vs 로지텍 MX Master 3S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-logitech-mx-master-3s) |
+| 노트북 1:1 비교 | **[1:1 비교] 에이서 스위프트 14 AI vs 레노버 요가 슬림 7x — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/acer-swift-go-14-ai-vs-lenovo-yoga-slim-7x) |
+| 노트북 1:1 비교 | **[1:1 비교] 에이서 스위프트 14 AI vs 삼성 갤럭시북5 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/acer-swift-go-14-ai-vs-samsung-galaxy-book5-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 에이서 스위프트 14 AI vs Apple 맥북 에어 M4 13인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/acer-swift-go-14-ai-vs-apple-macbook-air-m4-13) |
+| 노트북 1:1 비교 | **[1:1 비교] 에이서 스위프트 14 AI vs ASUS ROG 제피러스 G14 OLED (2024) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/acer-swift-go-14-ai-vs-asus-rog-zephyrus-g14-oled) |
+| 노트북 1:1 비교 | **[1:1 비교] 에이서 스위프트 14 AI vs 삼성 갤럭시북4 프로 16인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/acer-swift-go-14-ai-vs-samsung-galaxy-book4-pro-16) |
+| 노트북 1:1 비교 | **[1:1 비교] 에이서 스위프트 14 AI vs 레노버 씽크패드 X1 카본 Gen 12 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/acer-swift-go-14-ai-vs-lenovo-thinkpad-x1-carbon-g12) |
+| 노트북 1:1 비교 | **[1:1 비교] 에이서 스위프트 14 AI vs LG 그램 프로 16 (2026) — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/acer-swift-go-14-ai-vs-lg-gram-pro-16) |
 
 ---
 
