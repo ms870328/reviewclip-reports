@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 13. 08:19 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 13. 17:02 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 모니터 | **[리얼스코어 78점] Apple 스튜디오 디스플레이 장단점·실사용자 교차 검증** | Apple 스튜디오 디스플레이 (모니터) — 리얼 스코어 78점, 쿠팡 기준가 2,499,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-studio-display) |
+| 모니터 | **[리얼스코어 74점] 삼성 스마트모니터 M8 장단점·실사용자 교차 검증** | 삼성 스마트모니터 M8 (모니터) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-smart-monitor-m8) |
+| 모니터 | **[리얼스코어 83점] LG 듀얼업 모니터 28MQ780 장단점·실사용자 교차 검증** | LG 듀얼업 모니터 28MQ780 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-dualup-28mq780) |
 | 모니터 | **[리얼스코어 83점] 델 S2722QC 4K 모니터 장단점·실사용자 교차 검증** | 델 S2722QC 4K 모니터 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-s2722qc) |
 | 모니터 | **[리얼스코어 83점] MSI MPG 321URX QD-OLED 장단점·실사용자 교차 검증** | MSI MPG 321URX QD-OLED (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/msi-321urx-oled) |
 | 노트북 | **[리얼스코어 84점] 애플 맥북에어 M4 13인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M4 13인치 (노트북) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13-2) |
@@ -38,7 +41,7 @@
 | 생활가전 | **[리얼스코어 76점] 위닉스 뽀송 인버터 제습기 22L 장단점·실사용자 교차 검증** | 위닉스 뽀송 인버터 제습기 22L (생활가전) — 리얼 스코어 76점, 쿠팡 기준가 439,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/winix-bbo-song-22l) |
 | 생활가전 | **[리얼스코어 82점] 삼성 더 무빙스타일 장단점·실사용자 교차 검증** | 삼성 더 무빙스타일 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 839,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-moving-style-32) |
 | 생활가전 | **[리얼스코어 72점] 닌자 콤비 올인원 멀티쿠커 장단점·실사용자 교차 검증** | 닌자 콤비 올인원 멀티쿠커 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 109,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-combi-multicooker) |
-| 생활가전 | **[리얼스코어 68점] 닌자 크리미 아이스크림 메이커 장단점·실사용자 교차 검증** | 닌자 크리미 아이스크림 메이커 (생활가전) — 리얼 스코어 68점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-creami) |
+| 생활가전 | **[리얼스코어 68점] 닌자 크리미 아이스크림 메이커 장단점·실사용자 교차 검증** | 닌자 크리미 아이스크림 메이커 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 103,550원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-creami) |
 | 생활가전 | **[리얼스코어 68점] 샤크 클린센스 IQ 무선청소기 장단점·실사용자 교차 검증** | 샤크 클린센스 IQ 무선청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 18,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/shark-cleansense-iq) |
 | 생활가전 | **[리얼스코어 58점] 미닉스 더 플렌더 음식물처리기 장단점·실사용자 교차 검증** | 미닉스 더 플렌더 음식물처리기 (생활가전) — 리얼 스코어 58점, 쿠팡 기준가 209,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/minix-the-flender) |
 | 로봇청소기 | **[리얼스코어 78점] 로보락 Saros 10R 장단점·실사용자 교차 검증** | 로보락 Saros 10R (로봇청소기) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-saros-10r) |
@@ -62,9 +65,6 @@
 | 미니PC | **[리얼스코어 83점] GMKtec NucBox K8 Plus 미니PC 장단점·실사용자 교차 검증** | GMKtec NucBox K8 Plus 미니PC (미니PC) — 리얼 스코어 83점, 쿠팡 기준가 11,150원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/gmktec-nucbox-k8) |
 | 오디오 | **[리얼스코어 78점] 소니 WF-1000XM5 무선 이어폰 장단점·실사용자 교차 검증** | 소니 WF-1000XM5 무선 이어폰 (오디오) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wf-1000xm5) |
 | 노트북 | **[리얼스코어 84점] 삼성 갤럭시북4 프로 16인치 장단점·실사용자 교차 검증** | 삼성 갤럭시북4 프로 16인치 (노트북) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book4-pro-16) |
-| 모니터 | **[리얼스코어 84점] 델 울트라샤프 U2723QE 4K 모니터 장단점·실사용자 교차 검증** | 델 울트라샤프 U2723QE 4K 모니터 (모니터) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-ultrasharp-u2723qe) |
-| 생활가전 | **[리얼스코어 74점] 다이슨 에어랩 i.d. 멀티 스타일러 장단점·실사용자 교차 검증** | 다이슨 에어랩 i.d. 멀티 스타일러 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 459,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dyson-airwrap-id) |
-| 로봇청소기 | **[리얼스코어 68점] 에코백스 디봇 X2 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 X2 옴니 (로봇청소기) — 리얼 스코어 68점, 쿠팡 기준가 985,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-x2-omni) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 모니터 1:1 비교 | **[1:1 비교] 델 S2722QC 4K 모니터 vs MSI MPG 321URX QD-OLED — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-s2722qc-vs-msi-321urx-oled) |
-| 모니터 1:1 비교 | **[1:1 비교] 델 S2722QC 4K 모니터 vs 삼성 오디세이 OLED G6 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-s2722qc-vs-samsung-odyssey-oled-g6) |
-| 모니터 1:1 비교 | **[1:1 비교] 델 S2722QC 4K 모니터 vs 델 울트라샤프 U2723QE 4K 모니터 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-s2722qc-vs-dell-ultrasharp-u2723qe) |
-| 모니터 1:1 비교 | **[1:1 비교] 델 S2722QC 4K 모니터 vs LG 울트라기어 32GS95UE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-s2722qc-vs-lg-ultragear-32gs95ue) |
-| 모니터 1:1 비교 | **[1:1 비교] 델 S2722QC 4K 모니터 vs 삼성 오디세이 OLED G8 모니터 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-s2722qc-vs-samsung-odyssey-oled-g8) |
+| 모니터 1:1 비교 | **[1:1 비교] Apple 스튜디오 디스플레이 vs 삼성 스마트모니터 M8 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-samsung-smart-monitor-m8) |
+| 모니터 1:1 비교 | **[1:1 비교] Apple 스튜디오 디스플레이 vs LG 듀얼업 모니터 28MQ780 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-lg-dualup-28mq780) |
+| 모니터 1:1 비교 | **[1:1 비교] Apple 스튜디오 디스플레이 vs 델 S2722QC 4K 모니터 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-dell-s2722qc) |
+| 모니터 1:1 비교 | **[1:1 비교] Apple 스튜디오 디스플레이 vs MSI MPG 321URX QD-OLED — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-msi-321urx-oled) |
+| 모니터 1:1 비교 | **[1:1 비교] Apple 스튜디오 디스플레이 vs 삼성 오디세이 OLED G6 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-samsung-odyssey-oled-g6) |
 
 ---
 
