@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 14. 08:00 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 14. 17:40 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 83점] 엘가토 스트림덱 MK.2 장단점·실사용자 교차 검증** | 엘가토 스트림덱 MK.2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 217,560원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/elgato-stream-deck-mk2) |
+| 데스크테리어 | **[리얼스코어 83점] 벤큐 스크린바 헤일로2 장단점·실사용자 교차 검증** | 벤큐 스크린바 헤일로2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 56,600원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/benq-screenbar-halo) |
+| 데스크테리어 | **[리얼스코어 86점] 로지텍 G PRO X SUPERLIGHT 2 장단점·실사용자 교차 검증** | 로지텍 G PRO X SUPERLIGHT 2 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 139,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-g-pro-x-superlight-2) |
 | 데스크테리어 | **[리얼스코어 86점] 로지텍 MX Keys S 장단점·실사용자 교차 검증** | 로지텍 MX Keys S (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 141,700원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-keys-s) |
 | 모니터 | **[리얼스코어 74점] 삼성전자 뷰피니티 S9 S27C900 장단점·실사용자 교차 검증** | 삼성전자 뷰피니티 S9 S27C900 (모니터) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-viewfinity-s9) |
 | 모니터 | **[리얼스코어 85점] LG 27GR95QE 장단점·실사용자 교차 검증** | LG 27GR95QE (모니터) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-27gr95qe-oled) |
@@ -62,9 +65,6 @@
 | 생활가전 | **[리얼스코어 68점] 삼성 갤럭시 워치 울트라 장단점·실사용자 교차 검증** | 삼성 갤럭시 워치 울트라 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 888,810원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-watch-ultra) |
 | 노트북 | **[리얼스코어 79점] ASUS ROG 제피러스 G14 OLED 장단점·실사용자 교차 검증** | ASUS ROG 제피러스 G14 OLED (노트북) — 리얼 스코어 79점, 쿠팡 기준가 6,539,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/asus-rog-zephyrus-g14-oled) |
 | 데스크테리어 | **[리얼스코어 82점] 누피 Air75 V2 로우프로파일 키보드 장단점·실사용자 교차 검증** | 누피 Air75 V2 로우프로파일 키보드 (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nuphy-air75-v2) |
-| 생활가전 | **[리얼스코어 83점] LG 스탠바이미 2 장단점·실사용자 교차 검증** | LG 스탠바이미 2 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 1,130,560원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-stanbyme-2) |
-| 로봇청소기 | **[리얼스코어 82점] 나르왈 프레오 X 울트라 장단점·실사용자 교차 검증** | 나르왈 프레오 X 울트라 (로봇청소기) — 리얼 스코어 82점, 쿠팡 기준가 532,530원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/narwal-freo-x-ultra) |
-| 생활가전 | **[리얼스코어 82점] LG 퓨리케어 오브제컬렉션 에어로퍼니처 장단점·실사용자 교차 검증** | LG 퓨리케어 오브제컬렉션 에어로퍼니처 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 353,290원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-puricare-aerofurniture) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX Keys S vs 오디오엔진 A2+ Wireless — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-logitech-mx-keys-s) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX Keys S vs 로지텍 MX 크리에이티브 콘솔 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-creative-console-vs-logitech-mx-keys-s) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX Keys S vs AULA F87 Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f87-pro-keyboard-vs-logitech-mx-keys-s) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX Keys S vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-keys-s-vs-razer-viper-v3-pro) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX Keys S vs 아우라 F99 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-f99-keyboard-vs-logitech-mx-keys-s) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 벤큐 스크린바 헤일로2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-screenbar-halo-vs-elgato-stream-deck-mk2) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 로지텍 G PRO X SUPERLIGHT 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/elgato-stream-deck-mk2-vs-logitech-g-pro-x-superlight-2) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 로지텍 MX Keys S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/elgato-stream-deck-mk2-vs-logitech-mx-keys-s) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 오디오엔진 A2+ Wireless — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-elgato-stream-deck-mk2) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 로지텍 MX 크리에이티브 콘솔 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/elgato-stream-deck-mk2-vs-logitech-mx-creative-console) |
 
 ---
 
