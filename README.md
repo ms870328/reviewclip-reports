@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 14. 17:40 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 15. 12:58 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 78점] 칼디짓 TS4 썬더볼트 독 장단점·실사용자 교차 검증** | 칼디짓 TS4 썬더볼트 독 (데스크테리어) — 리얼 스코어 78점, 쿠팡 기준가 599,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/caldigit-ts4) |
+| 노트북 | **[리얼스코어 87점] 애플 맥북에어 M4 13인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M4 13인치 (노트북) — 리얼 스코어 87점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13-3) |
+| 로봇청소기 | **[리얼스코어 73점] LG 코드제로 R5 장단점·실사용자 교차 검증** | LG 코드제로 R5 (로봇청소기) — 리얼 스코어 73점, 쿠팡 기준가 497,020원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-codezero-r5) |
 | 데스크테리어 | **[리얼스코어 83점] 엘가토 스트림덱 MK.2 장단점·실사용자 교차 검증** | 엘가토 스트림덱 MK.2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 217,560원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/elgato-stream-deck-mk2) |
 | 데스크테리어 | **[리얼스코어 83점] 벤큐 스크린바 헤일로2 장단점·실사용자 교차 검증** | 벤큐 스크린바 헤일로2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 56,600원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/benq-screenbar-halo) |
 | 데스크테리어 | **[리얼스코어 86점] 로지텍 G PRO X SUPERLIGHT 2 장단점·실사용자 교차 검증** | 로지텍 G PRO X SUPERLIGHT 2 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 139,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-g-pro-x-superlight-2) |
@@ -62,9 +65,6 @@
 | 생활가전 | **[리얼스코어 68점] 샤오미 미지아 무선 물걸레 청소기 장단점·실사용자 교차 검증** | 샤오미 미지아 무선 물걸레 청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 109,600원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-mijia-wet-vacuum) |
 | 미니PC | **[리얼스코어 78점] MSI 클로 8 AI+ UMPC 장단점·실사용자 교차 검증** | MSI 클로 8 AI+ UMPC (미니PC) — 리얼 스코어 78점, 쿠팡 기준가 899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/msi-claw-8-ai-plus) |
 | 오디오 | **[리얼스코어 78점] 보스 QC 울트라 이어버드 장단점·실사용자 교차 검증** | 보스 QC 울트라 이어버드 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 299,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/bose-qc-ultra-earbuds) |
-| 생활가전 | **[리얼스코어 68점] 삼성 갤럭시 워치 울트라 장단점·실사용자 교차 검증** | 삼성 갤럭시 워치 울트라 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 888,810원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-watch-ultra) |
-| 노트북 | **[리얼스코어 79점] ASUS ROG 제피러스 G14 OLED 장단점·실사용자 교차 검증** | ASUS ROG 제피러스 G14 OLED (노트북) — 리얼 스코어 79점, 쿠팡 기준가 6,539,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/asus-rog-zephyrus-g14-oled) |
-| 데스크테리어 | **[리얼스코어 82점] 누피 Air75 V2 로우프로파일 키보드 장단점·실사용자 교차 검증** | 누피 Air75 V2 로우프로파일 키보드 (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nuphy-air75-v2) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 벤큐 스크린바 헤일로2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-screenbar-halo-vs-elgato-stream-deck-mk2) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 로지텍 G PRO X SUPERLIGHT 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/elgato-stream-deck-mk2-vs-logitech-g-pro-x-superlight-2) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 로지텍 MX Keys S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/elgato-stream-deck-mk2-vs-logitech-mx-keys-s) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 오디오엔진 A2+ Wireless — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-elgato-stream-deck-mk2) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 엘가토 스트림덱 MK.2 vs 로지텍 MX 크리에이티브 콘솔 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/elgato-stream-deck-mk2-vs-logitech-mx-creative-console) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 엘가토 스트림덱 MK.2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/caldigit-ts4-vs-elgato-stream-deck-mk2) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 벤큐 스크린바 헤일로2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-screenbar-halo-vs-caldigit-ts4) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 로지텍 G PRO X SUPERLIGHT 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/caldigit-ts4-vs-logitech-g-pro-x-superlight-2) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 로지텍 MX Keys S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/caldigit-ts4-vs-logitech-mx-keys-s) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 오디오엔진 A2+ Wireless — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-caldigit-ts4) |
 
 ---
 
