@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 15. 23:44 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 16. 12:04 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 82점] 로지텍 리프트 버티컬 마우스 장단점·실사용자 교차 검증** | 로지텍 리프트 버티컬 마우스 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 64,300원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-lift-vertical) |
+| 데스크테리어 | **[리얼스코어 86점] 유그린 넥소드 100W 충전기 장단점·실사용자 교차 검증** | 유그린 넥소드 100W 충전기 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 60,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ugreen-nexode-100w) |
+| 노트북 | **[리얼스코어 88점] 애플 맥북 에어 13 M4 장단점·실사용자 교차 검증** | 애플 맥북 에어 13 M4 (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-13-m4) |
 | 데스크테리어 | **[리얼스코어 78점] 칼디짓 TS4 썬더볼트 독 장단점·실사용자 교차 검증** | 칼디짓 TS4 썬더볼트 독 (데스크테리어) — 리얼 스코어 78점, 쿠팡 기준가 599,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/caldigit-ts4) |
 | 노트북 | **[리얼스코어 87점] 애플 맥북에어 M4 13인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M4 13인치 (노트북) — 리얼 스코어 87점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13-3) |
 | 로봇청소기 | **[리얼스코어 73점] LG 코드제로 R5 장단점·실사용자 교차 검증** | LG 코드제로 R5 (로봇청소기) — 리얼 스코어 73점, 쿠팡 기준가 497,020원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-codezero-r5) |
@@ -62,9 +65,6 @@
 | 오디오 | **[리얼스코어 84점] QCY HT08 멜로버즈 프로 장단점·실사용자 교차 검증** | QCY HT08 멜로버즈 프로 (오디오) — 리얼 스코어 84점, 쿠팡 기준가 43,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/qcy-ht08-melobuds-pro) |
 | 로봇청소기 | **[리얼스코어 83점] 드리미 L20 Ultra 로봇청소기 장단점·실사용자 교차 검증** | 드리미 L20 Ultra 로봇청소기 (로봇청소기) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-l20-ultra) |
 | 데스크테리어 | **[리얼스코어 88점] 아우라 F99 무선 기계식 키보드 장단점·실사용자 교차 검증** | 아우라 F99 무선 기계식 키보드 (데스크테리어) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/aula-f99-keyboard) |
-| 생활가전 | **[리얼스코어 68점] 샤오미 미지아 무선 물걸레 청소기 장단점·실사용자 교차 검증** | 샤오미 미지아 무선 물걸레 청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 109,600원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-mijia-wet-vacuum) |
-| 미니PC | **[리얼스코어 78점] MSI 클로 8 AI+ UMPC 장단점·실사용자 교차 검증** | MSI 클로 8 AI+ UMPC (미니PC) — 리얼 스코어 78점, 쿠팡 기준가 899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/msi-claw-8-ai-plus) |
-| 오디오 | **[리얼스코어 78점] 보스 QC 울트라 이어버드 장단점·실사용자 교차 검증** | 보스 QC 울트라 이어버드 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 299,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/bose-qc-ultra-earbuds) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 엘가토 스트림덱 MK.2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/caldigit-ts4-vs-elgato-stream-deck-mk2) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 벤큐 스크린바 헤일로2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-screenbar-halo-vs-caldigit-ts4) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 로지텍 G PRO X SUPERLIGHT 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/caldigit-ts4-vs-logitech-g-pro-x-superlight-2) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 로지텍 MX Keys S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/caldigit-ts4-vs-logitech-mx-keys-s) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 칼디짓 TS4 썬더볼트 독 vs 오디오엔진 A2+ Wireless — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/audioengine-a2-plus-wireless-vs-caldigit-ts4) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 리프트 버티컬 마우스 vs 유그린 넥소드 100W 충전기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-lift-vertical-vs-ugreen-nexode-100w) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 리프트 버티컬 마우스 vs 칼디짓 TS4 썬더볼트 독 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/caldigit-ts4-vs-logitech-lift-vertical) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 리프트 버티컬 마우스 vs 엘가토 스트림덱 MK.2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/elgato-stream-deck-mk2-vs-logitech-lift-vertical) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 리프트 버티컬 마우스 vs 벤큐 스크린바 헤일로2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-screenbar-halo-vs-logitech-lift-vertical) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 리프트 버티컬 마우스 vs 로지텍 G PRO X SUPERLIGHT 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-g-pro-x-superlight-2-vs-logitech-lift-vertical) |
 
 ---
 
