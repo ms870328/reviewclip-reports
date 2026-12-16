@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 16. 17:57 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 17. 03:14 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,10 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 로봇청소기 | **[리얼스코어 78점] 삼성 비스포크 AI 스팀 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 스팀 (로봇청소기) — 리얼 스코어 78점, 쿠팡 기준가 1,377,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-steam) |
+| 로봇청소기 | **[리얼스코어 74점] 로보락 Q Revo S 장단점·실사용자 교차 검증** | 로보락 Q Revo S (로봇청소기) — 리얼 스코어 74점, 쿠팡 기준가 23,650원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-q-revo-s) |
+| 미니PC | **[리얼스코어 88점] 애플 맥 스튜디오 M2 Max 장단점·실사용자 교차 검증** | 애플 맥 스튜디오 M2 Max (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-studio-m2-max) |
+| 생활가전 | **[리얼스코어 68점] 마비노기 모바일 장단점·실사용자 교차 검증** | 마비노기 모바일 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 28,310원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/mabinogi-mobile) |
 | 미니PC | **[리얼스코어 72점] 레노버 리전 고 UMPC 장단점·실사용자 교차 검증** | 레노버 리전 고 UMPC (미니PC) — 리얼 스코어 72점, 쿠팡 기준가 899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lenovo-legion-go) |
 | 미니PC | **[리얼스코어 88점] 밸브 스팀덱 OLED 장단점·실사용자 교차 검증** | 밸브 스팀덱 OLED (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/steam-deck-oled) |
 | 미니PC | **[리얼스코어 78점] 비링크 EQ12 장단점·실사용자 교차 검증** | 비링크 EQ12 (미니PC) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/beelink-eq12-mini-pc) |
@@ -61,10 +65,6 @@
 | 생활가전 | **[리얼스코어 58점] 미닉스 더 플렌더 음식물처리기 장단점·실사용자 교차 검증** | 미닉스 더 플렌더 음식물처리기 (생활가전) — 리얼 스코어 58점, 쿠팡 기준가 209,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/minix-the-flender) |
 | 로봇청소기 | **[리얼스코어 78점] 로보락 Saros 10R 장단점·실사용자 교차 검증** | 로보락 Saros 10R (로봇청소기) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-saros-10r) |
 | 로봇청소기 | **[리얼스코어 82점] 나르왈 프레오 Z 울트라 장단점·실사용자 교차 검증** | 나르왈 프레오 Z 울트라 (로봇청소기) — 리얼 스코어 82점, 쿠팡 기준가 1,640,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/narwal-freo-z-ultra) |
-| 로봇청소기 | **[리얼스코어 83점] 모바 P50 Pro Ultra 장단점·실사용자 교차 검증** | 모바 P50 Pro Ultra (로봇청소기) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/mova-p50-pro-ultra) |
-| 로봇청소기 | **[리얼스코어 78점] 에코백스 디봇 X8 프로 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 X8 프로 옴니 (로봇청소기) — 리얼 스코어 78점, 쿠팡 기준가 775,030원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-x8-pro-omni) |
-| 로봇청소기 | **[리얼스코어 78점] 드리미 X50 Ultra 장단점·실사용자 교차 검증** | 드리미 X50 Ultra (로봇청소기) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dreame-x50-ultra) |
-| 로봇청소기 | **[리얼스코어 82점] 로보락 Qrevo Curv 장단점·실사용자 교차 검증** | 로보락 Qrevo Curv (로봇청소기) — 리얼 스코어 82점, 쿠팡 기준가 1,090,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-curv) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 미니PC 1:1 비교 | **[1:1 비교] 레노버 리전 고 UMPC vs 밸브 스팀덱 OLED — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-go-vs-steam-deck-oled) |
-| 미니PC 1:1 비교 | **[1:1 비교] 레노버 리전 고 UMPC vs 비링크 EQ12 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/beelink-eq12-mini-pc-vs-lenovo-legion-go) |
-| 미니PC 1:1 비교 | **[1:1 비교] 레노버 리전 고 UMPC vs ASUS ROG Ally X — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-ally-x-vs-lenovo-legion-go) |
-| 미니PC 1:1 비교 | **[1:1 비교] 레노버 리전 고 UMPC vs MSI 클로 8 AI+ UMPC — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-go-vs-msi-claw-8-ai-plus) |
-| 미니PC 1:1 비교 | **[1:1 비교] 레노버 리전 고 UMPC vs GMKtec NucBox K8 Plus 미니PC — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/gmktec-nucbox-k8-vs-lenovo-legion-go) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 로보락 Q Revo S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-q-revo-s-vs-samsung-bespoke-ai-steam) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs LG 코드제로 R5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-codezero-r5-vs-samsung-bespoke-ai-steam) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 로보락 Saros 10R — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-saros-10r-vs-samsung-bespoke-ai-steam) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 나르왈 프레오 Z 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/narwal-freo-z-ultra-vs-samsung-bespoke-ai-steam) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 모바 P50 Pro Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/mova-p50-pro-ultra-vs-samsung-bespoke-ai-steam) |
 
 ---
 
