@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 17. 23:32 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 18. 07:56 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,10 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 83점] 삼성 비스포크 제트 AI 장단점·실사용자 교차 검증** | 삼성 비스포크 제트 AI (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 1,455,470원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-jet-ai) |
+| 생활가전 | **[리얼스코어 72점] 스마트카라 400 Pro 장단점·실사용자 교차 검증** | 스마트카라 400 Pro (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 379,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/smartcara-400-pro) |
+| 생활가전 | **[리얼스코어 88점] 드롱기 마그니피카 S 장단점·실사용자 교차 검증** | 드롱기 마그니피카 S (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 508,500원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/delonghi-magnifica-s) |
+| 생활가전 | **[리얼스코어 83점] 브레빌 바리스타 익스프레스 임프레스 BES876 장단점·실사용자 교차 검증** | 브레빌 바리스타 익스프레스 임프레스 BES876 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/breville-bes876) |
 | 생활가전 | **[리얼스코어 65점] 발뮤다 더 토스터 프로 장단점·실사용자 교차 검증** | 발뮤다 더 토스터 프로 (생활가전) — 리얼 스코어 65점, 쿠팡 기준가 352,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/balmuda-the-toaster-pro) |
 | 생활가전 | **[리얼스코어 83점] 다이슨 에어스트레이트 스트레이트너 장단점·실사용자 교차 검증** | 다이슨 에어스트레이트 스트레이트너 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 460,200원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dyson-airstrait) |
 | 생활가전 | **[리얼스코어 88점] 삼성 비스포크 AI 콤보 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 콤보 (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 4,099,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-combo) |
@@ -61,10 +65,6 @@
 | 생활가전 | **[리얼스코어 76점] 위닉스 뽀송 인버터 제습기 22L 장단점·실사용자 교차 검증** | 위닉스 뽀송 인버터 제습기 22L (생활가전) — 리얼 스코어 76점, 쿠팡 기준가 439,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/winix-bbo-song-22l) |
 | 생활가전 | **[리얼스코어 82점] 삼성 더 무빙스타일 장단점·실사용자 교차 검증** | 삼성 더 무빙스타일 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 839,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-moving-style-32) |
 | 생활가전 | **[리얼스코어 72점] 닌자 콤비 올인원 멀티쿠커 장단점·실사용자 교차 검증** | 닌자 콤비 올인원 멀티쿠커 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 109,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-combi-multicooker) |
-| 생활가전 | **[리얼스코어 68점] 닌자 크리미 아이스크림 메이커 장단점·실사용자 교차 검증** | 닌자 크리미 아이스크림 메이커 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 103,550원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-creami) |
-| 생활가전 | **[리얼스코어 68점] 샤크 클린센스 IQ 무선청소기 장단점·실사용자 교차 검증** | 샤크 클린센스 IQ 무선청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 18,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/shark-cleansense-iq) |
-| 생활가전 | **[리얼스코어 58점] 미닉스 더 플렌더 음식물처리기 장단점·실사용자 교차 검증** | 미닉스 더 플렌더 음식물처리기 (생활가전) — 리얼 스코어 58점, 쿠팡 기준가 209,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/minix-the-flender) |
-| 로봇청소기 | **[리얼스코어 78점] 로보락 Saros 10R 장단점·실사용자 교차 검증** | 로보락 Saros 10R (로봇청소기) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-saros-10r) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 다이슨 에어스트레이트 스트레이트너 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-dyson-airstrait) |
-| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 삼성 비스포크 AI 콤보 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-samsung-bespoke-ai-combo) |
-| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs LG 트롬 오브제컬렉션 워시타워 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-lg-tromm-washtower) |
-| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 위닉스 뽀송 인버터 제습기 22L — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 삼성 더 무빙스타일 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-samsung-moving-style-32) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 스마트카라 400 Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-bespoke-jet-ai-vs-smartcara-400-pro) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 드롱기 마그니피카 S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-magnifica-s-vs-samsung-bespoke-jet-ai) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 브레빌 바리스타 익스프레스 임프레스 BES876 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/breville-bes876-vs-samsung-bespoke-jet-ai) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 발뮤다 더 토스터 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-samsung-bespoke-jet-ai) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 다이슨 에어스트레이트 스트레이트너 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airstrait-vs-samsung-bespoke-jet-ai) |
 
 ---
 
