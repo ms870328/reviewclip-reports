@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 17. 09:58 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 17. 23:32 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,21 +15,20 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 65점] 발뮤다 더 토스터 프로 장단점·실사용자 교차 검증** | 발뮤다 더 토스터 프로 (생활가전) — 리얼 스코어 65점, 쿠팡 기준가 352,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/balmuda-the-toaster-pro) |
+| 생활가전 | **[리얼스코어 83점] 다이슨 에어스트레이트 스트레이트너 장단점·실사용자 교차 검증** | 다이슨 에어스트레이트 스트레이트너 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 460,200원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dyson-airstrait) |
 | 생활가전 | **[리얼스코어 88점] 삼성 비스포크 AI 콤보 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 콤보 (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 4,099,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-combo) |
 | 생활가전 | **[리얼스코어 86점] LG 트롬 오브제컬렉션 워시타워 장단점·실사용자 교차 검증** | LG 트롬 오브제컬렉션 워시타워 (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 2,029,920원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-tromm-washtower) |
 | 로봇청소기 | **[리얼스코어 82점] 샤오미 로봇청소기 X20+ 장단점·실사용자 교차 검증** | 샤오미 로봇청소기 X20+ (로봇청소기) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-robot-vacuum-x20-plus) |
 | 로봇청소기 | **[리얼스코어 78점] 삼성 비스포크 AI 스팀 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 스팀 (로봇청소기) — 리얼 스코어 78점, 쿠팡 기준가 1,377,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-steam) |
-| 로봇청소기 | **[리얼스코어 74점] 로보락 Q Revo S 장단점·실사용자 교차 검증** | 로보락 Q Revo S (로봇청소기) — 리얼 스코어 74점, 쿠팡 기준가 23,650원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-q-revo-s) |
+| 로봇청소기 | **[리얼스코어 74점] 로보락 Q Revo S 장단점·실사용자 교차 검증** | 로보락 Q Revo S (로봇청소기) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-q-revo-s) |
 | 미니PC | **[리얼스코어 88점] 애플 맥 스튜디오 M2 Max 장단점·실사용자 교차 검증** | 애플 맥 스튜디오 M2 Max (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-studio-m2-max) |
-| 생활가전 | **[리얼스코어 68점] 마비노기 모바일 장단점·실사용자 교차 검증** | 마비노기 모바일 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 28,310원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/mabinogi-mobile) |
 | 미니PC | **[리얼스코어 72점] 레노버 리전 고 UMPC 장단점·실사용자 교차 검증** | 레노버 리전 고 UMPC (미니PC) — 리얼 스코어 72점, 쿠팡 기준가 899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lenovo-legion-go) |
 | 미니PC | **[리얼스코어 88점] 밸브 스팀덱 OLED 장단점·실사용자 교차 검증** | 밸브 스팀덱 OLED (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/steam-deck-oled) |
 | 미니PC | **[리얼스코어 78점] 비링크 EQ12 장단점·실사용자 교차 검증** | 비링크 EQ12 (미니PC) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/beelink-eq12-mini-pc) |
 | 데스크테리어 | **[리얼스코어 82점] 로지텍 리프트 버티컬 마우스 장단점·실사용자 교차 검증** | 로지텍 리프트 버티컬 마우스 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 64,300원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-lift-vertical) |
 | 데스크테리어 | **[리얼스코어 86점] 유그린 넥소드 100W 충전기 장단점·실사용자 교차 검증** | 유그린 넥소드 100W 충전기 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 60,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ugreen-nexode-100w) |
-| 노트북 | **[리얼스코어 88점] 애플 맥북 에어 13 M4 장단점·실사용자 교차 검증** | 애플 맥북 에어 13 M4 (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-13-m4) |
 | 데스크테리어 | **[리얼스코어 78점] 칼디짓 TS4 썬더볼트 독 장단점·실사용자 교차 검증** | 칼디짓 TS4 썬더볼트 독 (데스크테리어) — 리얼 스코어 78점, 쿠팡 기준가 599,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/caldigit-ts4) |
-| 노트북 | **[리얼스코어 87점] 애플 맥북에어 M4 13인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M4 13인치 (노트북) — 리얼 스코어 87점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13-3) |
 | 로봇청소기 | **[리얼스코어 73점] LG 코드제로 R5 장단점·실사용자 교차 검증** | LG 코드제로 R5 (로봇청소기) — 리얼 스코어 73점, 쿠팡 기준가 497,020원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-codezero-r5) |
 | 데스크테리어 | **[리얼스코어 83점] 엘가토 스트림덱 MK.2 장단점·실사용자 교차 검증** | 엘가토 스트림덱 MK.2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 217,560원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/elgato-stream-deck-mk2) |
 | 데스크테리어 | **[리얼스코어 83점] 벤큐 스크린바 헤일로2 장단점·실사용자 교차 검증** | 벤큐 스크린바 헤일로2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 56,600원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/benq-screenbar-halo) |
@@ -42,7 +41,6 @@
 | 모니터 | **[리얼스코어 83점] LG 듀얼업 모니터 28MQ780 장단점·실사용자 교차 검증** | LG 듀얼업 모니터 28MQ780 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-dualup-28mq780) |
 | 모니터 | **[리얼스코어 83점] 델 S2722QC 4K 모니터 장단점·실사용자 교차 검증** | 델 S2722QC 4K 모니터 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-s2722qc) |
 | 모니터 | **[리얼스코어 83점] MSI MPG 321URX QD-OLED 장단점·실사용자 교차 검증** | MSI MPG 321URX QD-OLED (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/msi-321urx-oled) |
-| 노트북 | **[리얼스코어 84점] 애플 맥북에어 M4 13인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M4 13인치 (노트북) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13-2) |
 | 데스크테리어 | **[리얼스코어 68점] 오디오엔진 A2+ Wireless 장단점·실사용자 교차 검증** | 오디오엔진 A2+ Wireless (데스크테리어) — 리얼 스코어 68점, 쿠팡 기준가 369,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/audioengine-a2-plus-wireless) |
 | 노트북 | **[리얼스코어 81점] 에이서 스위프트 14 AI 장단점·실사용자 교차 검증** | 에이서 스위프트 14 AI (노트북) — 리얼 스코어 81점, 쿠팡 기준가 1,129,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/acer-swift-go-14-ai) |
 | 미니PC | **[리얼스코어 89점] ASUS ROG Ally X 장단점·실사용자 교차 검증** | ASUS ROG Ally X (미니PC) — 리얼 스코어 89점, 쿠팡 기준가 899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/asus-rog-ally-x) |
@@ -65,6 +63,8 @@
 | 생활가전 | **[리얼스코어 72점] 닌자 콤비 올인원 멀티쿠커 장단점·실사용자 교차 검증** | 닌자 콤비 올인원 멀티쿠커 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 109,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-combi-multicooker) |
 | 생활가전 | **[리얼스코어 68점] 닌자 크리미 아이스크림 메이커 장단점·실사용자 교차 검증** | 닌자 크리미 아이스크림 메이커 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 103,550원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-creami) |
 | 생활가전 | **[리얼스코어 68점] 샤크 클린센스 IQ 무선청소기 장단점·실사용자 교차 검증** | 샤크 클린센스 IQ 무선청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 18,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/shark-cleansense-iq) |
+| 생활가전 | **[리얼스코어 58점] 미닉스 더 플렌더 음식물처리기 장단점·실사용자 교차 검증** | 미닉스 더 플렌더 음식물처리기 (생활가전) — 리얼 스코어 58점, 쿠팡 기준가 209,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/minix-the-flender) |
+| 로봇청소기 | **[리얼스코어 78점] 로보락 Saros 10R 장단점·실사용자 교차 검증** | 로보락 Saros 10R (로봇청소기) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-saros-10r) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs LG 트롬 오브제컬렉션 워시타워 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-tromm-washtower-vs-samsung-bespoke-ai-combo) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 마비노기 모바일 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/mabinogi-mobile-vs-samsung-bespoke-ai-combo) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 위닉스 뽀송 인버터 제습기 22L — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-bespoke-ai-combo-vs-winix-bbo-song-22l) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 삼성 더 무빙스타일 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-bespoke-ai-combo-vs-samsung-moving-style-32) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 닌자 콤비 올인원 멀티쿠커 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-combi-multicooker-vs-samsung-bespoke-ai-combo) |
+| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 다이슨 에어스트레이트 스트레이트너 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-dyson-airstrait) |
+| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 삼성 비스포크 AI 콤보 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-samsung-bespoke-ai-combo) |
+| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs LG 트롬 오브제컬렉션 워시타워 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-lg-tromm-washtower) |
+| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 위닉스 뽀송 인버터 제습기 22L — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 발뮤다 더 토스터 프로 vs 삼성 더 무빙스타일 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-samsung-moving-style-32) |
 
 ---
 
