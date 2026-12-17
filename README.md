@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 17. 03:14 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 17. 09:58 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 88점] 삼성 비스포크 AI 콤보 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 콤보 (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 4,099,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-combo) |
+| 생활가전 | **[리얼스코어 86점] LG 트롬 오브제컬렉션 워시타워 장단점·실사용자 교차 검증** | LG 트롬 오브제컬렉션 워시타워 (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 2,029,920원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-tromm-washtower) |
+| 로봇청소기 | **[리얼스코어 82점] 샤오미 로봇청소기 X20+ 장단점·실사용자 교차 검증** | 샤오미 로봇청소기 X20+ (로봇청소기) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-robot-vacuum-x20-plus) |
 | 로봇청소기 | **[리얼스코어 78점] 삼성 비스포크 AI 스팀 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 스팀 (로봇청소기) — 리얼 스코어 78점, 쿠팡 기준가 1,377,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-steam) |
 | 로봇청소기 | **[리얼스코어 74점] 로보락 Q Revo S 장단점·실사용자 교차 검증** | 로보락 Q Revo S (로봇청소기) — 리얼 스코어 74점, 쿠팡 기준가 23,650원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-q-revo-s) |
 | 미니PC | **[리얼스코어 88점] 애플 맥 스튜디오 M2 Max 장단점·실사용자 교차 검증** | 애플 맥 스튜디오 M2 Max (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-studio-m2-max) |
@@ -62,9 +65,6 @@
 | 생활가전 | **[리얼스코어 72점] 닌자 콤비 올인원 멀티쿠커 장단점·실사용자 교차 검증** | 닌자 콤비 올인원 멀티쿠커 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 109,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-combi-multicooker) |
 | 생활가전 | **[리얼스코어 68점] 닌자 크리미 아이스크림 메이커 장단점·실사용자 교차 검증** | 닌자 크리미 아이스크림 메이커 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 103,550원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-creami) |
 | 생활가전 | **[리얼스코어 68점] 샤크 클린센스 IQ 무선청소기 장단점·실사용자 교차 검증** | 샤크 클린센스 IQ 무선청소기 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 18,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/shark-cleansense-iq) |
-| 생활가전 | **[리얼스코어 58점] 미닉스 더 플렌더 음식물처리기 장단점·실사용자 교차 검증** | 미닉스 더 플렌더 음식물처리기 (생활가전) — 리얼 스코어 58점, 쿠팡 기준가 209,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/minix-the-flender) |
-| 로봇청소기 | **[리얼스코어 78점] 로보락 Saros 10R 장단점·실사용자 교차 검증** | 로보락 Saros 10R (로봇청소기) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-saros-10r) |
-| 로봇청소기 | **[리얼스코어 82점] 나르왈 프레오 Z 울트라 장단점·실사용자 교차 검증** | 나르왈 프레오 Z 울트라 (로봇청소기) — 리얼 스코어 82점, 쿠팡 기준가 1,640,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/narwal-freo-z-ultra) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 로보락 Q Revo S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-q-revo-s-vs-samsung-bespoke-ai-steam) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs LG 코드제로 R5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-codezero-r5-vs-samsung-bespoke-ai-steam) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 로보락 Saros 10R — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-saros-10r-vs-samsung-bespoke-ai-steam) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 나르왈 프레오 Z 울트라 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/narwal-freo-z-ultra-vs-samsung-bespoke-ai-steam) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 스팀 vs 모바 P50 Pro Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/mova-p50-pro-ultra-vs-samsung-bespoke-ai-steam) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs LG 트롬 오브제컬렉션 워시타워 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-tromm-washtower-vs-samsung-bespoke-ai-combo) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 마비노기 모바일 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/mabinogi-mobile-vs-samsung-bespoke-ai-combo) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 위닉스 뽀송 인버터 제습기 22L — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-bespoke-ai-combo-vs-winix-bbo-song-22l) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 삼성 더 무빙스타일 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-bespoke-ai-combo-vs-samsung-moving-style-32) |
+| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 AI 콤보 vs 닌자 콤비 올인원 멀티쿠커 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-combi-multicooker-vs-samsung-bespoke-ai-combo) |
 
 ---
 
