@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 18. 07:56 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 18. 23:15 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,14 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 태블릿 | **[리얼스코어 76점] 삼성 갤럭시 탭 S9 FE 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S9 FE (태블릿) — 리얼 스코어 76점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s9-fe) |
+| 노트북 | **[리얼스코어 83점] HP 빅터스 16 장단점·실사용자 교차 검증** | HP 빅터스 16 (노트북) — 리얼 스코어 83점, 쿠팡 기준가 1,729,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/hp-victus-16) |
+| 노트북 | **[리얼스코어 78점] 에이수스 젠북 14 OLED 장단점·실사용자 교차 검증** | 에이수스 젠북 14 OLED (노트북) — 리얼 스코어 78점, 쿠팡 기준가 1,699,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/asus-zenbook-14-oled) |
+| 노트북 | **[리얼스코어 83점] 레노버 리전 프로 5i 장단점·실사용자 교차 검증** | 레노버 리전 프로 5i (노트북) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-legion-5i-pro) |
+| 노트북 | **[리얼스코어 72점] 삼성 갤럭시북4 울트라 장단점·실사용자 교차 검증** | 삼성 갤럭시북4 울트라 (노트북) — 리얼 스코어 72점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book4-ultra) |
+| 노트북 | **[리얼스코어 92점] Apple 맥북 프로 14 M4 장단점·실사용자 교차 검증** | Apple 맥북 프로 14 M4 (노트북) — 리얼 스코어 92점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-pro-14-m4) |
+| 생활가전 | **[리얼스코어 78점] LG 퓨리케어 360 공기청정기 장단점·실사용자 교차 검증** | LG 퓨리케어 360 공기청정기 (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 353,290원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-puricare-360) |
+| 생활가전 | **[리얼스코어 78점] LG 코드제로 오브제컬렉션 A9S 장단점·실사용자 교차 검증** | LG 코드제로 오브제컬렉션 A9S (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 672,650원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-cordzero-a9s) |
 | 생활가전 | **[리얼스코어 83점] 삼성 비스포크 제트 AI 장단점·실사용자 교차 검증** | 삼성 비스포크 제트 AI (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 1,455,470원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-jet-ai) |
 | 생활가전 | **[리얼스코어 72점] 스마트카라 400 Pro 장단점·실사용자 교차 검증** | 스마트카라 400 Pro (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 379,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/smartcara-400-pro) |
 | 생활가전 | **[리얼스코어 88점] 드롱기 마그니피카 S 장단점·실사용자 교차 검증** | 드롱기 마그니피카 S (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 508,500원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/delonghi-magnifica-s) |
@@ -57,14 +65,6 @@
 | 오디오 | **[리얼스코어 74점] 앤커 사운드코어 스페이스 원 프로 장단점·실사용자 교차 검증** | 앤커 사운드코어 스페이스 원 프로 (오디오) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-soundcore-space-one-pro) |
 | 오디오 | **[리얼스코어 78점] 소니 ULT WEAR 무선 헤드폰 장단점·실사용자 교차 검증** | 소니 ULT WEAR 무선 헤드폰 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 209,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-ult-wear) |
 | 태블릿 | **[리얼스코어 74점] 삼성 갤럭시 탭 S10 FE 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S10 FE (태블릿) — 리얼 스코어 74점, 쿠팡 기준가 724,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s10-fe) |
-| 태블릿 | **[리얼스코어 68점] 샤오미 패드 7 프로 장단점·실사용자 교차 검증** | 샤오미 패드 7 프로 (태블릿) — 리얼 스코어 68점, 쿠팡 기준가 499,600원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-pad-7-pro) |
-| 태블릿 | **[리얼스코어 78점] 애플 아이패드 미니 7세대 장단점·실사용자 교차 검증** | 애플 아이패드 미니 7세대 (태블릿) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-mini-7) |
-| 노트북 | **[리얼스코어 74점] 레노버 요가 슬림 7x 장단점·실사용자 교차 검증** | 레노버 요가 슬림 7x (노트북) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-yoga-slim-7x) |
-| 노트북 | **[리얼스코어 88점] 삼성 갤럭시북5 프로 16인치 장단점·실사용자 교차 검증** | 삼성 갤럭시북5 프로 16인치 (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book5-pro-16) |
-| 노트북 | **[리얼스코어 88점] Apple 맥북 에어 M4 13인치 장단점·실사용자 교차 검증** | Apple 맥북 에어 M4 13인치 (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-13) |
-| 생활가전 | **[리얼스코어 76점] 위닉스 뽀송 인버터 제습기 22L 장단점·실사용자 교차 검증** | 위닉스 뽀송 인버터 제습기 22L (생활가전) — 리얼 스코어 76점, 쿠팡 기준가 439,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/winix-bbo-song-22l) |
-| 생활가전 | **[리얼스코어 82점] 삼성 더 무빙스타일 장단점·실사용자 교차 검증** | 삼성 더 무빙스타일 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 839,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-moving-style-32) |
-| 생활가전 | **[리얼스코어 72점] 닌자 콤비 올인원 멀티쿠커 장단점·실사용자 교차 검증** | 닌자 콤비 올인원 멀티쿠커 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 109,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-combi-multicooker) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 스마트카라 400 Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-bespoke-jet-ai-vs-smartcara-400-pro) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 드롱기 마그니피카 S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-magnifica-s-vs-samsung-bespoke-jet-ai) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 브레빌 바리스타 익스프레스 임프레스 BES876 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/breville-bes876-vs-samsung-bespoke-jet-ai) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 발뮤다 더 토스터 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-toaster-pro-vs-samsung-bespoke-jet-ai) |
-| 생활가전 1:1 비교 | **[1:1 비교] 삼성 비스포크 제트 AI vs 다이슨 에어스트레이트 스트레이트너 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-airstrait-vs-samsung-bespoke-jet-ai) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S9 FE vs 삼성 갤럭시 탭 S10 FE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s10-fe-vs-samsung-galaxy-tab-s9-fe) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S9 FE vs 샤오미 패드 7 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-galaxy-tab-s9-fe-vs-xiaomi-pad-7-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S9 FE vs 애플 아이패드 미니 7세대 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-mini-7-vs-samsung-galaxy-tab-s9-fe) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S9 FE vs 레노버 리전 탭 Y700 3세대 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-tab-y700-gen3-vs-samsung-galaxy-tab-s9-fe) |
+| 태블릿 1:1 비교 | **[1:1 비교] 삼성 갤럭시 탭 S9 FE vs Apple 아이패드 에어 M2 11인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-ipad-air-m2-11-vs-samsung-galaxy-tab-s9-fe) |
 
 ---
 
