@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 19. 22:29 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 20. 07:24 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,18 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 82점] LG 퓨리케어 오브제컬렉션 정수기 장단점·실사용자 교차 검증** | LG 퓨리케어 오브제컬렉션 정수기 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 2,037,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-puricare-water-purifier) |
+| 생활가전 | **[리얼스코어 72점] SK매직 초소형 직수 정수기 장단점·실사용자 교차 검증** | SK매직 초소형 직수 정수기 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 1,037,850원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/skmagic-compact-water-purifier) |
+| 생활가전 | **[리얼스코어 68점] 삼성 비스포크 AI 식기세척기 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 식기세척기 (생활가전) — 리얼 스코어 68점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-dishwasher-14) |
+| 생활가전 | **[리얼스코어 88점] LG 디오스 오브제컬렉션 식기세척기 14인용 장단점·실사용자 교차 검증** | LG 디오스 오브제컬렉션 식기세척기 14인용 (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 1,023,230원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-dios-dishwasher-14) |
+| 생활가전 | **[리얼스코어 76점] 미닉스 미니 건조기 PRO 장단점·실사용자 교차 검증** | 미닉스 미니 건조기 PRO (생활가전) — 리얼 스코어 76점, 쿠팡 기준가 279,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/minix-mini-dryer-pro-plus) |
+| 생활가전 | **[리얼스코어 82점] 린클 프라임 음식물처리기 장단점·실사용자 교차 검증** | 린클 프라임 음식물처리기 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 386,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/reencle-prime-food-disposer) |
+| 생활가전 | **[리얼스코어 72점] 쿠쿠 에코웨일 음식물처리기 장단점·실사용자 교차 검증** | 쿠쿠 에코웨일 음식물처리기 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 218,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/cuckoo-ecowhale-food-disposer) |
+| 생활가전 | **[리얼스코어 78점] 쿠첸 브레인 밥솥 6인용 장단점·실사용자 교차 검증** | 쿠첸 브레인 밥솥 6인용 (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 82,960원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/cuchen-brain-rice-cooker) |
+| 생활가전 | **[리얼스코어 74점] 쿠쿠 트윈프레셔 마스터셰프 장단점·실사용자 교차 검증** | 쿠쿠 트윈프레셔 마스터셰프 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 229,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/cuckoo-twin-pressure) |
+| 생활가전 | **[리얼스코어 83점] 브레빌 바리스타 프로 BES878 장단점·실사용자 교차 검증** | 브레빌 바리스타 프로 BES878 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/breville-bes878) |
+| 생활가전 | **[리얼스코어 84점] QCY T13 Pro ANC 장단점·실사용자 교차 검증** | QCY T13 Pro ANC (생활가전) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/qcy-t13-pro-anc) |
+| 오디오 | **[리얼스코어 83점] 삼성 갤럭시 버즈4 프로 장단점·실사용자 교차 검증** | 삼성 갤럭시 버즈4 프로 (오디오) — 리얼 스코어 83점, 쿠팡 기준가 323,930원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-buds4-pro) |
 | 생활가전 | **[리얼스코어 82점] 드롱기 전자동 커피머신 장단점·실사용자 교차 검증** | 드롱기 전자동 커피머신 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 507,740원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/delonghi-dinamica) |
 | 생활가전 | **[리얼스코어 83점] 필립스 라떼고 3200 장단점·실사용자 교차 검증** | 필립스 라떼고 3200 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 181,150원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/philips-lattego-3200) |
 | 생활가전 | **[리얼스코어 84점] 네스프레소 시티즈 플래티넘 커피머신 장단점·실사용자 교차 검증** | 네스프레소 시티즈 플래티넘 커피머신 (생활가전) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-citiz-platinum) |
@@ -24,7 +36,7 @@
 | 생활가전 | **[리얼스코어 82점] 풀무원 스팀쿡 에어프라이어 장단점·실사용자 교차 검증** | 풀무원 스팀쿡 에어프라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 132,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/pulmuone-steamcook-airfryer) |
 | 생활가전 | **[리얼스코어 82점] 필립스 에센셜 에어프라이어 장단점·실사용자 교차 검증** | 필립스 에센셜 에어프라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 49,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/philips-essential-airfryer) |
 | 생활가전 | **[리얼스코어 79점] 닌자 크리스피 에어프라이어 장단점·실사용자 교차 검증** | 닌자 크리스피 에어프라이어 (생활가전) — 리얼 스코어 79점, 쿠팡 기준가 140,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-foodi-dualzone-airfryer) |
-| 오디오 | **[리얼스코어 68점] Apple 에어팟 맥스 USB-C 장단점·실사용자 교차 검증** | Apple 에어팟 맥스 USB-C (오디오) — 리얼 스코어 68점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-airpods-max-usb-c) |
+| 오디오 | **[리얼스코어 68점] Apple 에어팟 맥스 USB-C 장단점·실사용자 교차 검증** | Apple 에어팟 맥스 USB-C (오디오) — 리얼 스코어 68점, 쿠팡 기준가 630,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-airpods-max-usb-c) |
 | 오디오 | **[리얼스코어 86점] JBL 플립 6 장단점·실사용자 교차 검증** | JBL 플립 6 (오디오) — 리얼 스코어 86점, 쿠팡 기준가 119,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/jbl-flip-6) |
 | 오디오 | **[리얼스코어 78점] 마샬 액톤 3 장단점·실사용자 교차 검증** | 마샬 액톤 3 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 119,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/marshall-acton-3) |
 | 오디오 | **[리얼스코어 74점] 소니 링크버즈 S 장단점·실사용자 교차 검증** | 소니 링크버즈 S (오디오) — 리얼 스코어 74점, 쿠팡 기준가 199,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-linkbuds-s) |
@@ -53,18 +65,6 @@
 | 로봇청소기 | **[리얼스코어 78점] 삼성 비스포크 AI 스팀 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 스팀 (로봇청소기) — 리얼 스코어 78점, 쿠팡 기준가 1,377,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-steam) |
 | 로봇청소기 | **[리얼스코어 74점] 로보락 Q Revo S 장단점·실사용자 교차 검증** | 로보락 Q Revo S (로봇청소기) — 리얼 스코어 74점, 쿠팡 기준가 473,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-q-revo-s) |
 | 미니PC | **[리얼스코어 88점] 애플 맥 스튜디오 M2 Max 장단점·실사용자 교차 검증** | 애플 맥 스튜디오 M2 Max (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-studio-m2-max) |
-| 미니PC | **[리얼스코어 72점] 레노버 리전 고 UMPC 장단점·실사용자 교차 검증** | 레노버 리전 고 UMPC (미니PC) — 리얼 스코어 72점, 쿠팡 기준가 899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lenovo-legion-go) |
-| 미니PC | **[리얼스코어 88점] 밸브 스팀덱 OLED 장단점·실사용자 교차 검증** | 밸브 스팀덱 OLED (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/steam-deck-oled) |
-| 미니PC | **[리얼스코어 78점] 비링크 EQ12 장단점·실사용자 교차 검증** | 비링크 EQ12 (미니PC) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/beelink-eq12-mini-pc) |
-| 데스크테리어 | **[리얼스코어 82점] 로지텍 리프트 버티컬 마우스 장단점·실사용자 교차 검증** | 로지텍 리프트 버티컬 마우스 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 64,300원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-lift-vertical) |
-| 데스크테리어 | **[리얼스코어 86점] 유그린 넥소드 100W 충전기 장단점·실사용자 교차 검증** | 유그린 넥소드 100W 충전기 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 60,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ugreen-nexode-100w) |
-| 데스크테리어 | **[리얼스코어 78점] 칼디짓 TS4 썬더볼트 독 장단점·실사용자 교차 검증** | 칼디짓 TS4 썬더볼트 독 (데스크테리어) — 리얼 스코어 78점, 쿠팡 기준가 599,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/caldigit-ts4) |
-| 로봇청소기 | **[리얼스코어 73점] LG 코드제로 R5 장단점·실사용자 교차 검증** | LG 코드제로 R5 (로봇청소기) — 리얼 스코어 73점, 쿠팡 기준가 497,020원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-codezero-r5) |
-| 데스크테리어 | **[리얼스코어 83점] 엘가토 스트림덱 MK.2 장단점·실사용자 교차 검증** | 엘가토 스트림덱 MK.2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 217,560원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/elgato-stream-deck-mk2) |
-| 데스크테리어 | **[리얼스코어 83점] 벤큐 스크린바 헤일로2 장단점·실사용자 교차 검증** | 벤큐 스크린바 헤일로2 (데스크테리어) — 리얼 스코어 83점, 쿠팡 기준가 56,600원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/benq-screenbar-halo) |
-| 데스크테리어 | **[리얼스코어 86점] 로지텍 G PRO X SUPERLIGHT 2 장단점·실사용자 교차 검증** | 로지텍 G PRO X SUPERLIGHT 2 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 139,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-g-pro-x-superlight-2) |
-| 데스크테리어 | **[리얼스코어 86점] 로지텍 MX Keys S 장단점·실사용자 교차 검증** | 로지텍 MX Keys S (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 141,700원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-keys-s) |
-| 모니터 | **[리얼스코어 74점] 삼성전자 뷰피니티 S9 S27C900 장단점·실사용자 교차 검증** | 삼성전자 뷰피니티 S9 S27C900 (모니터) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-viewfinity-s9) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 필립스 라떼고 3200 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-philips-lattego-3200) |
-| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 네스프레소 시티즈 플래티넘 커피머신 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-nespresso-citiz-platinum) |
-| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 네스프레소 버츄오 팝 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-nespresso-vertuo-pop) |
-| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 쿠진아트 에어프라이어 오븐 TOA-70KR — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/cuisinart-toa-70kr-vs-delonghi-dinamica) |
-| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 아이닉 대용량 올스텐 에어프라이어 16L — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-inic-all-stainless-airfryer-16l) |
+| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs SK매직 초소형 직수 정수기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-skmagic-compact-water-purifier) |
+| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs 삼성 비스포크 AI 식기세척기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-samsung-bespoke-dishwasher-14) |
+| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs LG 디오스 오브제컬렉션 식기세척기 14인용 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-dios-dishwasher-14-vs-lg-puricare-water-purifier) |
+| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs 미닉스 미니 건조기 PRO — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-minix-mini-dryer-pro-plus) |
+| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs 린클 프라임 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-reencle-prime-food-disposer) |
 
 ---
 
