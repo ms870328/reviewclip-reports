@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 19. 07:56 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 19. 22:29 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,13 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 82점] 드롱기 전자동 커피머신 장단점·실사용자 교차 검증** | 드롱기 전자동 커피머신 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 507,740원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/delonghi-dinamica) |
+| 생활가전 | **[리얼스코어 83점] 필립스 라떼고 3200 장단점·실사용자 교차 검증** | 필립스 라떼고 3200 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 181,150원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/philips-lattego-3200) |
+| 생활가전 | **[리얼스코어 84점] 네스프레소 시티즈 플래티넘 커피머신 장단점·실사용자 교차 검증** | 네스프레소 시티즈 플래티넘 커피머신 (생활가전) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-citiz-platinum) |
+| 생활가전 | **[리얼스코어 79점] 네스프레소 버츄오 팝 장단점·실사용자 교차 검증** | 네스프레소 버츄오 팝 (생활가전) — 리얼 스코어 79점, 쿠팡 기준가 76,500원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-vertuo-pop) |
+| 생활가전 | **[리얼스코어 76점] 쿠진아트 에어프라이어 오븐 TOA-70KR 장단점·실사용자 교차 검증** | 쿠진아트 에어프라이어 오븐 TOA-70KR (생활가전) — 리얼 스코어 76점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/cuisinart-toa-70kr) |
+| 생활가전 | **[리얼스코어 82점] 아이닉 대용량 올스텐 에어프라이어 16L 장단점·실사용자 교차 검증** | 아이닉 대용량 올스텐 에어프라이어 16L (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 159,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/inic-all-stainless-airfryer-16l) |
+| 생활가전 | **[리얼스코어 82점] 풀무원 스팀쿡 에어프라이어 장단점·실사용자 교차 검증** | 풀무원 스팀쿡 에어프라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 132,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/pulmuone-steamcook-airfryer) |
 | 생활가전 | **[리얼스코어 82점] 필립스 에센셜 에어프라이어 장단점·실사용자 교차 검증** | 필립스 에센셜 에어프라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 49,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/philips-essential-airfryer) |
 | 생활가전 | **[리얼스코어 79점] 닌자 크리스피 에어프라이어 장단점·실사용자 교차 검증** | 닌자 크리스피 에어프라이어 (생활가전) — 리얼 스코어 79점, 쿠팡 기준가 140,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-foodi-dualzone-airfryer) |
 | 오디오 | **[리얼스코어 68점] Apple 에어팟 맥스 USB-C 장단점·실사용자 교차 검증** | Apple 에어팟 맥스 USB-C (오디오) — 리얼 스코어 68점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-airpods-max-usb-c) |
@@ -58,13 +65,6 @@
 | 데스크테리어 | **[리얼스코어 86점] 로지텍 G PRO X SUPERLIGHT 2 장단점·실사용자 교차 검증** | 로지텍 G PRO X SUPERLIGHT 2 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 139,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-g-pro-x-superlight-2) |
 | 데스크테리어 | **[리얼스코어 86점] 로지텍 MX Keys S 장단점·실사용자 교차 검증** | 로지텍 MX Keys S (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 141,700원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-keys-s) |
 | 모니터 | **[리얼스코어 74점] 삼성전자 뷰피니티 S9 S27C900 장단점·실사용자 교차 검증** | 삼성전자 뷰피니티 S9 S27C900 (모니터) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-viewfinity-s9) |
-| 모니터 | **[리얼스코어 85점] LG 27GR95QE 장단점·실사용자 교차 검증** | LG 27GR95QE (모니터) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-27gr95qe-oled) |
-| 모니터 | **[리얼스코어 78점] Apple 스튜디오 디스플레이 장단점·실사용자 교차 검증** | Apple 스튜디오 디스플레이 (모니터) — 리얼 스코어 78점, 쿠팡 기준가 2,499,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-studio-display) |
-| 모니터 | **[리얼스코어 74점] 삼성 스마트모니터 M8 장단점·실사용자 교차 검증** | 삼성 스마트모니터 M8 (모니터) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-smart-monitor-m8) |
-| 모니터 | **[리얼스코어 83점] LG 듀얼업 모니터 28MQ780 장단점·실사용자 교차 검증** | LG 듀얼업 모니터 28MQ780 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-dualup-28mq780) |
-| 모니터 | **[리얼스코어 83점] 델 S2722QC 4K 모니터 장단점·실사용자 교차 검증** | 델 S2722QC 4K 모니터 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-s2722qc) |
-| 모니터 | **[리얼스코어 83점] MSI MPG 321URX QD-OLED 장단점·실사용자 교차 검증** | MSI MPG 321URX QD-OLED (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/msi-321urx-oled) |
-| 데스크테리어 | **[리얼스코어 68점] 오디오엔진 A2+ Wireless 장단점·실사용자 교차 검증** | 오디오엔진 A2+ Wireless (데스크테리어) — 리얼 스코어 68점, 쿠팡 기준가 369,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/audioengine-a2-plus-wireless) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 필립스 에센셜 에어프라이어 vs 닌자 크리스피 에어프라이어 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-foodi-dualzone-airfryer-vs-philips-essential-airfryer) |
-| 생활가전 1:1 비교 | **[1:1 비교] 필립스 에센셜 에어프라이어 vs LG 퓨리케어 360 공기청정기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-360-vs-philips-essential-airfryer) |
-| 생활가전 1:1 비교 | **[1:1 비교] 필립스 에센셜 에어프라이어 vs LG 코드제로 오브제컬렉션 A9S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-cordzero-a9s-vs-philips-essential-airfryer) |
-| 생활가전 1:1 비교 | **[1:1 비교] 필립스 에센셜 에어프라이어 vs 삼성 비스포크 제트 AI — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/philips-essential-airfryer-vs-samsung-bespoke-jet-ai) |
-| 생활가전 1:1 비교 | **[1:1 비교] 필립스 에센셜 에어프라이어 vs 스마트카라 400 Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/philips-essential-airfryer-vs-smartcara-400-pro) |
+| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 필립스 라떼고 3200 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-philips-lattego-3200) |
+| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 네스프레소 시티즈 플래티넘 커피머신 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-nespresso-citiz-platinum) |
+| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 네스프레소 버츄오 팝 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-nespresso-vertuo-pop) |
+| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 쿠진아트 에어프라이어 오븐 TOA-70KR — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/cuisinart-toa-70kr-vs-delonghi-dinamica) |
+| 생활가전 1:1 비교 | **[1:1 비교] 드롱기 전자동 커피머신 vs 아이닉 대용량 올스텐 에어프라이어 16L — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/delonghi-dinamica-vs-inic-all-stainless-airfryer-16l) |
 
 ---
 
