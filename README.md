@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 20. 07:24 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 20. 22:39 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,12 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 생활가전 | **[리얼스코어 83점] 스메그 전기포트 KLF03 장단점·실사용자 교차 검증** | 스메그 전기포트 KLF03 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/smeg-klf03-kettle) |
+| 생활가전 | **[리얼스코어 84점] 펠로우 스태그 EKG 전기포트 장단점·실사용자 교차 검증** | 펠로우 스태그 EKG 전기포트 (생활가전) — 리얼 스코어 84점, 쿠팡 기준가 165,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/fellow-stagg-ekg) |
+| 생활가전 | **[리얼스코어 72점] 발뮤다 더 팟 장단점·실사용자 교차 검증** | 발뮤다 더 팟 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 46,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/balmuda-the-pot) |
+| 생활가전 | **[리얼스코어 74점] 닌자 블라스트 무선 블렌더 장단점·실사용자 교차 검증** | 닌자 블라스트 무선 블렌더 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 59,310원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-blast-blender) |
+| 생활가전 | **[리얼스코어 88점] 바이타믹스 E310 장단점·실사용자 교차 검증** | 바이타믹스 E310 (생활가전) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/vitamix-e310-blender) |
+| 생활가전 | **[리얼스코어 84점] 브리타 막스트라 프로 정수기 장단점·실사용자 교차 검증** | 브리타 막스트라 프로 정수기 (생활가전) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/brita-maxtra-pro) |
 | 생활가전 | **[리얼스코어 82점] LG 퓨리케어 오브제컬렉션 정수기 장단점·실사용자 교차 검증** | LG 퓨리케어 오브제컬렉션 정수기 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 2,037,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-puricare-water-purifier) |
 | 생활가전 | **[리얼스코어 72점] SK매직 초소형 직수 정수기 장단점·실사용자 교차 검증** | SK매직 초소형 직수 정수기 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 1,037,850원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/skmagic-compact-water-purifier) |
 | 생활가전 | **[리얼스코어 68점] 삼성 비스포크 AI 식기세척기 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 식기세척기 (생활가전) — 리얼 스코어 68점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-dishwasher-14) |
@@ -25,11 +31,11 @@
 | 생활가전 | **[리얼스코어 78점] 쿠첸 브레인 밥솥 6인용 장단점·실사용자 교차 검증** | 쿠첸 브레인 밥솥 6인용 (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 82,960원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/cuchen-brain-rice-cooker) |
 | 생활가전 | **[리얼스코어 74점] 쿠쿠 트윈프레셔 마스터셰프 장단점·실사용자 교차 검증** | 쿠쿠 트윈프레셔 마스터셰프 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 229,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/cuckoo-twin-pressure) |
 | 생활가전 | **[리얼스코어 83점] 브레빌 바리스타 프로 BES878 장단점·실사용자 교차 검증** | 브레빌 바리스타 프로 BES878 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/breville-bes878) |
-| 생활가전 | **[리얼스코어 84점] QCY T13 Pro ANC 장단점·실사용자 교차 검증** | QCY T13 Pro ANC (생활가전) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/qcy-t13-pro-anc) |
+| 오디오 | **[리얼스코어 84점] QCY T13 Pro ANC 장단점·실사용자 교차 검증** | QCY T13 Pro ANC (오디오) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/qcy-t13-pro-anc) |
 | 오디오 | **[리얼스코어 83점] 삼성 갤럭시 버즈4 프로 장단점·실사용자 교차 검증** | 삼성 갤럭시 버즈4 프로 (오디오) — 리얼 스코어 83점, 쿠팡 기준가 323,930원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-buds4-pro) |
 | 생활가전 | **[리얼스코어 82점] 드롱기 전자동 커피머신 장단점·실사용자 교차 검증** | 드롱기 전자동 커피머신 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 507,740원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/delonghi-dinamica) |
 | 생활가전 | **[리얼스코어 83점] 필립스 라떼고 3200 장단점·실사용자 교차 검증** | 필립스 라떼고 3200 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 181,150원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/philips-lattego-3200) |
-| 생활가전 | **[리얼스코어 84점] 네스프레소 시티즈 플래티넘 커피머신 장단점·실사용자 교차 검증** | 네스프레소 시티즈 플래티넘 커피머신 (생활가전) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-citiz-platinum) |
+| 생활가전 | **[리얼스코어 84점] 네스프레소 시티즈 플래티넘 커피머신 장단점·실사용자 교차 검증** | 네스프레소 시티즈 플래티넘 커피머신 (생활가전) — 리얼 스코어 84점, 쿠팡 기준가 248,990원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-citiz-platinum) |
 | 생활가전 | **[리얼스코어 79점] 네스프레소 버츄오 팝 장단점·실사용자 교차 검증** | 네스프레소 버츄오 팝 (생활가전) — 리얼 스코어 79점, 쿠팡 기준가 76,500원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-vertuo-pop) |
 | 생활가전 | **[리얼스코어 76점] 쿠진아트 에어프라이어 오븐 TOA-70KR 장단점·실사용자 교차 검증** | 쿠진아트 에어프라이어 오븐 TOA-70KR (생활가전) — 리얼 스코어 76점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/cuisinart-toa-70kr) |
 | 생활가전 | **[리얼스코어 82점] 아이닉 대용량 올스텐 에어프라이어 16L 장단점·실사용자 교차 검증** | 아이닉 대용량 올스텐 에어프라이어 16L (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 159,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/inic-all-stainless-airfryer-16l) |
@@ -59,12 +65,6 @@
 | 생활가전 | **[리얼스코어 83점] 브레빌 바리스타 익스프레스 임프레스 BES876 장단점·실사용자 교차 검증** | 브레빌 바리스타 익스프레스 임프레스 BES876 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/breville-bes876) |
 | 생활가전 | **[리얼스코어 65점] 발뮤다 더 토스터 프로 장단점·실사용자 교차 검증** | 발뮤다 더 토스터 프로 (생활가전) — 리얼 스코어 65점, 쿠팡 기준가 352,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/balmuda-the-toaster-pro) |
 | 생활가전 | **[리얼스코어 83점] 다이슨 에어스트레이트 스트레이트너 장단점·실사용자 교차 검증** | 다이슨 에어스트레이트 스트레이트너 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 460,200원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dyson-airstrait) |
-| 생활가전 | **[리얼스코어 88점] 삼성 비스포크 AI 콤보 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 콤보 (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 4,099,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-combo) |
-| 생활가전 | **[리얼스코어 86점] LG 트롬 오브제컬렉션 워시타워 장단점·실사용자 교차 검증** | LG 트롬 오브제컬렉션 워시타워 (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 2,029,920원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-tromm-washtower) |
-| 로봇청소기 | **[리얼스코어 82점] 샤오미 로봇청소기 X20+ 장단점·실사용자 교차 검증** | 샤오미 로봇청소기 X20+ (로봇청소기) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-robot-vacuum-x20-plus) |
-| 로봇청소기 | **[리얼스코어 78점] 삼성 비스포크 AI 스팀 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 스팀 (로봇청소기) — 리얼 스코어 78점, 쿠팡 기준가 1,377,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-ai-steam) |
-| 로봇청소기 | **[리얼스코어 74점] 로보락 Q Revo S 장단점·실사용자 교차 검증** | 로보락 Q Revo S (로봇청소기) — 리얼 스코어 74점, 쿠팡 기준가 473,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-q-revo-s) |
-| 미니PC | **[리얼스코어 88점] 애플 맥 스튜디오 M2 Max 장단점·실사용자 교차 검증** | 애플 맥 스튜디오 M2 Max (미니PC) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-studio-m2-max) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs SK매직 초소형 직수 정수기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-skmagic-compact-water-purifier) |
-| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs 삼성 비스포크 AI 식기세척기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-samsung-bespoke-dishwasher-14) |
-| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs LG 디오스 오브제컬렉션 식기세척기 14인용 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-dios-dishwasher-14-vs-lg-puricare-water-purifier) |
-| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs 미닉스 미니 건조기 PRO — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-minix-mini-dryer-pro-plus) |
-| 생활가전 1:1 비교 | **[1:1 비교] LG 퓨리케어 오브제컬렉션 정수기 vs 린클 프라임 음식물처리기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-puricare-water-purifier-vs-reencle-prime-food-disposer) |
+| 생활가전 1:1 비교 | **[1:1 비교] 스메그 전기포트 KLF03 vs 펠로우 스태그 EKG 전기포트 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/fellow-stagg-ekg-vs-smeg-klf03-kettle) |
+| 생활가전 1:1 비교 | **[1:1 비교] 스메그 전기포트 KLF03 vs 발뮤다 더 팟 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/balmuda-the-pot-vs-smeg-klf03-kettle) |
+| 생활가전 1:1 비교 | **[1:1 비교] 스메그 전기포트 KLF03 vs 닌자 블라스트 무선 블렌더 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/ninja-blast-blender-vs-smeg-klf03-kettle) |
+| 생활가전 1:1 비교 | **[1:1 비교] 스메그 전기포트 KLF03 vs 바이타믹스 E310 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/smeg-klf03-kettle-vs-vitamix-e310-blender) |
+| 생활가전 1:1 비교 | **[1:1 비교] 스메그 전기포트 KLF03 vs 브리타 막스트라 프로 정수기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/brita-maxtra-pro-vs-smeg-klf03-kettle) |
 
 ---
 
