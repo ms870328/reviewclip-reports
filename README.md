@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 21. 07:37 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 22. 02:04 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,12 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 로봇청소기 | **[리얼스코어 86점] 로보락 Qrevo Master 장단점·실사용자 교차 검증** | 로보락 Qrevo Master (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-master) |
+| 생활가전 | **[리얼스코어 68점] 엑스지미 모고 3 프로 빔프로젝터 장단점·실사용자 교차 검증** | 엑스지미 모고 3 프로 빔프로젝터 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 617,990원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/xgimi-mogo-3-pro) |
+| 생활가전 | **[리얼스코어 65점] 삼성 더 프리스타일 2세대 장단점·실사용자 교차 검증** | 삼성 더 프리스타일 2세대 (생활가전) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-the-freestyle-gen2) |
+| 생활가전 | **[리얼스코어 72점] LG 시네빔 큐브 장단점·실사용자 교차 검증** | LG 시네빔 큐브 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 1,237,300원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-cinebeam-qube) |
+| 생활가전 | **[리얼스코어 68점] 샤오미 미지아 무선 청소기 G20 장단점·실사용자 교차 검증** | 샤오미 미지아 무선 청소기 G20 (생활가전) — 리얼 스코어 68점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-vacuum-g20) |
+| 생활가전 | **[리얼스코어 85점] 드리미 H14 프로 물걸레 청소기 장단점·실사용자 교차 검증** | 드리미 H14 프로 물걸레 청소기 (생활가전) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-h14-pro) |
 | 생활가전 | **[리얼스코어 82점] 로보락 플렉시 프로 장단점·실사용자 교차 검증** | 로보락 플렉시 프로 (생활가전) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-flexi-pro) |
 | 생활가전 | **[리얼스코어 86점] 유닉스 에어샷 U 장단점·실사용자 교차 검증** | 유닉스 에어샷 U (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 49,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/unix-airshot-u) |
 | 생활가전 | **[리얼스코어 82점] 다이슨 슈퍼소닉 뉴럴 헤어드라이어 장단점·실사용자 교차 검증** | 다이슨 슈퍼소닉 뉴럴 헤어드라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 448,780원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dyson-supersonic-nural) |
@@ -59,12 +65,6 @@
 | 오디오 | **[리얼스코어 78점] 마샬 액톤 3 장단점·실사용자 교차 검증** | 마샬 액톤 3 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 119,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/marshall-acton-3) |
 | 오디오 | **[리얼스코어 74점] 소니 링크버즈 S 장단점·실사용자 교차 검증** | 소니 링크버즈 S (오디오) — 리얼 스코어 74점, 쿠팡 기준가 199,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-linkbuds-s) |
 | 오디오 | **[리얼스코어 78점] 삼성 갤럭시 버즈3 프로 장단점·실사용자 교차 검증** | 삼성 갤럭시 버즈3 프로 (오디오) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-buds3-pro) |
-| 오디오 | **[리얼스코어 84점] 애플 에어팟 4 액티브 노이즈 캔슬링 장단점·실사용자 교차 검증** | 애플 에어팟 4 액티브 노이즈 캔슬링 (오디오) — 리얼 스코어 84점, 쿠팡 기준가 188,940원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-airpods-4-anc) |
-| 태블릿 | **[리얼스코어 84점] 레노버 샤오신 패드 프로 12.7 장단점·실사용자 교차 검증** | 레노버 샤오신 패드 프로 12.7 (태블릿) — 리얼 스코어 84점, 쿠팡 기준가 459,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-xiaoxin-pad-pro-12-7) |
-| 태블릿 | **[리얼스코어 74점] 샤오미 패드 6 장단점·실사용자 교차 검증** | 샤오미 패드 6 (태블릿) — 리얼 스코어 74점, 쿠팡 기준가 274,550원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-pad-6) |
-| 태블릿 | **[리얼스코어 73점] Apple 아이패드 10세대 장단점·실사용자 교차 검증** | Apple 아이패드 10세대 (태블릿) — 리얼 스코어 73점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-10th) |
-| 태블릿 | **[리얼스코어 76점] 삼성 갤럭시 탭 S9 FE 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S9 FE (태블릿) — 리얼 스코어 76점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s9-fe) |
-| 노트북 | **[리얼스코어 83점] HP 빅터스 16 장단점·실사용자 교차 검증** | HP 빅터스 16 (노트북) — 리얼 스코어 83점, 쿠팡 기준가 1,729,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/hp-victus-16) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 로보락 플렉시 프로 vs 유닉스 에어샷 U — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-flexi-pro-vs-unix-airshot-u) |
-| 생활가전 1:1 비교 | **[1:1 비교] 로보락 플렉시 프로 vs 다이슨 슈퍼소닉 뉴럴 헤어드라이어 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dyson-supersonic-nural-vs-roborock-flexi-pro) |
-| 생활가전 1:1 비교 | **[1:1 비교] 로보락 플렉시 프로 vs 필립스 소닉케어 다이아몬드클린 9000 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/philips-sonicare-diamondclean-9000-vs-roborock-flexi-pro) |
-| 생활가전 1:1 비교 | **[1:1 비교] 로보락 플렉시 프로 vs 오랄비 iO9 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/oral-b-io9-vs-roborock-flexi-pro) |
-| 생활가전 1:1 비교 | **[1:1 비교] 로보락 플렉시 프로 vs 필립스 S9000 프레스티지 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/philips-s9000-prestige-vs-roborock-flexi-pro) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 샤오미 로봇청소기 X20+ — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-qrevo-master-vs-xiaomi-robot-vacuum-x20-plus) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 삼성 비스포크 AI 스팀 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-qrevo-master-vs-samsung-bespoke-ai-steam) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 로보락 Q Revo S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-q-revo-s-vs-roborock-qrevo-master) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs LG 코드제로 R5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-codezero-r5-vs-roborock-qrevo-master) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 로보락 Saros 10R — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-qrevo-master-vs-roborock-saros-10r) |
 
 ---
 
