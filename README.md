@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 22. 02:04 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 22. 10:40 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,18 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 모니터 | **[리얼스코어 78점] LG 울트라기어 27GS85Q 장단점·실사용자 교차 검증** | LG 울트라기어 27GS85Q (모니터) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-27gs85q) |
+| 오디오 | **[리얼스코어 65점] 브리츠 BZ-TWS7 장단점·실사용자 교차 검증** | 브리츠 BZ-TWS7 (오디오) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 3편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/britz-bz-tws7) |
+| 오디오 | **[리얼스코어 88점] QCY T13 ANC 2 장단점·실사용자 교차 검증** | QCY T13 ANC 2 (오디오) — 리얼 스코어 88점, 쿠팡 기준가 22,380원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/qcy-t13-anc-2) |
+| 오디오 | **[리얼스코어 85점] 앤커 사운드코어 리버티 4 NC 장단점·실사용자 교차 검증** | 앤커 사운드코어 리버티 4 NC (오디오) — 리얼 스코어 85점, 쿠팡 기준가 99,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-soundcore-liberty-4-nc) |
+| 오디오 | **[리얼스코어 82점] 소니 WH-CH720N 무선 헤드폰 장단점·실사용자 교차 검증** | 소니 WH-CH720N 무선 헤드폰 (오디오) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-ch720n) |
+| 데스크테리어 | **[리얼스코어 86점] 로지텍 MX Anywhere 3S 마우스 장단점·실사용자 교차 검증** | 로지텍 MX Anywhere 3S 마우스 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 95,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-anywhere-3s) |
+| 데스크테리어 | **[리얼스코어 85점] 키크론 K3 Pro 무선 기계식 키보드 장단점·실사용자 교차 검증** | 키크론 K3 Pro 무선 기계식 키보드 (데스크테리어) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/keychron-k3-pro) |
+| 데스크테리어 | **[리얼스코어 82점] 아트뮤 100W GaN 접지 충전기 장단점·실사용자 교차 검증** | 아트뮤 100W GaN 접지 충전기 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 8,400원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/artmu-100w-gan-charger) |
+| 데스크테리어 | **[리얼스코어 82점] 샤오미 보조배터리 20000mAh 50W 장단점·실사용자 교차 검증** | 샤오미 보조배터리 20000mAh 50W (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 19,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-powerbank-20000-50w) |
+| 데스크테리어 | **[리얼스코어 82점] 앤커 737 보조배터리 24000mAh 장단점·실사용자 교차 검증** | 앤커 737 보조배터리 24000mAh (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 2편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-737-powerbank) |
+| 로봇청소기 | **[리얼스코어 85점] 에코백스 디봇 T30 프로 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 T30 프로 옴니 (로봇청소기) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-t30-pro-omni) |
+| 로봇청소기 | **[리얼스코어 83점] 드리미 L40 Ultra 장단점·실사용자 교차 검증** | 드리미 L40 Ultra (로봇청소기) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-l40-ultra) |
 | 로봇청소기 | **[리얼스코어 86점] 로보락 Qrevo Master 장단점·실사용자 교차 검증** | 로보락 Qrevo Master (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-master) |
 | 생활가전 | **[리얼스코어 68점] 엑스지미 모고 3 프로 빔프로젝터 장단점·실사용자 교차 검증** | 엑스지미 모고 3 프로 빔프로젝터 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 617,990원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/xgimi-mogo-3-pro) |
 | 생활가전 | **[리얼스코어 65점] 삼성 더 프리스타일 2세대 장단점·실사용자 교차 검증** | 삼성 더 프리스타일 2세대 (생활가전) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-the-freestyle-gen2) |
@@ -53,18 +65,6 @@
 | 오디오 | **[리얼스코어 83점] 삼성 갤럭시 버즈4 프로 장단점·실사용자 교차 검증** | 삼성 갤럭시 버즈4 프로 (오디오) — 리얼 스코어 83점, 쿠팡 기준가 323,930원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-buds4-pro) |
 | 생활가전 | **[리얼스코어 82점] 드롱기 전자동 커피머신 장단점·실사용자 교차 검증** | 드롱기 전자동 커피머신 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 507,740원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/delonghi-dinamica) |
 | 생활가전 | **[리얼스코어 83점] 필립스 라떼고 3200 장단점·실사용자 교차 검증** | 필립스 라떼고 3200 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 181,150원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/philips-lattego-3200) |
-| 생활가전 | **[리얼스코어 84점] 네스프레소 시티즈 플래티넘 커피머신 장단점·실사용자 교차 검증** | 네스프레소 시티즈 플래티넘 커피머신 (생활가전) — 리얼 스코어 84점, 쿠팡 기준가 248,990원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-citiz-platinum) |
-| 생활가전 | **[리얼스코어 79점] 네스프레소 버츄오 팝 장단점·실사용자 교차 검증** | 네스프레소 버츄오 팝 (생활가전) — 리얼 스코어 79점, 쿠팡 기준가 76,500원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nespresso-vertuo-pop) |
-| 생활가전 | **[리얼스코어 76점] 쿠진아트 에어프라이어 오븐 TOA-70KR 장단점·실사용자 교차 검증** | 쿠진아트 에어프라이어 오븐 TOA-70KR (생활가전) — 리얼 스코어 76점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/cuisinart-toa-70kr) |
-| 생활가전 | **[리얼스코어 82점] 아이닉 대용량 올스텐 에어프라이어 16L 장단점·실사용자 교차 검증** | 아이닉 대용량 올스텐 에어프라이어 16L (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 159,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/inic-all-stainless-airfryer-16l) |
-| 생활가전 | **[리얼스코어 82점] 풀무원 스팀쿡 에어프라이어 장단점·실사용자 교차 검증** | 풀무원 스팀쿡 에어프라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 132,050원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/pulmuone-steamcook-airfryer) |
-| 생활가전 | **[리얼스코어 82점] 필립스 에센셜 에어프라이어 장단점·실사용자 교차 검증** | 필립스 에센셜 에어프라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 49,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/philips-essential-airfryer) |
-| 생활가전 | **[리얼스코어 79점] 닌자 크리스피 에어프라이어 장단점·실사용자 교차 검증** | 닌자 크리스피 에어프라이어 (생활가전) — 리얼 스코어 79점, 쿠팡 기준가 140,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-foodi-dualzone-airfryer) |
-| 오디오 | **[리얼스코어 68점] Apple 에어팟 맥스 USB-C 장단점·실사용자 교차 검증** | Apple 에어팟 맥스 USB-C (오디오) — 리얼 스코어 68점, 쿠팡 기준가 630,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-airpods-max-usb-c) |
-| 오디오 | **[리얼스코어 86점] JBL 플립 6 장단점·실사용자 교차 검증** | JBL 플립 6 (오디오) — 리얼 스코어 86점, 쿠팡 기준가 119,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/jbl-flip-6) |
-| 오디오 | **[리얼스코어 78점] 마샬 액톤 3 장단점·실사용자 교차 검증** | 마샬 액톤 3 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 119,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/marshall-acton-3) |
-| 오디오 | **[리얼스코어 74점] 소니 링크버즈 S 장단점·실사용자 교차 검증** | 소니 링크버즈 S (오디오) — 리얼 스코어 74점, 쿠팡 기준가 199,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-linkbuds-s) |
-| 오디오 | **[리얼스코어 78점] 삼성 갤럭시 버즈3 프로 장단점·실사용자 교차 검증** | 삼성 갤럭시 버즈3 프로 (오디오) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-buds3-pro) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 샤오미 로봇청소기 X20+ — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-qrevo-master-vs-xiaomi-robot-vacuum-x20-plus) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 삼성 비스포크 AI 스팀 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-qrevo-master-vs-samsung-bespoke-ai-steam) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 로보락 Q Revo S — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-q-revo-s-vs-roborock-qrevo-master) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs LG 코드제로 R5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-codezero-r5-vs-roborock-qrevo-master) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Master vs 로보락 Saros 10R — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/roborock-qrevo-master-vs-roborock-saros-10r) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs 삼성전자 뷰피니티 S9 S27C900 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultragear-27gs85q-vs-samsung-viewfinity-s9) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs LG 27GR95QE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-27gr95qe-oled-vs-lg-ultragear-27gs85q) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs Apple 스튜디오 디스플레이 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-lg-ultragear-27gs85q) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs 삼성 스마트모니터 M8 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultragear-27gs85q-vs-samsung-smart-monitor-m8) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs LG 듀얼업 모니터 28MQ780 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-dualup-28mq780-vs-lg-ultragear-27gs85q) |
 
 ---
 
