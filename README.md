@@ -7,7 +7,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 22. 10:40 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 23. 24:15 KST** (제품 50건 · 1:1 비교 5건)
 
 ---
 
@@ -15,6 +15,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 모니터 | **[리얼스코어 65점] 벤큐 EW3270U 장단점·실사용자 교차 검증** | 벤큐 EW3270U (모니터) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/benq-ew3280u) |
+| 생활가전 | **[리얼스코어 83점] 애플 워치 시리즈 10 장단점·실사용자 교차 검증** | 애플 워치 시리즈 10 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-watch-series-10) |
+| 모니터 | **[리얼스코어 81점] 델 울트라샤프 U2724DE 장단점·실사용자 교차 검증** | 델 울트라샤프 U2724DE (모니터) — 리얼 스코어 81점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-u2724de) |
 | 모니터 | **[리얼스코어 78점] LG 울트라기어 27GS85Q 장단점·실사용자 교차 검증** | LG 울트라기어 27GS85Q (모니터) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-27gs85q) |
 | 오디오 | **[리얼스코어 65점] 브리츠 BZ-TWS7 장단점·실사용자 교차 검증** | 브리츠 BZ-TWS7 (오디오) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 3편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/britz-bz-tws7) |
 | 오디오 | **[리얼스코어 88점] QCY T13 ANC 2 장단점·실사용자 교차 검증** | QCY T13 ANC 2 (오디오) — 리얼 스코어 88점, 쿠팡 기준가 22,380원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/qcy-t13-anc-2) |
@@ -62,9 +65,6 @@
 | 생활가전 | **[리얼스코어 74점] 쿠쿠 트윈프레셔 마스터셰프 장단점·실사용자 교차 검증** | 쿠쿠 트윈프레셔 마스터셰프 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 229,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/cuckoo-twin-pressure) |
 | 생활가전 | **[리얼스코어 83점] 브레빌 바리스타 프로 BES878 장단점·실사용자 교차 검증** | 브레빌 바리스타 프로 BES878 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/breville-bes878) |
 | 오디오 | **[리얼스코어 84점] QCY T13 Pro ANC 장단점·실사용자 교차 검증** | QCY T13 Pro ANC (오디오) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/qcy-t13-pro-anc) |
-| 오디오 | **[리얼스코어 83점] 삼성 갤럭시 버즈4 프로 장단점·실사용자 교차 검증** | 삼성 갤럭시 버즈4 프로 (오디오) — 리얼 스코어 83점, 쿠팡 기준가 323,930원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-buds4-pro) |
-| 생활가전 | **[리얼스코어 82점] 드롱기 전자동 커피머신 장단점·실사용자 교차 검증** | 드롱기 전자동 커피머신 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 507,740원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/delonghi-dinamica) |
-| 생활가전 | **[리얼스코어 83점] 필립스 라떼고 3200 장단점·실사용자 교차 검증** | 필립스 라떼고 3200 (생활가전) — 리얼 스코어 83점, 쿠팡 기준가 181,150원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/philips-lattego-3200) |
 
 ---
 
@@ -72,11 +72,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs 삼성전자 뷰피니티 S9 S27C900 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultragear-27gs85q-vs-samsung-viewfinity-s9) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs LG 27GR95QE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-27gr95qe-oled-vs-lg-ultragear-27gs85q) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs Apple 스튜디오 디스플레이 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-lg-ultragear-27gs85q) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs 삼성 스마트모니터 M8 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultragear-27gs85q-vs-samsung-smart-monitor-m8) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라기어 27GS85Q vs LG 듀얼업 모니터 28MQ780 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-dualup-28mq780-vs-lg-ultragear-27gs85q) |
+| 모니터 1:1 비교 | **[1:1 비교] 벤큐 EW3270U vs 델 울트라샤프 U2724DE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-ew3280u-vs-dell-u2724de) |
+| 모니터 1:1 비교 | **[1:1 비교] 벤큐 EW3270U vs LG 울트라기어 27GS85Q — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-ew3280u-vs-lg-ultragear-27gs85q) |
+| 모니터 1:1 비교 | **[1:1 비교] 벤큐 EW3270U vs 삼성전자 뷰피니티 S9 S27C900 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-ew3280u-vs-samsung-viewfinity-s9) |
+| 모니터 1:1 비교 | **[1:1 비교] 벤큐 EW3270U vs LG 27GR95QE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-ew3280u-vs-lg-27gr95qe-oled) |
+| 모니터 1:1 비교 | **[1:1 비교] 벤큐 EW3270U vs Apple 스튜디오 디스플레이 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-studio-display-vs-benq-ew3280u) |
 
 ---
 
