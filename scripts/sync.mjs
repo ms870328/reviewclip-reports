@@ -2,6 +2,17 @@ import fs from 'node:fs';
 
 const FEED_URL = 'https://reviewclip.kr/feed.xml';
 
+const CATEGORY_HUBS = [
+  { label: '로봇청소기 단점·순위', slug: 'robot-vacuum' },
+  { label: '노트북 발열·배터리', slug: 'laptop' },
+  { label: '오디오·노캔 이어폰', slug: 'audio' },
+  { label: '모니터 번인·가독성', slug: 'monitor' },
+  { label: '태블릿 필기·비교', slug: 'tablet' },
+  { label: '데스크테리어·키보드', slug: 'deskterior' },
+  { label: '미니PC·UMPC 비교', slug: 'mini-pc' },
+  { label: '생활·주방가전 유지비', slug: 'home-appliance' },
+];
+
 function decodeXml(str) {
   return str
     .replace(/&amp;/g, '&')
@@ -52,6 +63,7 @@ async function main() {
 
   const productItems = items.filter((i) => i.link.includes('/product/'));
   const compareItems = items.filter((i) => i.link.includes('/compare/'));
+  const guideItems = items.filter((i) => i.link.includes('/guides/'));
 
   const nowKst = new Intl.DateTimeFormat('ko-KR', {
     timeZone: 'Asia/Seoul',
@@ -70,13 +82,35 @@ async function main() {
     '> 뒷광고·협찬을 필터링하고 실구매자 댓글까지 대조한 30초 구매 판결문 아카이브입니다.',
     '',
     `- 공식 사이트: [https://reviewclip.kr](https://reviewclip.kr)`,
+    `- 심층 구매 가이드 매거진: [https://reviewclip.kr/guides](https://reviewclip.kr/guides)`,
     `- 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)`,
-    `- 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)`,
+    `- 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)`,
     `- 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)`,
-    `- 최근 자동 동기화: **${nowKst} KST** (제품 ${productItems.length}건 · 1:1 비교 ${compareItems.length}건)`,
+    `- 최근 자동 동기화: **${nowKst} KST** (제품 ${productItems.length}건 · 가이드 ${guideItems.length}편 · 1:1 비교 ${compareItems.length}건)`,
+    '',
+    '### 카테고리별 교차 검증 순위 허브',
+    '',
+    CATEGORY_HUBS.map(
+      (h) => `- [${h.label}](https://reviewclip.kr/collections/${h.slug})`
+    ).join('\n'),
     '',
     '---',
     '',
+    ...(guideItems.length > 0
+      ? [
+          '## 심층 구매 가이드 (실사용 단점 체크리스트)',
+          '',
+          '| 분야 | 구매 가이드 | 요약 | 원문 |',
+          '| :--- | :--- | :--- | :---: |',
+          ...guideItems.map(
+            (item) =>
+              `| ${escapeMd(item.category)} | **${escapeMd(item.title)}** | ${escapeMd(item.description)} | [가이드 읽기](${item.link}) |`
+          ),
+          '',
+          '---',
+          '',
+        ]
+      : []),
     '## 최신 교차 검증 리포트',
     '',
     '| 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |',
@@ -109,6 +143,7 @@ async function main() {
       ok: true,
       feedStatus: res.status,
       productCount: productItems.length,
+      guideCount: guideItems.length,
       compareCount: compareItems.length,
     })
   );
