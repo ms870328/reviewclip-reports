@@ -4,10 +4,40 @@
 > 뒷광고·협찬을 필터링하고 실구매자 댓글까지 대조한 30초 구매 판결문 아카이브입니다.
 
 - 공식 사이트: [https://reviewclip.kr](https://reviewclip.kr)
+- 심층 구매 가이드 매거진: [https://reviewclip.kr/guides](https://reviewclip.kr/guides)
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
-- 카테고리별 모음전: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
+- 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 24. 08:47 KST** (제품 50건 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 24. 21:26 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+
+### 카테고리별 교차 검증 순위 허브
+
+- [로봇청소기 단점·순위](https://reviewclip.kr/collections/robot-vacuum)
+- [노트북 발열·배터리](https://reviewclip.kr/collections/laptop)
+- [오디오·노캔 이어폰](https://reviewclip.kr/collections/audio)
+- [모니터 번인·가독성](https://reviewclip.kr/collections/monitor)
+- [태블릿 필기·비교](https://reviewclip.kr/collections/tablet)
+- [데스크테리어·키보드](https://reviewclip.kr/collections/deskterior)
+- [미니PC·UMPC 비교](https://reviewclip.kr/collections/mini-pc)
+- [생활·주방가전 유지비](https://reviewclip.kr/collections/home-appliance)
+
+---
+
+## 심층 구매 가이드 (실사용 단점 체크리스트)
+
+| 분야 | 구매 가이드 | 요약 | 원문 |
+| :--- | :--- | :--- | :---: |
+| 로봇청소기 가이드 | **[구매 가이드] 로봇청소기 사기 전 꼭 확인해야 할 5가지 실사용 함정** | 100만 원이 넘는 플래그십 로봇청소기를 사고도 석 달 만에 방치하게 되는 진짜 이유는 흡입력이 아니라 오수통 악취, 문턱·전선 끼임, 그리고 국내 AS 대기 기간에 있습니다. 수십 편의 장기 사용 후기에서 반복 지적된 5가지 체크포인트를 정리했습니다. | [가이드 읽기](https://reviewclip.kr/guides/robot-vacuum-buying-mistakes) |
+| 생활가전 가이드 | **[구매 가이드] 에어프라이어 올스텐 vs 불소수지 코팅 장단점 완벽 비교** | 에어프라이어를 고를 때 가장 크게 고민하는 지점이 바로 "올스테인리스 오븐형"과 "코팅 바스켓형"입니다. 건강 안전성만 보고 올스텐을 샀다가 설거지 지옥에 지쳐 되파는 사례가 적지 않은 만큼, 두 방식의 구조적 장단점을 객관적으로 대조했습니다. | [가이드 읽기](https://reviewclip.kr/guides/airfryer-stainless-vs-coating) |
+| 생활가전 가이드 | **[구매 가이드] 음식물처리기 미생물 발효 vs 건조분쇄 비교 — 전기세·필터 유지비 총정리** | 여름철 날파리와 악취 해방을 위해 음식물처리기를 고민하지만, 방식에 따라 관리 습관과 1년 유지비가 완전히 다릅니다. 미생물 발효 방식과 고온 건조분쇄 방식의 장단점을 실제 유지비와 소음 기준으로 정리했습니다. | [가이드 읽기](https://reviewclip.kr/guides/food-disposer-microbe-vs-dry) |
+| 검증 가이드 가이드 | **[구매 가이드] 유튜브 IT·가전 협찬 리뷰 구별법과 내돈내산 교차 검증 체크리스트** | 고가 가전이나 IT 기기를 사기 전 유튜브 리뷰를 찾아보지만, 썸네일만 봐서는 협찬 영상인지 순수 내돈내산인지 구분하기 어렵습니다. 리뷰클립이 다중 리뷰를 교차 분석할 때 사용하는 4단계 검증 기준을 공개합니다. | [가이드 읽기](https://reviewclip.kr/guides/youtube-sponsor-review-checklist) |
+| 모니터 가이드 | **[구매 가이드] OLED 모니터 구매 전 번인·가독성(프린징)·눈피로 체크리스트** | OLED 모니터 가격이 크게 내려오면서 게이밍뿐 아니라 일반 사무·개발용으로 구매하는 소비자가 늘고 있습니다. 하지만 IPS와 다른 서브픽셀 구조로 인한 글자 번짐(프린징), 반사 코팅 차이, 번인 보증 조건을 모르고 사면 낭패를 볼 수 있습니다. | [가이드 읽기](https://reviewclip.kr/guides/oled-monitor-burnin-checklist) |
+| 노트북 가이드 | **[구매 가이드] 노트북 스펙표에 나오지 않는 발열·팬 소음·TGP 함정 피하는 법** | 노트북 상세페이지의 "최신 프로세서", "최대 20시간 배터리", "초경량" 문구만 보고 구매했다가 카페에서 비행기 이륙 소음과 5시간 만에 꺼지는 배터리에 실망하는 경우가 많습니다. 스펙표 뒤의 핵심 지표를 읽는 법을 정리했습니다. | [가이드 읽기](https://reviewclip.kr/guides/laptop-heat-noise-spec-trap) |
+| 생활가전 가이드 | **[구매 가이드] 올인원 멀티쿠커 단점 총정리 — 에어프라이어·오븐 대체 가능한가?** | 스팀·에어프라이·오븐·밥솥까지 하나로 해결해 준다는 올인원 멀티쿠커가 인기지만, 실제 구매 후기에서는 주방 점유 공간, 2단 동시 조리 시 익힘 편차, 스팀 세척 번거로움 같은 현실 단점이 반복 지적됩니다. 에어프라이어와 무엇이 다른지 정리했습니다. | [가이드 읽기](https://reviewclip.kr/guides/multicooker-vs-airfryer-cons) |
+| 오디오 가이드 | **[구매 가이드] 5만 원 이하 가성비 노캔 이어폰(QCY 등) 구매 전 꼭 확인할 단점 4가지** | QCY HT08 멜로버즈 프로나 T13 ANC 시리즈처럼 2~4만 원대에 노이즈 캔슬링과 LDAC까지 지원하는 가성비 이어폰이 쏟아지고 있습니다. 저렴한 가격 뒤에 숨은 통화 품질 한계, 멀티포인트 끊김, 초기 불량 대처법을 정리했습니다. | [가이드 읽기](https://reviewclip.kr/guides/budget-anc-earbuds-qcy-guide) |
+| 오디오 가이드 | **[구매 가이드] 데스크테리어 입문 스피커(에디파이어 MR4·오디오엔진) 불량·단점 체크리스트** | 10만 원 이하 데스크 스피커의 대명사가 된 에디파이어 MR4(및 MR4 MK2·M60)와 오디오엔진 A2+는 디자인과 음질 가성비로 인기가 높지만, 실제 구매자 후기에서는 초기 화이트노이즈, 전원 노브 불량, 책상 진동 문제가 자주 거론됩니다. | [가이드 읽기](https://reviewclip.kr/guides/desk-speaker-edifier-mr4-guide) |
+| 생활가전 가이드 | **[구매 가이드] LG 에어로퍼니처 vs 퓨리케어 360 공기청정기 비교 — 배치·정화력·필터 유지비** | 침대 옆 협탁이나 소파 사이드 테이블로 활용하는 LG 퓨리케어 에어로퍼니처와 일반 360도 공기청정기 사이에서 고민하는 소비자가 많습니다. 실제 방 크기별 청정 면적, 상판 무선충전·무드등 활용도, 연간 필터 유지비까지 냉정하게 비교했습니다. | [가이드 읽기](https://reviewclip.kr/guides/lg-air-purifier-aerofurniture-guide) |
+| 모니터 가이드 | **[구매 가이드] 개발자·작업용 모니터 LG 듀얼업 vs 32인치 4K 비교 — 눈피로·호환성 단점 정리** | 21.5인치 모니터 두 대를 위아래로 쌓은 독특한 16:18 비율의 LG 듀얼업(28MQ780)과 정석 32인치 4K(16:9) 모니터 사이에서 고민하는 직장인·개발자가 많습니다. 실제 목 피로도, 영상 시청 시 레터박스, 맥북 해상도 스케일링까지 비교했습니다. | [가이드 읽기](https://reviewclip.kr/guides/productivity-monitor-dualup-4k-guide) |
 
 ---
 
@@ -15,6 +45,13 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 노트북 | **[리얼스코어 73점] LG 그램 15 장단점·실사용자 교차 검증** | LG 그램 15 (노트북) — 리얼 스코어 73점, 쿠팡 기준가 2,057,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-gram-15-2025) |
+| 노트북 | **[리얼스코어 88점] 애플 맥북 프로 16 M4 Pro 장단점·실사용자 교차 검증** | 애플 맥북 프로 16 M4 Pro (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-pro-16-m4-pro) |
+| 노트북 | **[리얼스코어 88점] 애플 맥북 에어 M4 15인치 장단점·실사용자 교차 검증** | 애플 맥북 에어 M4 15인치 (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-15) |
+| 생활가전 | **[리얼스코어 86점] 브라운 시리즈 9 프로 플러스 장단점·실사용자 교차 검증** | 브라운 시리즈 9 프로 플러스 (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 339,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/braun-series-9-pro-plus) |
+| 로봇청소기 | **[리얼스코어 45점] LG 코드제로 로보킹 AI 올인원 장단점·실사용자 교차 검증** | LG 코드제로 로보킹 AI 올인원 (로봇청소기) — 리얼 스코어 45점, 쿠팡 기준가 976,400원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-roboking-ai-all-in-one) |
+| 데스크테리어 | **[리얼스코어 68점] AULA NEOS 75 장단점·실사용자 교차 검증** | AULA NEOS 75 (데스크테리어) — 리얼 스코어 68점, 쿠팡 기준가 49,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/aula-neos-75) |
+| 태블릿 | **[리얼스코어 48점] 삼성 갤럭시 탭 S12 울트라 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S12 울트라 (태블릿) — 리얼 스코어 48점, 쿠팡 기준가 1,899,700원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/galaxy-tab-s12-ultra) |
 | 생활가전 | **[리얼스코어 88점] 조지루시 가열식 가습기 EE-DD50 장단점·실사용자 교차 검증** | 조지루시 가열식 가습기 EE-DD50 (생활가전) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/zojirushi-ee-dd50-humidifier) |
 | 모니터 | **[리얼스코어 65점] 벤큐 EW3270U 장단점·실사용자 교차 검증** | 벤큐 EW3270U (모니터) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/benq-ew3280u) |
 | 생활가전 | **[리얼스코어 83점] 애플 워치 시리즈 10 장단점·실사용자 교차 검증** | 애플 워치 시리즈 10 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-watch-series-10) |
@@ -26,7 +63,7 @@
 | 오디오 | **[리얼스코어 82점] 소니 WH-CH720N 무선 헤드폰 장단점·실사용자 교차 검증** | 소니 WH-CH720N 무선 헤드폰 (오디오) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-ch720n) |
 | 데스크테리어 | **[리얼스코어 86점] 로지텍 MX Anywhere 3S 마우스 장단점·실사용자 교차 검증** | 로지텍 MX Anywhere 3S 마우스 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 95,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-anywhere-3s) |
 | 데스크테리어 | **[리얼스코어 85점] 키크론 K3 Pro 무선 기계식 키보드 장단점·실사용자 교차 검증** | 키크론 K3 Pro 무선 기계식 키보드 (데스크테리어) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/keychron-k3-pro) |
-| 데스크테리어 | **[리얼스코어 82점] 아트뮤 100W GaN 접지 충전기 장단점·실사용자 교차 검증** | 아트뮤 100W GaN 접지 충전기 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 8,400원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/artmu-100w-gan-charger) |
+| 데스크테리어 | **[리얼스코어 82점] 아트뮤 100W GaN 접지 충전기 장단점·실사용자 교차 검증** | 아트뮤 100W GaN 접지 충전기 (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/artmu-100w-gan-charger) |
 | 데스크테리어 | **[리얼스코어 82점] 샤오미 보조배터리 20000mAh 50W 장단점·실사용자 교차 검증** | 샤오미 보조배터리 20000mAh 50W (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 19,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-powerbank-20000-50w) |
 | 데스크테리어 | **[리얼스코어 82점] 앤커 737 보조배터리 24000mAh 장단점·실사용자 교차 검증** | 앤커 737 보조배터리 24000mAh (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 2편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-737-powerbank) |
 | 로봇청소기 | **[리얼스코어 85점] 에코백스 디봇 T30 프로 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 T30 프로 옴니 (로봇청소기) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-t30-pro-omni) |
@@ -54,17 +91,10 @@
 | 생활가전 | **[리얼스코어 72점] 발뮤다 더 팟 장단점·실사용자 교차 검증** | 발뮤다 더 팟 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 46,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/balmuda-the-pot) |
 | 생활가전 | **[리얼스코어 74점] 닌자 블라스트 무선 블렌더 장단점·실사용자 교차 검증** | 닌자 블라스트 무선 블렌더 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 59,310원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/ninja-blast-blender) |
 | 생활가전 | **[리얼스코어 88점] 바이타믹스 E310 장단점·실사용자 교차 검증** | 바이타믹스 E310 (생활가전) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/vitamix-e310-blender) |
-| 생활가전 | **[리얼스코어 84점] 브리타 막스트라 프로 정수기 장단점·실사용자 교차 검증** | 브리타 막스트라 프로 정수기 (생활가전) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/brita-maxtra-pro) |
+| 생활가전 | **[리얼스코어 84점] 브리타 막스트라 프로 정수기 장단점·실사용자 교차 검증** | 브리타 막스트라 프로 정수기 (생활가전) — 리얼 스코어 84점, 쿠팡 기준가 21,200원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/brita-maxtra-pro) |
 | 생활가전 | **[리얼스코어 82점] LG 퓨리케어 오브제컬렉션 정수기 장단점·실사용자 교차 검증** | LG 퓨리케어 오브제컬렉션 정수기 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 2,037,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-puricare-water-purifier) |
 | 생활가전 | **[리얼스코어 72점] SK매직 초소형 직수 정수기 장단점·실사용자 교차 검증** | SK매직 초소형 직수 정수기 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 1,037,850원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/skmagic-compact-water-purifier) |
 | 생활가전 | **[리얼스코어 68점] 삼성 비스포크 AI 식기세척기 장단점·실사용자 교차 검증** | 삼성 비스포크 AI 식기세척기 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 537,240원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-bespoke-dishwasher-14) |
-| 생활가전 | **[리얼스코어 88점] LG 디오스 오브제컬렉션 식기세척기 14인용 장단점·실사용자 교차 검증** | LG 디오스 오브제컬렉션 식기세척기 14인용 (생활가전) — 리얼 스코어 88점, 쿠팡 기준가 1,023,230원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-dios-dishwasher-14) |
-| 생활가전 | **[리얼스코어 76점] 미닉스 미니 건조기 PRO 장단점·실사용자 교차 검증** | 미닉스 미니 건조기 PRO (생활가전) — 리얼 스코어 76점, 쿠팡 기준가 279,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/minix-mini-dryer-pro-plus) |
-| 생활가전 | **[리얼스코어 82점] 린클 프라임 음식물처리기 장단점·실사용자 교차 검증** | 린클 프라임 음식물처리기 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 386,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/reencle-prime-food-disposer) |
-| 생활가전 | **[리얼스코어 72점] 쿠쿠 에코웨일 음식물처리기 장단점·실사용자 교차 검증** | 쿠쿠 에코웨일 음식물처리기 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 218,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/cuckoo-ecowhale-food-disposer) |
-| 생활가전 | **[리얼스코어 78점] 쿠첸 브레인 밥솥 6인용 장단점·실사용자 교차 검증** | 쿠첸 브레인 밥솥 6인용 (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 82,960원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/cuchen-brain-rice-cooker) |
-| 생활가전 | **[리얼스코어 74점] 쿠쿠 트윈프레셔 마스터셰프 장단점·실사용자 교차 검증** | 쿠쿠 트윈프레셔 마스터셰프 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 229,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/cuckoo-twin-pressure) |
-| 생활가전 | **[리얼스코어 83점] 브레빌 바리스타 프로 BES878 장단점·실사용자 교차 검증** | 브레빌 바리스타 프로 BES878 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/breville-bes878) |
 
 ---
 
@@ -72,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 생활가전 1:1 비교 | **[1:1 비교] 조지루시 가열식 가습기 EE-DD50 vs 애플 워치 시리즈 10 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-watch-series-10-vs-zojirushi-ee-dd50-humidifier) |
-| 생활가전 1:1 비교 | **[1:1 비교] 조지루시 가열식 가습기 EE-DD50 vs 엑스지미 모고 3 프로 빔프로젝터 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/xgimi-mogo-3-pro-vs-zojirushi-ee-dd50-humidifier) |
-| 생활가전 1:1 비교 | **[1:1 비교] 조지루시 가열식 가습기 EE-DD50 vs 삼성 더 프리스타일 2세대 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/samsung-the-freestyle-gen2-vs-zojirushi-ee-dd50-humidifier) |
-| 생활가전 1:1 비교 | **[1:1 비교] 조지루시 가열식 가습기 EE-DD50 vs LG 시네빔 큐브 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-cinebeam-qube-vs-zojirushi-ee-dd50-humidifier) |
-| 생활가전 1:1 비교 | **[1:1 비교] 조지루시 가열식 가습기 EE-DD50 vs 샤오미 미지아 무선 청소기 G20 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/xiaomi-vacuum-g20-vs-zojirushi-ee-dd50-humidifier) |
+| 노트북 1:1 비교 | **[1:1 비교] LG 그램 15 vs 애플 맥북 프로 16 M4 Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-pro-16-m4-pro-vs-lg-gram-15-2025) |
+| 노트북 1:1 비교 | **[1:1 비교] LG 그램 15 vs 애플 맥북 에어 M4 15인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-m4-15-vs-lg-gram-15-2025) |
+| 노트북 1:1 비교 | **[1:1 비교] LG 그램 15 vs HP 빅터스 16 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/hp-victus-16-vs-lg-gram-15-2025) |
+| 노트북 1:1 비교 | **[1:1 비교] LG 그램 15 vs 에이수스 젠북 14 OLED — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-zenbook-14-oled-vs-lg-gram-15-2025) |
+| 노트북 1:1 비교 | **[1:1 비교] LG 그램 15 vs 레노버 리전 프로 5i — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-legion-5i-pro-vs-lg-gram-15-2025) |
 
 ---
 
