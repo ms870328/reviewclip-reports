@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 26. 24:01 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 26. 08:29 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,12 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 모니터 | **[리얼스코어 85점] 기가바이트 MO27Q28G 장단점·실사용자 교차 검증** | 기가바이트 MO27Q28G (모니터) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 2편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/gigabyte-m27q) |
+| 모니터 | **[리얼스코어 88점] ASUS ROG 스위프트 PG32UCDM 장단점·실사용자 교차 검증** | ASUS ROG 스위프트 PG32UCDM (모니터) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/asus-rog-swift-pg32ucdm) |
+| 모니터 | **[리얼스코어 78점] 델 에일리언웨어 AW3423DW OLED 장단점·실사용자 교차 검증** | 델 에일리언웨어 AW3423DW OLED (모니터) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-alienware-aw3423dwf) |
+| 모니터 | **[리얼스코어 84점] 삼성 오디세이 G5 S27DG500 장단점·실사용자 교차 검증** | 삼성 오디세이 G5 S27DG500 (모니터) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-g5-s27dg500) |
+| 생활가전 | **[리얼스코어 84점] 샤크 젠프로 D10 장단점·실사용자 교차 검증** | 샤크 젠프로 D10 (생활가전) — 리얼 스코어 84점, 쿠팡 기준가 1,489,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/shark-zenpro-d10) |
+| 로봇청소기 | **[리얼스코어 81점] 드리미 L10s Ultra Gen3 장단점·실사용자 교차 검증** | 드리미 L10s Ultra Gen3 (로봇청소기) — 리얼 스코어 81점, 쿠팡 기준가 491,970원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-l10s-ultra-gen3) |
 | 모니터 | **[리얼스코어 84점] LG 울트라파인 32UN880K 장단점·실사용자 교차 검증** | LG 울트라파인 32UN880K (모니터) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 4편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-ultrafine-32un880k) |
 | 모니터 | **[리얼스코어 83점] LG 울트라기어 27GR75Q 장단점·실사용자 교차 검증** | LG 울트라기어 27GR75Q (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-27gr75q) |
 | 노트북 | **[리얼스코어 72점] 마이크로소프트 서피스 랩탑 7 장단점·실사용자 교차 검증** | 마이크로소프트 서피스 랩탑 7 (노트북) — 리얼 스코어 72점, 쿠팡 기준가 539,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/microsoft-surface-laptop-7) |
@@ -89,12 +95,6 @@
 | 로봇청소기 | **[리얼스코어 86점] 로보락 Qrevo Master 장단점·실사용자 교차 검증** | 로보락 Qrevo Master (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-master) |
 | 생활가전 | **[리얼스코어 68점] 엑스지미 모고 3 프로 빔프로젝터 장단점·실사용자 교차 검증** | 엑스지미 모고 3 프로 빔프로젝터 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 617,990원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/xgimi-mogo-3-pro) |
 | 생활가전 | **[리얼스코어 65점] 삼성 더 프리스타일 2세대 장단점·실사용자 교차 검증** | 삼성 더 프리스타일 2세대 (생활가전) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-the-freestyle-gen2) |
-| 생활가전 | **[리얼스코어 72점] LG 시네빔 큐브 장단점·실사용자 교차 검증** | LG 시네빔 큐브 (생활가전) — 리얼 스코어 72점, 쿠팡 기준가 1,237,300원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-cinebeam-qube) |
-| 생활가전 | **[리얼스코어 68점] 샤오미 미지아 무선 청소기 G20 장단점·실사용자 교차 검증** | 샤오미 미지아 무선 청소기 G20 (생활가전) — 리얼 스코어 68점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-vacuum-g20) |
-| 생활가전 | **[리얼스코어 85점] 드리미 H14 프로 물걸레 청소기 장단점·실사용자 교차 검증** | 드리미 H14 프로 물걸레 청소기 (생활가전) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-h14-pro) |
-| 생활가전 | **[리얼스코어 82점] 로보락 플렉시 프로 장단점·실사용자 교차 검증** | 로보락 플렉시 프로 (생활가전) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-flexi-pro) |
-| 생활가전 | **[리얼스코어 86점] 유닉스 에어샷 U 장단점·실사용자 교차 검증** | 유닉스 에어샷 U (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 49,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/unix-airshot-u) |
-| 생활가전 | **[리얼스코어 82점] 다이슨 슈퍼소닉 뉴럴 헤어드라이어 장단점·실사용자 교차 검증** | 다이슨 슈퍼소닉 뉴럴 헤어드라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 448,780원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dyson-supersonic-nural) |
 
 ---
 
@@ -102,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs LG 울트라기어 27GR75Q — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultrafine-32un880k-vs-lg-ultragear-27gr75q) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs 삼성 오디세이 OLED G9 49인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultrafine-32un880k-vs-samsung-odyssey-oled-g9-49) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs 벤큐 EW3270U — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-ew3280u-vs-lg-ultrafine-32un880k) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs 델 울트라샤프 U2724DE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-u2724de-vs-lg-ultrafine-32un880k) |
-| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs LG 울트라기어 27GS85Q — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultrafine-32un880k-vs-lg-ultragear-27gs85q) |
+| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs ASUS ROG 스위프트 PG32UCDM — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-swift-pg32ucdm-vs-gigabyte-m27q) |
+| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs 델 에일리언웨어 AW3423DW OLED — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-alienware-aw3423dwf-vs-gigabyte-m27q) |
+| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs 삼성 오디세이 G5 S27DG500 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/gigabyte-m27q-vs-samsung-odyssey-g5-s27dg500) |
+| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs LG 울트라파인 32UN880K — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/gigabyte-m27q-vs-lg-ultrafine-32un880k) |
+| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs LG 울트라기어 27GR75Q — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/gigabyte-m27q-vs-lg-ultragear-27gr75q) |
 
 ---
 
