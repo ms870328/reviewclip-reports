@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 25. 08:38 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 26. 24:01 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,12 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 모니터 | **[리얼스코어 84점] LG 울트라파인 32UN880K 장단점·실사용자 교차 검증** | LG 울트라파인 32UN880K (모니터) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 4편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-ultrafine-32un880k) |
+| 모니터 | **[리얼스코어 83점] LG 울트라기어 27GR75Q 장단점·실사용자 교차 검증** | LG 울트라기어 27GR75Q (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-27gr75q) |
+| 노트북 | **[리얼스코어 72점] 마이크로소프트 서피스 랩탑 7 장단점·실사용자 교차 검증** | 마이크로소프트 서피스 랩탑 7 (노트북) — 리얼 스코어 72점, 쿠팡 기준가 539,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/microsoft-surface-laptop-7) |
+| 로봇청소기 | **[리얼스코어 86점] 드리미 L50s 프로 울트라 장단점·실사용자 교차 검증** | 드리미 L50s 프로 울트라 (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dreame-l50s-pro-ultra) |
+| 로봇청소기 | **[리얼스코어 83점] 로보락 F25 울트라 장단점·실사용자 교차 검증** | 로보락 F25 울트라 (로봇청소기) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-f25-ultra) |
+| 오디오 | **[리얼스코어 88점] 소니 WH-1000XM6 장단점·실사용자 교차 검증** | 소니 WH-1000XM6 (오디오) — 리얼 스코어 88점, 쿠팡 기준가 468,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-1000xm6) |
 | 노트북 | **[리얼스코어 76점] 델 XPS 13 장단점·실사용자 교차 검증** | 델 XPS 13 (노트북) — 리얼 스코어 76점, 쿠팡 기준가 1,899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-xps-13-9345) |
 | 노트북 | **[리얼스코어 78점] MSI 사이보그 15 장단점·실사용자 교차 검증** | MSI 사이보그 15 (노트북) — 리얼 스코어 78점, 쿠팡 기준가 1,129,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/msi-cyborg-15) |
 | 노트북 | **[리얼스코어 78점] HP 옴니북 울트라 14 장단점·실사용자 교차 검증** | HP 옴니북 울트라 14 (노트북) — 리얼 스코어 78점, 쿠팡 기준가 2,199,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/hp-omnibook-ultra-14) |
@@ -75,7 +81,7 @@
 | 오디오 | **[리얼스코어 82점] 소니 WH-CH720N 무선 헤드폰 장단점·실사용자 교차 검증** | 소니 WH-CH720N 무선 헤드폰 (오디오) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-ch720n) |
 | 데스크테리어 | **[리얼스코어 86점] 로지텍 MX Anywhere 3S 마우스 장단점·실사용자 교차 검증** | 로지텍 MX Anywhere 3S 마우스 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 95,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-anywhere-3s) |
 | 데스크테리어 | **[리얼스코어 85점] 키크론 K3 Pro 무선 기계식 키보드 장단점·실사용자 교차 검증** | 키크론 K3 Pro 무선 기계식 키보드 (데스크테리어) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/keychron-k3-pro) |
-| 데스크테리어 | **[리얼스코어 82점] 아트뮤 100W GaN 접지 충전기 장단점·실사용자 교차 검증** | 아트뮤 100W GaN 접지 충전기 (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/artmu-100w-gan-charger) |
+| 데스크테리어 | **[리얼스코어 82점] 아트뮤 100W GaN 접지 충전기 장단점·실사용자 교차 검증** | 아트뮤 100W GaN 접지 충전기 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 26,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/artmu-100w-gan-charger) |
 | 데스크테리어 | **[리얼스코어 82점] 샤오미 보조배터리 20000mAh 50W 장단점·실사용자 교차 검증** | 샤오미 보조배터리 20000mAh 50W (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 19,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-powerbank-20000-50w) |
 | 데스크테리어 | **[리얼스코어 82점] 앤커 737 보조배터리 24000mAh 장단점·실사용자 교차 검증** | 앤커 737 보조배터리 24000mAh (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 2편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-737-powerbank) |
 | 로봇청소기 | **[리얼스코어 85점] 에코백스 디봇 T30 프로 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 T30 프로 옴니 (로봇청소기) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-t30-pro-omni) |
@@ -89,12 +95,6 @@
 | 생활가전 | **[리얼스코어 82점] 로보락 플렉시 프로 장단점·실사용자 교차 검증** | 로보락 플렉시 프로 (생활가전) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-flexi-pro) |
 | 생활가전 | **[리얼스코어 86점] 유닉스 에어샷 U 장단점·실사용자 교차 검증** | 유닉스 에어샷 U (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 49,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/unix-airshot-u) |
 | 생활가전 | **[리얼스코어 82점] 다이슨 슈퍼소닉 뉴럴 헤어드라이어 장단점·실사용자 교차 검증** | 다이슨 슈퍼소닉 뉴럴 헤어드라이어 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 448,780원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dyson-supersonic-nural) |
-| 생활가전 | **[리얼스코어 78점] 필립스 소닉케어 다이아몬드클린 9000 장단점·실사용자 교차 검증** | 필립스 소닉케어 다이아몬드클린 9000 (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 189,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/philips-sonicare-diamondclean-9000) |
-| 생활가전 | **[리얼스코어 78점] 오랄비 iO9 장단점·실사용자 교차 검증** | 오랄비 iO9 (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 400,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/oral-b-io9) |
-| 생활가전 | **[리얼스코어 83점] 필립스 S9000 프레스티지 장단점·실사용자 교차 검증** | 필립스 S9000 프레스티지 (생활가전) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/philips-s9000-prestige) |
-| 생활가전 | **[리얼스코어 68점] 발뮤다 그린팬 S 장단점·실사용자 교차 검증** | 발뮤다 그린팬 S (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 289,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/balmuda-greenfan-s) |
-| 생활가전 | **[리얼스코어 74점] 신일 BLDC 에어서큘레이터 장단점·실사용자 교차 검증** | 신일 BLDC 에어서큘레이터 (생활가전) — 리얼 스코어 74점, 쿠팡 기준가 91,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/shinil-bldc-circulator) |
-| 생활가전 | **[리얼스코어 78점] LG 퓨리케어 하이드로타워 장단점·실사용자 교차 검증** | LG 퓨리케어 하이드로타워 (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 1,186,010원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-puricare-hydrotower) |
 
 ---
 
@@ -102,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 노트북 1:1 비교 | **[1:1 비교] 델 XPS 13 vs MSI 사이보그 15 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-xps-13-9345-vs-msi-cyborg-15) |
-| 노트북 1:1 비교 | **[1:1 비교] 델 XPS 13 vs HP 옴니북 울트라 14 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-xps-13-9345-vs-hp-omnibook-ultra-14) |
-| 노트북 1:1 비교 | **[1:1 비교] 델 XPS 13 vs 레노버 아이디어패드 슬림 5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-xps-13-9345-vs-lenovo-ideapad-slim-5) |
-| 노트북 1:1 비교 | **[1:1 비교] 델 XPS 13 vs ASUS 젠북 S 14 OLED — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-zenbook-s-14-oled-vs-dell-xps-13-9345) |
-| 노트북 1:1 비교 | **[1:1 비교] 델 XPS 13 vs 삼성 갤럭시북5 프로 360 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-xps-13-9345-vs-samsung-galaxy-book5-pro-360) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs LG 울트라기어 27GR75Q — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultrafine-32un880k-vs-lg-ultragear-27gr75q) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs 삼성 오디세이 OLED G9 49인치 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultrafine-32un880k-vs-samsung-odyssey-oled-g9-49) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs 벤큐 EW3270U — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/benq-ew3280u-vs-lg-ultrafine-32un880k) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs 델 울트라샤프 U2724DE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-u2724de-vs-lg-ultrafine-32un880k) |
+| 모니터 1:1 비교 | **[1:1 비교] LG 울트라파인 32UN880K vs LG 울트라기어 27GS85Q — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lg-ultrafine-32un880k-vs-lg-ultragear-27gs85q) |
 
 ---
 
