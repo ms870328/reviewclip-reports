@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 26. 08:29 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 26. 23:24 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,18 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 태블릿 | **[리얼스코어 82점] 원플러스 패드 2 장단점·실사용자 교차 검증** | 원플러스 패드 2 (태블릿) — 리얼 스코어 82점, 쿠팡 기준가 65,170원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/oneplus-pad-2) |
+| 태블릿 | **[리얼스코어 74점] 마이크로소프트 서피스 프로 11 장단점·실사용자 교차 검증** | 마이크로소프트 서피스 프로 11 (태블릿) — 리얼 스코어 74점, 쿠팡 기준가 1,799,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/microsoft-surface-pro-11) |
+| 태블릿 | **[리얼스코어 81점] 레노버 탭 P12 장단점·실사용자 교차 검증** | 레노버 탭 P12 (태블릿) — 리얼 스코어 81점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lenovo-tab-p12) |
+| 태블릿 | **[리얼스코어 75점] 샤오미 패드 7 장단점·실사용자 교차 검증** | 샤오미 패드 7 (태블릿) — 리얼 스코어 75점, 쿠팡 기준가 316,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-pad-7) |
+| 태블릿 | **[리얼스코어 76점] 삼성 갤럭시 탭 A9+ 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 A9+ (태블릿) — 리얼 스코어 76점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-a9-plus) |
+| 태블릿 | **[리얼스코어 74점] 삼성 갤럭시 탭 S10+ 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S10+ (태블릿) — 리얼 스코어 74점, 쿠팡 기준가 724,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s10-plus) |
+| 태블릿 | **[리얼스코어 82점] 애플 아이패드 프로 13 M4 장단점·실사용자 교차 검증** | 애플 아이패드 프로 13 M4 (태블릿) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-pro-m4-13) |
+| 태블릿 | **[리얼스코어 72점] 애플 아이패드 에어 M3 11 장단점·실사용자 교차 검증** | 애플 아이패드 에어 M3 11 (태블릿) — 리얼 스코어 72점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-ipad-air-m3-11) |
+| 모니터 | **[리얼스코어 74점] 주연테크 V28UE 장단점·실사용자 교차 검증** | 주연테크 V28UE (모니터) — 리얼 스코어 74점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/juyeon-v28ue-4k) |
+| 모니터 | **[리얼스코어 78점] 필립스 에브니아 34M2C8600 장단점·실사용자 교차 검증** | 필립스 에브니아 34M2C8600 (모니터) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 2건). | [리포트 보기](https://reviewclip.kr/product/philips-evnia-34m2c8600) |
+| 모니터 | **[리얼스코어 82점] 삼성 오디세이 OLED G9 장단점·실사용자 교차 검증** | 삼성 오디세이 OLED G9 (모니터) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-oled-g9) |
+| 태블릿 | **[리얼스코어 88점] 갤럭시탭 S9 울트라 장단점·실사용자 교차 검증** | 갤럭시탭 S9 울트라 (태블릿) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/galaxy-tab-s9-ultra) |
 | 모니터 | **[리얼스코어 85점] 기가바이트 MO27Q28G 장단점·실사용자 교차 검증** | 기가바이트 MO27Q28G (모니터) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 2편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/gigabyte-m27q) |
 | 모니터 | **[리얼스코어 88점] ASUS ROG 스위프트 PG32UCDM 장단점·실사용자 교차 검증** | ASUS ROG 스위프트 PG32UCDM (모니터) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/asus-rog-swift-pg32ucdm) |
 | 모니터 | **[리얼스코어 78점] 델 에일리언웨어 AW3423DW OLED 장단점·실사용자 교차 검증** | 델 에일리언웨어 AW3423DW OLED (모니터) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-alienware-aw3423dwf) |
@@ -66,7 +78,7 @@
 | 노트북 | **[리얼스코어 85점] 삼성 갤럭시북5 프로 360 장단점·실사용자 교차 검증** | 삼성 갤럭시북5 프로 360 (노트북) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book5-pro-360) |
 | 노트북 | **[리얼스코어 87점] 애플 M1 맥북 프로 16 장단점·실사용자 교차 검증** | 애플 M1 맥북 프로 16 (노트북) — 리얼 스코어 87점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-m1-macbook-pro-16) |
 | 생활가전 | **[리얼스코어 82점] LG 스탠바이미 2 맥스 장단점·실사용자 교차 검증** | LG 스탠바이미 2 맥스 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 1,794,450원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-stanbymee-2-max) |
-| 노트북 | **[리얼스코어 86점] 애플 맥북에어 M5 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 (노트북) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5) |
+| 노트북 | **[리얼스코어 86점] 애플 맥북에어 M5 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 (노트북) — 리얼 스코어 86점, 쿠팡 기준가 2,007,140원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5) |
 | 모니터 | **[리얼스코어 83점] 삼성 오디세이 OLED G9 49인치 장단점·실사용자 교차 검증** | 삼성 오디세이 OLED G9 49인치 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 4편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-oled-g9-49) |
 | 노트북 | **[리얼스코어 88점] 애플 맥북에어 M5 15인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 15인치 (노트북) — 리얼 스코어 88점, 쿠팡 기준가 2,290,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5-15) |
 | 노트북 | **[리얼스코어 73점] LG 그램 15 장단점·실사용자 교차 검증** | LG 그램 15 (노트북) — 리얼 스코어 73점, 쿠팡 기준가 2,057,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-gram-15-2025) |
@@ -83,18 +95,6 @@
 | 모니터 | **[리얼스코어 78점] LG 울트라기어 27GS85Q 장단점·실사용자 교차 검증** | LG 울트라기어 27GS85Q (모니터) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-27gs85q) |
 | 오디오 | **[리얼스코어 65점] 브리츠 BZ-TWS7 장단점·실사용자 교차 검증** | 브리츠 BZ-TWS7 (오디오) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 3편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/britz-bz-tws7) |
 | 오디오 | **[리얼스코어 88점] QCY T13 ANC 2 장단점·실사용자 교차 검증** | QCY T13 ANC 2 (오디오) — 리얼 스코어 88점, 쿠팡 기준가 22,380원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/qcy-t13-anc-2) |
-| 오디오 | **[리얼스코어 85점] 앤커 사운드코어 리버티 4 NC 장단점·실사용자 교차 검증** | 앤커 사운드코어 리버티 4 NC (오디오) — 리얼 스코어 85점, 쿠팡 기준가 99,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-soundcore-liberty-4-nc) |
-| 오디오 | **[리얼스코어 82점] 소니 WH-CH720N 무선 헤드폰 장단점·실사용자 교차 검증** | 소니 WH-CH720N 무선 헤드폰 (오디오) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-ch720n) |
-| 데스크테리어 | **[리얼스코어 86점] 로지텍 MX Anywhere 3S 마우스 장단점·실사용자 교차 검증** | 로지텍 MX Anywhere 3S 마우스 (데스크테리어) — 리얼 스코어 86점, 쿠팡 기준가 95,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-anywhere-3s) |
-| 데스크테리어 | **[리얼스코어 85점] 키크론 K3 Pro 무선 기계식 키보드 장단점·실사용자 교차 검증** | 키크론 K3 Pro 무선 기계식 키보드 (데스크테리어) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/keychron-k3-pro) |
-| 데스크테리어 | **[리얼스코어 82점] 아트뮤 100W GaN 접지 충전기 장단점·실사용자 교차 검증** | 아트뮤 100W GaN 접지 충전기 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 26,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/artmu-100w-gan-charger) |
-| 데스크테리어 | **[리얼스코어 82점] 샤오미 보조배터리 20000mAh 50W 장단점·실사용자 교차 검증** | 샤오미 보조배터리 20000mAh 50W (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 19,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/xiaomi-powerbank-20000-50w) |
-| 데스크테리어 | **[리얼스코어 82점] 앤커 737 보조배터리 24000mAh 장단점·실사용자 교차 검증** | 앤커 737 보조배터리 24000mAh (데스크테리어) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 2편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/anker-737-powerbank) |
-| 로봇청소기 | **[리얼스코어 85점] 에코백스 디봇 T30 프로 옴니 장단점·실사용자 교차 검증** | 에코백스 디봇 T30 프로 옴니 (로봇청소기) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ecovacs-deebot-t30-pro-omni) |
-| 로봇청소기 | **[리얼스코어 83점] 드리미 L40 Ultra 장단점·실사용자 교차 검증** | 드리미 L40 Ultra (로봇청소기) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-l40-ultra) |
-| 로봇청소기 | **[리얼스코어 86점] 로보락 Qrevo Master 장단점·실사용자 교차 검증** | 로보락 Qrevo Master (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-master) |
-| 생활가전 | **[리얼스코어 68점] 엑스지미 모고 3 프로 빔프로젝터 장단점·실사용자 교차 검증** | 엑스지미 모고 3 프로 빔프로젝터 (생활가전) — 리얼 스코어 68점, 쿠팡 기준가 617,990원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/xgimi-mogo-3-pro) |
-| 생활가전 | **[리얼스코어 65점] 삼성 더 프리스타일 2세대 장단점·실사용자 교차 검증** | 삼성 더 프리스타일 2세대 (생활가전) — 리얼 스코어 65점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-the-freestyle-gen2) |
 
 ---
 
@@ -102,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs ASUS ROG 스위프트 PG32UCDM — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-swift-pg32ucdm-vs-gigabyte-m27q) |
-| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs 델 에일리언웨어 AW3423DW OLED — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dell-alienware-aw3423dwf-vs-gigabyte-m27q) |
-| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs 삼성 오디세이 G5 S27DG500 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/gigabyte-m27q-vs-samsung-odyssey-g5-s27dg500) |
-| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs LG 울트라파인 32UN880K — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/gigabyte-m27q-vs-lg-ultrafine-32un880k) |
-| 모니터 1:1 비교 | **[1:1 비교] 기가바이트 MO27Q28G vs LG 울트라기어 27GR75Q — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/gigabyte-m27q-vs-lg-ultragear-27gr75q) |
+| 태블릿 1:1 비교 | **[1:1 비교] 원플러스 패드 2 vs 마이크로소프트 서피스 프로 11 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/microsoft-surface-pro-11-vs-oneplus-pad-2) |
+| 태블릿 1:1 비교 | **[1:1 비교] 원플러스 패드 2 vs 레노버 탭 P12 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-tab-p12-vs-oneplus-pad-2) |
+| 태블릿 1:1 비교 | **[1:1 비교] 원플러스 패드 2 vs 샤오미 패드 7 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/oneplus-pad-2-vs-xiaomi-pad-7) |
+| 태블릿 1:1 비교 | **[1:1 비교] 원플러스 패드 2 vs 삼성 갤럭시 탭 A9+ — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/oneplus-pad-2-vs-samsung-galaxy-tab-a9-plus) |
+| 태블릿 1:1 비교 | **[1:1 비교] 원플러스 패드 2 vs 삼성 갤럭시 탭 S10+ — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/oneplus-pad-2-vs-samsung-galaxy-tab-s10-plus) |
 
 ---
 
