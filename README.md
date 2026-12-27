@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 27. 23:44 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 28. 08:03 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 74점] 로지텍 MX 메카니컬 미니 장단점·실사용자 교차 검증** | 로지텍 MX 메카니컬 미니 (데스크테리어) — 리얼 스코어 74점, 쿠팡 기준가 134,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-mechanical-mini) |
+| 데스크테리어 | **[리얼스코어 81점] 로지텍 MX 버티컬 장단점·실사용자 교차 검증** | 로지텍 MX 버티컬 (데스크테리어) — 리얼 스코어 81점, 쿠팡 기준가 61,930원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-vertical) |
+| 로봇청소기 | **[리얼스코어 81점] 로보락 Qrevo 2+ 장단점·실사용자 교차 검증** | 로보락 Qrevo 2+ (로봇청소기) — 리얼 스코어 81점, 쿠팡 기준가 798,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-2-plus) |
 | 오디오 | **[리얼스코어 86점] 샥즈 오픈런 프로 2 장단점·실사용자 교차 검증** | 샥즈 오픈런 프로 2 (오디오) — 리얼 스코어 86점, 쿠팡 기준가 188,910원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/shokz-openrun-pro-2) |
 | 오디오 | **[리얼스코어 82점] 소노스 에라 100 장단점·실사용자 교차 검증** | 소노스 에라 100 (오디오) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sonos-era-100) |
 | 오디오 | **[리얼스코어 83점] JBL 차지 5 장단점·실사용자 교차 검증** | JBL 차지 5 (오디오) — 리얼 스코어 83점, 쿠팡 기준가 119,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/jbl-charge-5) |
@@ -92,9 +95,6 @@
 | 생활가전 | **[리얼스코어 82점] LG 스탠바이미 2 맥스 장단점·실사용자 교차 검증** | LG 스탠바이미 2 맥스 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 1,794,450원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-stanbymee-2-max) |
 | 노트북 | **[리얼스코어 86점] 애플 맥북에어 M5 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 (노트북) — 리얼 스코어 86점, 쿠팡 기준가 2,007,140원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5) |
 | 모니터 | **[리얼스코어 83점] 삼성 오디세이 OLED G9 49인치 장단점·실사용자 교차 검증** | 삼성 오디세이 OLED G9 49인치 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 4편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-oled-g9-49) |
-| 노트북 | **[리얼스코어 88점] 애플 맥북에어 M5 15인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 15인치 (노트북) — 리얼 스코어 88점, 쿠팡 기준가 2,290,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5-15) |
-| 노트북 | **[리얼스코어 73점] LG 그램 15 장단점·실사용자 교차 검증** | LG 그램 15 (노트북) — 리얼 스코어 73점, 쿠팡 기준가 2,057,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-gram-15-2025) |
-| 노트북 | **[리얼스코어 88점] 애플 맥북 프로 16 M4 Pro 장단점·실사용자 교차 검증** | 애플 맥북 프로 16 M4 Pro (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-pro-16-m4-pro) |
 
 ---
 
@@ -102,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 소노스 에라 100 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/shokz-openrun-pro-2-vs-sonos-era-100) |
-| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs JBL 차지 5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/jbl-charge-5-vs-shokz-openrun-pro-2) |
-| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 마샬 엠버튼 3 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/marshall-emberton-3-vs-shokz-openrun-pro-2) |
-| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 마샬 스탠모어 3 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/marshall-stanmore-3-vs-shokz-openrun-pro-2) |
-| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 앤커 사운드코어 Space Q45 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-q45-vs-shokz-openrun-pro-2) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 로지텍 MX 버티컬 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-mechanical-mini-vs-logitech-mx-vertical) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs AULA NEOS 75 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-neos-75-vs-logitech-mx-mechanical-mini) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 로지텍 MX Anywhere 3S 마우스 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-anywhere-3s-vs-logitech-mx-mechanical-mini) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 키크론 K3 Pro 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/keychron-k3-pro-vs-logitech-mx-mechanical-mini) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 아트뮤 100W GaN 접지 충전기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/artmu-100w-gan-charger-vs-logitech-mx-mechanical-mini) |
 
 ---
 
