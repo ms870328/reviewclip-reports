@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 27. 07:54 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 27. 23:44 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 오디오 | **[리얼스코어 86점] 샥즈 오픈런 프로 2 장단점·실사용자 교차 검증** | 샥즈 오픈런 프로 2 (오디오) — 리얼 스코어 86점, 쿠팡 기준가 188,910원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/shokz-openrun-pro-2) |
+| 오디오 | **[리얼스코어 82점] 소노스 에라 100 장단점·실사용자 교차 검증** | 소노스 에라 100 (오디오) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sonos-era-100) |
+| 오디오 | **[리얼스코어 83점] JBL 차지 5 장단점·실사용자 교차 검증** | JBL 차지 5 (오디오) — 리얼 스코어 83점, 쿠팡 기준가 119,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/jbl-charge-5) |
 | 오디오 | **[리얼스코어 78점] 마샬 엠버튼 3 장단점·실사용자 교차 검증** | 마샬 엠버튼 3 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 73,630원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/marshall-emberton-3) |
 | 오디오 | **[리얼스코어 78점] 마샬 스탠모어 3 장단점·실사용자 교차 검증** | 마샬 스탠모어 3 (오디오) — 리얼 스코어 78점, 쿠팡 기준가 606,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/marshall-stanmore-3) |
 | 노트북 | **[리얼스코어 88점] 애플 맥북에어 M5 13 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 13 (노트북) — 리얼 스코어 88점, 쿠팡 기준가 2,007,140원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5-13) |
@@ -92,9 +95,6 @@
 | 노트북 | **[리얼스코어 88점] 애플 맥북에어 M5 15인치 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 15인치 (노트북) — 리얼 스코어 88점, 쿠팡 기준가 2,290,800원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5-15) |
 | 노트북 | **[리얼스코어 73점] LG 그램 15 장단점·실사용자 교차 검증** | LG 그램 15 (노트북) — 리얼 스코어 73점, 쿠팡 기준가 2,057,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-gram-15-2025) |
 | 노트북 | **[리얼스코어 88점] 애플 맥북 프로 16 M4 Pro 장단점·실사용자 교차 검증** | 애플 맥북 프로 16 M4 Pro (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-pro-16-m4-pro) |
-| 노트북 | **[리얼스코어 88점] 애플 맥북 에어 M4 15인치 장단점·실사용자 교차 검증** | 애플 맥북 에어 M4 15인치 (노트북) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m4-15) |
-| 생활가전 | **[리얼스코어 86점] 브라운 시리즈 9 프로 플러스 장단점·실사용자 교차 검증** | 브라운 시리즈 9 프로 플러스 (생활가전) — 리얼 스코어 86점, 쿠팡 기준가 339,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/braun-series-9-pro-plus) |
-| 로봇청소기 | **[리얼스코어 45점] LG 코드제로 로보킹 AI 올인원 장단점·실사용자 교차 검증** | LG 코드제로 로보킹 AI 올인원 (로봇청소기) — 리얼 스코어 45점, 쿠팡 기준가 976,400원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-roboking-ai-all-in-one) |
 
 ---
 
@@ -102,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 오디오 1:1 비교 | **[1:1 비교] 마샬 엠버튼 3 vs 마샬 스탠모어 3 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/marshall-emberton-3-vs-marshall-stanmore-3) |
-| 오디오 1:1 비교 | **[1:1 비교] 마샬 엠버튼 3 vs 앤커 사운드코어 Space Q45 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-q45-vs-marshall-emberton-3) |
-| 오디오 1:1 비교 | **[1:1 비교] 마샬 엠버튼 3 vs 삼성 갤럭시 버즈 FE — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/marshall-emberton-3-vs-samsung-galaxy-buds-fe) |
-| 오디오 1:1 비교 | **[1:1 비교] 마샬 엠버튼 3 vs 젠하이저 엑센텀 플러스 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/marshall-emberton-3-vs-sennheiser-accentum-plus) |
-| 오디오 1:1 비교 | **[1:1 비교] 마샬 엠버튼 3 vs 보스 QC 헤드폰 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/bose-qc-headphones-vs-marshall-emberton-3) |
+| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 소노스 에라 100 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/shokz-openrun-pro-2-vs-sonos-era-100) |
+| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs JBL 차지 5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/jbl-charge-5-vs-shokz-openrun-pro-2) |
+| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 마샬 엠버튼 3 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/marshall-emberton-3-vs-shokz-openrun-pro-2) |
+| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 마샬 스탠모어 3 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/marshall-stanmore-3-vs-shokz-openrun-pro-2) |
+| 오디오 1:1 비교 | **[1:1 비교] 샥즈 오픈런 프로 2 vs 앤커 사운드코어 Space Q45 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/anker-soundcore-q45-vs-shokz-openrun-pro-2) |
 
 ---
 
