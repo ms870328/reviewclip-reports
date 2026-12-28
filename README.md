@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 28. 08:03 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 29. 03:03 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 82점] 키크론 K2 프로 장단점·실사용자 교차 검증** | 키크론 K2 프로 (데스크테리어) — 리얼 스코어 82점, 쿠팡 기준가 14,460원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/keychron-k2-pro) |
+| 데스크테리어 | **[리얼스코어 72점] 레이저 블랙위도우 V4 Pro 75% 장단점·실사용자 교차 검증** | 레이저 블랙위도우 V4 Pro 75% (데스크테리어) — 리얼 스코어 72점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/razer-blackwidow-v4-pro) |
+| 데스크테리어 | **[리얼스코어 89점] 레이저 데스에더 V3 프로 장단점·실사용자 교차 검증** | 레이저 데스에더 V3 프로 (데스크테리어) — 리얼 스코어 89점, 쿠팡 기준가 172,300원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/razer-deathadder-v3-pro) |
 | 데스크테리어 | **[리얼스코어 74점] 로지텍 MX 메카니컬 미니 장단점·실사용자 교차 검증** | 로지텍 MX 메카니컬 미니 (데스크테리어) — 리얼 스코어 74점, 쿠팡 기준가 134,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-mechanical-mini) |
 | 데스크테리어 | **[리얼스코어 81점] 로지텍 MX 버티컬 장단점·실사용자 교차 검증** | 로지텍 MX 버티컬 (데스크테리어) — 리얼 스코어 81점, 쿠팡 기준가 61,930원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-mx-vertical) |
 | 로봇청소기 | **[리얼스코어 81점] 로보락 Qrevo 2+ 장단점·실사용자 교차 검증** | 로보락 Qrevo 2+ (로봇청소기) — 리얼 스코어 81점, 쿠팡 기준가 798,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-2-plus) |
@@ -92,9 +95,6 @@
 | 생활가전 | **[리얼스코어 78점] LG 스탠바이미 2 Max 장단점·실사용자 교차 검증** | LG 스탠바이미 2 Max (생활가전) — 리얼 스코어 78점, 쿠팡 기준가 1,309,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-stanbyme-2-max) |
 | 노트북 | **[리얼스코어 85점] 삼성 갤럭시북5 프로 360 장단점·실사용자 교차 검증** | 삼성 갤럭시북5 프로 360 (노트북) — 리얼 스코어 85점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-book5-pro-360) |
 | 노트북 | **[리얼스코어 87점] 애플 M1 맥북 프로 16 장단점·실사용자 교차 검증** | 애플 M1 맥북 프로 16 (노트북) — 리얼 스코어 87점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-m1-macbook-pro-16) |
-| 생활가전 | **[리얼스코어 82점] LG 스탠바이미 2 맥스 장단점·실사용자 교차 검증** | LG 스탠바이미 2 맥스 (생활가전) — 리얼 스코어 82점, 쿠팡 기준가 1,794,450원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-stanbymee-2-max) |
-| 노트북 | **[리얼스코어 86점] 애플 맥북에어 M5 장단점·실사용자 교차 검증** | 애플 맥북에어 M5 (노트북) — 리얼 스코어 86점, 쿠팡 기준가 2,007,140원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-macbook-air-m5) |
-| 모니터 | **[리얼스코어 83점] 삼성 오디세이 OLED G9 49인치 장단점·실사용자 교차 검증** | 삼성 오디세이 OLED G9 49인치 (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 4편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-oled-g9-49) |
 
 ---
 
@@ -102,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 로지텍 MX 버티컬 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-mechanical-mini-vs-logitech-mx-vertical) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs AULA NEOS 75 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/aula-neos-75-vs-logitech-mx-mechanical-mini) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 로지텍 MX Anywhere 3S 마우스 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/logitech-mx-anywhere-3s-vs-logitech-mx-mechanical-mini) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 키크론 K3 Pro 무선 기계식 키보드 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/keychron-k3-pro-vs-logitech-mx-mechanical-mini) |
-| 데스크테리어 1:1 비교 | **[1:1 비교] 로지텍 MX 메카니컬 미니 vs 아트뮤 100W GaN 접지 충전기 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/artmu-100w-gan-charger-vs-logitech-mx-mechanical-mini) |
+| 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 데스에더 V3 프로 vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/razer-deathadder-v3-pro-vs-razer-viper-v3-pro) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 드리미 L40 Ultra vs 로보락 S8 MaxV Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l40-ultra-vs-roborock-s8-maxv-ultra) |
+| 오디오 1:1 비교 | **[1:1 비교] 소니 WH-1000XM6 vs QCY T13 ANC 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/qcy-t13-anc-2-vs-sony-wh-1000xm6) |
+| 노트북 1:1 비교 | **[1:1 비교] 애플 맥북에어 M5 13 vs 애플 맥북 에어 13 M5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-13-m5-vs-apple-macbook-air-m5-13) |
+| 태블릿 1:1 비교 | **[1:1 비교] 레노버 샤오신 패드 프로 12.7 vs 샤오미 패드 7 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-xiaoxin-pad-pro-12-7-vs-xiaomi-pad-7) |
 
 ---
 
