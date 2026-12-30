@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 30. 24:55 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 30. 09:52 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 데스크테리어 | **[리얼스코어 76점] 로지텍 브리오 4K 장단점·실사용자 교차 검증** | 로지텍 브리오 4K (데스크테리어) — 리얼 스코어 76점, 쿠팡 기준가 216,020원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-brio-4k) |
+| 태블릿 | **[리얼스코어 58점] 삼성 갤럭시 탭 S12+ 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S12+ (태블릿) — 리얼 스코어 58점, 쿠팡 기준가 1,549,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s12-plus) |
+| 태블릿 | **[리얼스코어 74점] 삼성 갤럭시 탭 S11 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S11 (태블릿) — 리얼 스코어 74점, 쿠팡 기준가 1,403,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s11) |
 | 데스크테리어 | **[리얼스코어 88점] 슈어 MV7+ USB 마이크 장단점·실사용자 교차 검증** | 슈어 MV7+ USB 마이크 (데스크테리어) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/shure-mv7-plus) |
 | 데스크테리어 | **[리얼스코어 88점] 어고트론 LX 모니터암 장단점·실사용자 교차 검증** | 어고트론 LX 모니터암 (데스크테리어) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/ergotron-lx-monitor-arm) |
 | 데스크테리어 | **[리얼스코어 85점] 로프리 플로우 장단점·실사용자 교차 검증** | 로프리 플로우 (데스크테리어) — 리얼 스코어 85점, 쿠팡 기준가 59,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lofree-flow-keyboard) |
@@ -92,9 +95,6 @@
 | 로봇청소기 | **[리얼스코어 83점] 로보락 F25 울트라 장단점·실사용자 교차 검증** | 로보락 F25 울트라 (로봇청소기) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-f25-ultra) |
 | 오디오 | **[리얼스코어 88점] 소니 WH-1000XM6 장단점·실사용자 교차 검증** | 소니 WH-1000XM6 (오디오) — 리얼 스코어 88점, 쿠팡 기준가 468,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-1000xm6) |
 | 노트북 | **[리얼스코어 76점] 델 XPS 13 장단점·실사용자 교차 검증** | 델 XPS 13 (노트북) — 리얼 스코어 76점, 쿠팡 기준가 1,899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-xps-13-9345) |
-| 노트북 | **[리얼스코어 78점] MSI 사이보그 15 장단점·실사용자 교차 검증** | MSI 사이보그 15 (노트북) — 리얼 스코어 78점, 쿠팡 기준가 1,129,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/msi-cyborg-15) |
-| 노트북 | **[리얼스코어 78점] HP 옴니북 울트라 14 장단점·실사용자 교차 검증** | HP 옴니북 울트라 14 (노트북) — 리얼 스코어 78점, 쿠팡 기준가 2,199,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/hp-omnibook-ultra-14) |
-| 노트북 | **[리얼스코어 78점] 레노버 아이디어패드 슬림 5 장단점·실사용자 교차 검증** | 레노버 아이디어패드 슬림 5 (노트북) — 리얼 스코어 78점, 쿠팡 기준가 1,299,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lenovo-ideapad-slim-5) |
 
 ---
 
@@ -103,10 +103,10 @@
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
 | 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 데스에더 V3 프로 vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/razer-deathadder-v3-pro-vs-razer-viper-v3-pro) |
+| 태블릿 1:1 비교 | **[1:1 비교] 레노버 샤오신 패드 프로 12.7 vs 원플러스 패드 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-xiaoxin-pad-pro-12-7-vs-oneplus-pad-2) |
 | 로봇청소기 1:1 비교 | **[1:1 비교] 드리미 L40 Ultra vs 로보락 S8 MaxV Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l40-ultra-vs-roborock-s8-maxv-ultra) |
 | 오디오 1:1 비교 | **[1:1 비교] 소니 WH-1000XM6 vs QCY T13 ANC 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/qcy-t13-anc-2-vs-sony-wh-1000xm6) |
 | 노트북 1:1 비교 | **[1:1 비교] 애플 맥북에어 M5 13 vs 애플 맥북 에어 13 M5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-13-m5-vs-apple-macbook-air-m5-13) |
-| 태블릿 1:1 비교 | **[1:1 비교] 레노버 샤오신 패드 프로 12.7 vs 원플러스 패드 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-xiaoxin-pad-pro-12-7-vs-oneplus-pad-2) |
 
 ---
 
