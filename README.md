@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 30. 09:52 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2026. 12. 31. 24:28 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,9 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 미니PC | **[리얼스코어 76점] 미니스포럼 UM890 Pro 장단점·실사용자 교차 검증** | 미니스포럼 UM890 Pro (미니PC) — 리얼 스코어 76점, 쿠팡 기준가 1,744,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/minisforum-um890-pro) |
+| 미니PC | **[리얼스코어 81점] GMKtec NucBox G3 N100 장단점·실사용자 교차 검증** | GMKtec NucBox G3 N100 (미니PC) — 리얼 스코어 81점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/gmktec-nucbox-g3) |
+| 미니PC | **[리얼스코어 92점] 애플 맥 미니 M4 Pro 장단점·실사용자 교차 검증** | 애플 맥 미니 M4 Pro (미니PC) — 리얼 스코어 92점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-mini-m4-pro) |
 | 데스크테리어 | **[리얼스코어 76점] 로지텍 브리오 4K 장단점·실사용자 교차 검증** | 로지텍 브리오 4K (데스크테리어) — 리얼 스코어 76점, 쿠팡 기준가 216,020원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/logitech-brio-4k) |
 | 태블릿 | **[리얼스코어 58점] 삼성 갤럭시 탭 S12+ 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S12+ (태블릿) — 리얼 스코어 58점, 쿠팡 기준가 1,549,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s12-plus) |
 | 태블릿 | **[리얼스코어 74점] 삼성 갤럭시 탭 S11 장단점·실사용자 교차 검증** | 삼성 갤럭시 탭 S11 (태블릿) — 리얼 스코어 74점, 쿠팡 기준가 1,403,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/samsung-galaxy-tab-s11) |
@@ -92,9 +95,6 @@
 | 모니터 | **[리얼스코어 83점] LG 울트라기어 27GR75Q 장단점·실사용자 교차 검증** | LG 울트라기어 27GR75Q (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-27gr75q) |
 | 노트북 | **[리얼스코어 72점] 마이크로소프트 서피스 랩탑 7 장단점·실사용자 교차 검증** | 마이크로소프트 서피스 랩탑 7 (노트북) — 리얼 스코어 72점, 쿠팡 기준가 539,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/microsoft-surface-laptop-7) |
 | 로봇청소기 | **[리얼스코어 86점] 드리미 L50s 프로 울트라 장단점·실사용자 교차 검증** | 드리미 L50s 프로 울트라 (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dreame-l50s-pro-ultra) |
-| 로봇청소기 | **[리얼스코어 83점] 로보락 F25 울트라 장단점·실사용자 교차 검증** | 로보락 F25 울트라 (로봇청소기) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/roborock-f25-ultra) |
-| 오디오 | **[리얼스코어 88점] 소니 WH-1000XM6 장단점·실사용자 교차 검증** | 소니 WH-1000XM6 (오디오) — 리얼 스코어 88점, 쿠팡 기준가 468,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/sony-wh-1000xm6) |
-| 노트북 | **[리얼스코어 76점] 델 XPS 13 장단점·실사용자 교차 검증** | 델 XPS 13 (노트북) — 리얼 스코어 76점, 쿠팡 기준가 1,899,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-xps-13-9345) |
 
 ---
 
@@ -102,11 +102,11 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
+| 미니PC 1:1 비교 | **[1:1 비교] ASUS ROG Ally X vs MSI 클로 8 AI+ UMPC — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-ally-x-vs-msi-claw-8-ai-plus) |
 | 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 데스에더 V3 프로 vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/razer-deathadder-v3-pro-vs-razer-viper-v3-pro) |
 | 태블릿 1:1 비교 | **[1:1 비교] 레노버 샤오신 패드 프로 12.7 vs 원플러스 패드 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-xiaoxin-pad-pro-12-7-vs-oneplus-pad-2) |
 | 로봇청소기 1:1 비교 | **[1:1 비교] 드리미 L40 Ultra vs 로보락 S8 MaxV Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l40-ultra-vs-roborock-s8-maxv-ultra) |
 | 오디오 1:1 비교 | **[1:1 비교] 소니 WH-1000XM6 vs QCY T13 ANC 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/qcy-t13-anc-2-vs-sony-wh-1000xm6) |
-| 노트북 1:1 비교 | **[1:1 비교] 애플 맥북에어 M5 13 vs 애플 맥북 에어 13 M5 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/apple-macbook-air-13-m5-vs-apple-macbook-air-m5-13) |
 
 ---
 
