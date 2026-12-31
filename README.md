@@ -8,7 +8,7 @@
 - 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
-- 최근 자동 동기화: **2026. 12. 31. 09:33 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2027. 01. 01. 24:37 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -45,6 +45,12 @@
 
 | 카테고리 | 제품 · 리얼 스코어 | 요약 | 원문 |
 | :--- | :--- | :--- | :---: |
+| 로봇청소기 | **[리얼스코어 85점] 로보락 Qrevo Pro 장단점·실사용자 교차 검증** | 로보락 Qrevo Pro (로봇청소기) — 리얼 스코어 85점, 쿠팡 기준가 499,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-qrevo-pro) |
+| 로봇청소기 | **[리얼스코어 86점] 로보락 S8 Pro Ultra 장단점·실사용자 교차 검증** | 로보락 S8 Pro Ultra (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/roborock-s8-pro-ultra) |
+| 미니PC | **[리얼스코어 86점] 시놀로지 DS224+ 장단점·실사용자 교차 검증** | 시놀로지 DS224+ (미니PC) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/synology-ds224-plus) |
+| 미니PC | **[리얼스코어 82점] 소니 플레이스테이션 5 슬림 장단점·실사용자 교차 검증** | 소니 플레이스테이션 5 슬림 (미니PC) — 리얼 스코어 82점, 쿠팡 기준가 78,900원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/sony-ps5-slim) |
+| 미니PC | **[리얼스코어 82점] 닌텐도 스위치 OLED 장단점·실사용자 교차 검증** | 닌텐도 스위치 OLED (미니PC) — 리얼 스코어 82점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/nintendo-switch-oled) |
+| 미니PC | **[리얼스코어 68점] ASUS NUC 14 Pro 장단점·실사용자 교차 검증** | ASUS NUC 14 Pro (미니PC) — 리얼 스코어 68점, 쿠팡 기준가 1,103,970원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/asus-nuc-14-pro) |
 | 미니PC | **[리얼스코어 76점] 미니스포럼 UM890 Pro 장단점·실사용자 교차 검증** | 미니스포럼 UM890 Pro (미니PC) — 리얼 스코어 76점, 쿠팡 기준가 1,744,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/minisforum-um890-pro) |
 | 미니PC | **[리얼스코어 81점] GMKtec NucBox G3 N100 장단점·실사용자 교차 검증** | GMKtec NucBox G3 N100 (미니PC) — 리얼 스코어 81점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/gmktec-nucbox-g3) |
 | 미니PC | **[리얼스코어 92점] 애플 맥 미니 M4 Pro 장단점·실사용자 교차 검증** | 애플 맥 미니 M4 Pro (미니PC) — 리얼 스코어 92점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/apple-mac-mini-m4-pro) |
@@ -89,12 +95,6 @@
 | 모니터 | **[리얼스코어 88점] ASUS ROG 스위프트 PG32UCDM 장단점·실사용자 교차 검증** | ASUS ROG 스위프트 PG32UCDM (모니터) — 리얼 스코어 88점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/asus-rog-swift-pg32ucdm) |
 | 모니터 | **[리얼스코어 78점] 델 에일리언웨어 AW3423DW OLED 장단점·실사용자 교차 검증** | 델 에일리언웨어 AW3423DW OLED (모니터) — 리얼 스코어 78점, 최저가 비교 가능. 리뷰 영상 1편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dell-alienware-aw3423dwf) |
 | 모니터 | **[리얼스코어 84점] 삼성 오디세이 G5 S27DG500 장단점·실사용자 교차 검증** | 삼성 오디세이 G5 S27DG500 (모니터) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/samsung-odyssey-g5-s27dg500) |
-| 생활가전 | **[리얼스코어 84점] 샤크 젠프로 D10 장단점·실사용자 교차 검증** | 샤크 젠프로 D10 (생활가전) — 리얼 스코어 84점, 쿠팡 기준가 1,489,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/shark-zenpro-d10) |
-| 로봇청소기 | **[리얼스코어 81점] 드리미 L10s Ultra Gen3 장단점·실사용자 교차 검증** | 드리미 L10s Ultra Gen3 (로봇청소기) — 리얼 스코어 81점, 쿠팡 기준가 491,970원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/dreame-l10s-ultra-gen3) |
-| 모니터 | **[리얼스코어 84점] LG 울트라파인 32UN880K 장단점·실사용자 교차 검증** | LG 울트라파인 32UN880K (모니터) — 리얼 스코어 84점, 최저가 비교 가능. 리뷰 영상 4편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/lg-ultrafine-32un880k) |
-| 모니터 | **[리얼스코어 83점] LG 울트라기어 27GR75Q 장단점·실사용자 교차 검증** | LG 울트라기어 27GR75Q (모니터) — 리얼 스코어 83점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/lg-ultragear-27gr75q) |
-| 노트북 | **[리얼스코어 72점] 마이크로소프트 서피스 랩탑 7 장단점·실사용자 교차 검증** | 마이크로소프트 서피스 랩탑 7 (노트북) — 리얼 스코어 72점, 쿠팡 기준가 539,000원. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 3건). | [리포트 보기](https://reviewclip.kr/product/microsoft-surface-laptop-7) |
-| 로봇청소기 | **[리얼스코어 86점] 드리미 L50s 프로 울트라 장단점·실사용자 교차 검증** | 드리미 L50s 프로 울트라 (로봇청소기) — 리얼 스코어 86점, 최저가 비교 가능. 리뷰 영상 5편 교차 검증 (실사용자 주의 포인트 4건). | [리포트 보기](https://reviewclip.kr/product/dreame-l50s-pro-ultra) |
 
 ---
 
@@ -102,10 +102,10 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 미니PC 1:1 비교 | **[1:1 비교] ASUS ROG Ally X vs MSI 클로 8 AI+ UMPC — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-ally-x-vs-msi-claw-8-ai-plus) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Pro vs 드리미 L40 Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l40-ultra-vs-roborock-qrevo-pro) |
+| 미니PC 1:1 비교 | **[1:1 비교] ASUS ROG Ally X vs 소니 플레이스테이션 5 슬림 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-ally-x-vs-sony-ps5-slim) |
 | 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 데스에더 V3 프로 vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/razer-deathadder-v3-pro-vs-razer-viper-v3-pro) |
 | 태블릿 1:1 비교 | **[1:1 비교] 레노버 샤오신 패드 프로 12.7 vs 원플러스 패드 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-xiaoxin-pad-pro-12-7-vs-oneplus-pad-2) |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 드리미 L40 Ultra vs 로보락 S8 MaxV Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l40-ultra-vs-roborock-s8-maxv-ultra) |
 | 오디오 1:1 비교 | **[1:1 비교] 소니 WH-1000XM6 vs QCY T13 ANC 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/qcy-t13-anc-2-vs-sony-wh-1000xm6) |
 
 ---
