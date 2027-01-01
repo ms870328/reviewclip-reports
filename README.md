@@ -9,7 +9,7 @@
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
 - AI 검색용 지식 지도 (llms.txt): [https://reviewclip.kr/llms.txt](https://reviewclip.kr/llms.txt)
-- 최근 자동 동기화: **2027. 01. 01. 09:50 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2027. 01. 02. 24:58 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
