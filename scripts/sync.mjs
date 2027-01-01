@@ -86,6 +86,7 @@ async function main() {
     `- 1:1 제품 맞대결 비교: [https://reviewclip.kr/compare](https://reviewclip.kr/compare)`,
     `- 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)`,
     `- 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)`,
+    `- AI 검색용 지식 지도 (llms.txt): [https://reviewclip.kr/llms.txt](https://reviewclip.kr/llms.txt)`,
     `- 최근 자동 동기화: **${nowKst} KST** (제품 ${productItems.length}건 · 가이드 ${guideItems.length}편 · 1:1 비교 ${compareItems.length}건)`,
     '',
     '### 카테고리별 교차 검증 순위 허브',
