@@ -9,7 +9,7 @@
 - 카테고리별 TOP 순위표: [https://reviewclip.kr/collections](https://reviewclip.kr/collections)
 - 공식 RSS 피드: [https://reviewclip.kr/feed.xml](https://reviewclip.kr/feed.xml)
 - AI 검색용 지식 지도 (llms.txt): [https://reviewclip.kr/llms.txt](https://reviewclip.kr/llms.txt)
-- 최근 자동 동기화: **2027. 01. 01. 09:36 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
+- 최근 자동 동기화: **2027. 01. 01. 09:50 KST** (제품 50건 · 가이드 11편 · 1:1 비교 5건)
 
 ### 카테고리별 교차 검증 순위 허브
 
@@ -103,7 +103,7 @@
 
 | 분야 | 맞대결 비교 | 바로가기 |
 | :--- | :--- | :---: |
-| 로봇청소기 1:1 비교 | **[1:1 비교] 로보락 Qrevo Pro vs 드리미 L40 Ultra — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l40-ultra-vs-roborock-qrevo-pro) |
+| 로봇청소기 1:1 비교 | **[1:1 비교] 드리미 L50s 프로 울트라 vs 로보락 Qrevo Pro — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/dreame-l50s-pro-ultra-vs-roborock-qrevo-pro) |
 | 태블릿 1:1 비교 | **[1:1 비교] 레노버 샤오신 패드 프로 12.7 vs 원플러스 패드 2 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/lenovo-xiaoxin-pad-pro-12-7-vs-oneplus-pad-2) |
 | 미니PC 1:1 비교 | **[1:1 비교] ASUS ROG Ally X vs MSI 클로 8 AI+ UMPC — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/asus-rog-ally-x-vs-msi-claw-8-ai-plus) |
 | 데스크테리어 1:1 비교 | **[1:1 비교] 레이저 데스에더 V3 프로 vs 레이저 바이퍼 V3 프로 — 무엇을 사야 할까?** | [1:1 비교](https://reviewclip.kr/compare/razer-deathadder-v3-pro-vs-razer-viper-v3-pro) |
